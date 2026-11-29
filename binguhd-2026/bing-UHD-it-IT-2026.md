@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-11-28 06:15:40 UTC
+> Ultimo aggiornamento: 2026-11-29 05:34:40 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-11-29 | A un soffio dal mare | Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images) | [![A un soffio dal mare](https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_UHD.jpg) |
 | 2026-11-28 | Ponti attraverso il tempo | Città Vecchia, fiume Moldava, Praga, Cechia (© Lara_Uhryn/Getty Images) | [![Ponti attraverso il tempo](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_UHD.jpg) |
 | 2026-11-27 | Acqua, terra e fuoco nel cielo | Butte al tramonto, Face Canyon, Lago Powell, Utah, USA (© Jeff Foott/Minden) | [![Acqua, terra e fuoco nel cielo](https://www.bing.com/th?id=OHR.FaceCanyon_IT-IT4616461166_320x240.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_IT-IT4616461166_UHD.jpg) |
 | 2026-11-26 | Dove nascono gli arcobaleni | Rainbow Falls sul fiume Wailuku, Hilo, Hawaii, Stati Uniti (© Peter Unger/Getty Images) | [![Dove nascono gli arcobaleni](https://www.bing.com/th?id=OHR.RFHilo_IT-IT3377596162_320x240.jpg)](https://www.bing.com/th?id=OHR.RFHilo_IT-IT3377596162_UHD.jpg) |
