@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated: 2026-11-29 05:33:15 UTC
+> Last updated: 2026-11-30 06:04:29 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-11-30 | Skye's sliding landscape | The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images) | [![Skye's sliding landscape](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-IN7608776732_UHD.jpg) |
 | 2026-11-29 | Skimming the sea | Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images) | [![Skimming the sea](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-IN7715485918_UHD.jpg) |
 | 2026-11-28 | Bridges through time | Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images) | [![Bridges through time](https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-IN7319350687_UHD.jpg) |
 | 2026-11-27 | Ribbons of grey and gold | Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden) | [![Ribbons of grey and gold](https://www.bing.com/th?id=OHR.FaceCanyon_EN-IN7727815834_320x240.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-IN7727815834_UHD.jpg) |
