@@ -1,6 +1,6 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2025
 
-> Ultimo aggiornamento：2026-11-29 08:53:07 UTC
+> Ultimo aggiornamento：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2025.md) | [en-CA](README-en-CA-2025.md) | [en-GB](README-en-GB-2025.md) | [en-IN](README-en-IN-2025.md) | [en-US](README-en-US-2025.md) | [fr-FR](README-fr-FR-2025.md) | [it-IT](README-it-IT-2025.md) | [ja-JP](README-ja-JP-2025.md) | [zh-CN](README-zh-CN-2025.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2025-05-05 | Fossilien, Wasserfälle und Waldwege | Mount Burgess und Emerald Lake im Yoho-Nationalpark, British Columbia, Kanada (© Feng Wei Photography/Getty Images) | [![Fossilien, Wasserfälle und Waldwege](https://www.bing.com/th?id=OHR.YohoNP_DE-DE0247251687_320x240.jpg)](https://www.bing.com/th?id=OHR.YohoNP_DE-DE0247251687_UHD.jpg) |
-| 2025-11-22 | Wächter über Flüsse und Zeit | Großer Buddha von Leshan, Sichuan, China (© www.anotherdayattheoffice.org/Getty Images) | [![Wächter über Flüsse und Zeit](https://www.bing.com/th?id=OHR.LeshanBuddha_DE-DE9705133589_320x240.jpg)](https://www.bing.com/th?id=OHR.LeshanBuddha_DE-DE9705133589_UHD.jpg) |
-| 2025-05-24 | Die wilde Seite des Nordens | Jotunheimen-Nationalpark in Norwegen (© Marisa Estivill/Shutterstock) | [![Die wilde Seite des Nordens](https://www.bing.com/th?id=OHR.JotunheimenPark_DE-DE8444693160_320x240.jpg)](https://www.bing.com/th?id=OHR.JotunheimenPark_DE-DE8444693160_UHD.jpg) |
+| 2025-12-06 | Lasst uns froh und munter sein | Schokoladennikoläuse in einem Supermarktregal (© hydebrink/Shutterstock) | [![Lasst uns froh und munter sein](https://www.bing.com/th?id=OHR.NicholasChocolate_DE-DE9261454162_320x240.jpg)](https://www.bing.com/th?id=OHR.NicholasChocolate_DE-DE9261454162_UHD.jpg) |
+| 2025-06-17 | Verwobene Natur | Maritimer Wald im Cumberland Island National Seashore, Georgia, USA (© Chris Moore/TANDEM Stills + Motion) | [![Verwobene Natur](https://www.bing.com/th?id=OHR.CumberlandOaks_DE-DE9099714231_320x240.jpg)](https://www.bing.com/th?id=OHR.CumberlandOaks_DE-DE9099714231_UHD.jpg) |
+| 2025-12-04 | Sprint ums Überleben | Gepard im Maasai Mara National Reserve, Narok, Kenia (© Andy Rouse/naturepl.com) | [![Sprint ums Überleben](https://www.bing.com/th?id=OHR.CheetahMound_DE-DE6320566908_320x240.jpg)](https://www.bing.com/th?id=OHR.CheetahMound_DE-DE6320566908_UHD.jpg) |
 
 ## 🍁 [Inglese (Canada)](bing-UHD-en-CA-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-11-07 | Sky full of wishes | Colourful lanterns at the temple of Wat Phra That Hariphunchai, Lamphun, Thailand (© MR. ANUJAK JAIMOOK/Getty Images) | [![Sky full of wishes](https://www.bing.com/th?id=OHR.LanternsThailand_EN-CA5479422302_320x240.jpg)](https://www.bing.com/th?id=OHR.LanternsThailand_EN-CA5479422302_UHD.jpg) |
-| 2025-06-30 | Where history gets spicy | Blue lagoon of Pulau Ay, Banda Islands, Indonesia (© fabio lamanna/Alamy Stock Photo) | [![Where history gets spicy](https://www.bing.com/th?id=OHR.BandaIsland_EN-CA1920506603_320x240.jpg)](https://www.bing.com/th?id=OHR.BandaIsland_EN-CA1920506603_UHD.jpg) |
-| 2025-08-20 | The edge of the Pacific | Aerial view of Vancouver Island, British Columbia (© edb3_16/Getty Images) | [![The edge of the Pacific](https://www.bing.com/th?id=OHR.VanIsland_EN-CA8465545166_320x240.jpg)](https://www.bing.com/th?id=OHR.VanIsland_EN-CA8465545166_UHD.jpg) |
+| 2025-11-17 | Passages with a past | A traboule in Lyon, France (© TPopova/Getty Images) | [![Passages with a past](https://www.bing.com/th?id=OHR.LyonTraboules_EN-CA6119878322_320x240.jpg)](https://www.bing.com/th?id=OHR.LyonTraboules_EN-CA6119878322_UHD.jpg) |
+| 2025-11-11 | Life hidden beneath the prairie | Black-tailed prairie dogs at Roberts Prairie Dog Town, Badlands National Park, South Dakota, United States (© Greg Vaughn/Getty Images) | [![Life hidden beneath the prairie](https://www.bing.com/th?id=OHR.PrairieDogTown_EN-CA8014660733_320x240.jpg)](https://www.bing.com/th?id=OHR.PrairieDogTown_EN-CA8014660733_UHD.jpg) |
+| 2025-01-19 | 1,001 Mexican dunes | Sunset at White Sands National Park, New Mexico, USA (© Image Professionals GmbH/Alamy Stock Photo) | [![1,001 Mexican dunes](https://www.bing.com/th?id=OHR.WhiteSandsNP_EN-CA4298808631_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteSandsNP_EN-CA4298808631_UHD.jpg) |
 
 ## 🌹 [Inglese (Regno Unito)](bing-UHD-en-GB-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-11-21 | Sketched into history | Artist Saype poses with his land art painting at UN Headquarters, Geneva, Switzerland (© Valentin Flauraud/EPA-EFE/Shutterstock) | [![Sketched into history](https://www.bing.com/th?id=OHR.SaypeGeneva_EN-GB3688069566_320x240.jpg)](https://www.bing.com/th?id=OHR.SaypeGeneva_EN-GB3688069566_UHD.jpg) |
-| 2025-08-22 | Nature's green quilt | Rolling hills of the Palouse, Washington, United States (© svetlana57/Getty Images) | [![Nature's green quilt](https://www.bing.com/th?id=OHR.PalouseWA_EN-GB8343692034_320x240.jpg)](https://www.bing.com/th?id=OHR.PalouseWA_EN-GB8343692034_UHD.jpg) |
-| 2025-04-20 | The Easter Bunny is coming to town | Wild baby rabbits in spring (© Fiona McAllister Photography/Getty Images) | [![The Easter Bunny is coming to town](https://www.bing.com/th?id=OHR.BunnyLove_EN-GB7199953818_320x240.jpg)](https://www.bing.com/th?id=OHR.BunnyLove_EN-GB7199953818_UHD.jpg) |
+| 2025-06-22 | Jungle all the way | Amazon rainforest, Ecuador (© Mark Fox/Getty Images) | [![Jungle all the way](https://www.bing.com/th?id=OHR.AmazonEcuador_EN-GB9331182171_320x240.jpg)](https://www.bing.com/th?id=OHR.AmazonEcuador_EN-GB9331182171_UHD.jpg) |
+| 2025-05-04 | Welcome to planet Naboo! | Plaza de España, Seville, Spain (© Horia Merla/Getty Images) | [![Welcome to planet Naboo!](https://www.bing.com/th?id=OHR.SevilleNaboo_EN-GB9843700805_320x240.jpg)](https://www.bing.com/th?id=OHR.SevilleNaboo_EN-GB9843700805_UHD.jpg) |
+| 2025-11-22 | Sealed with a hello | Harbour seals at Robert Moses State Park, Long Island, New York, United States (© Vicki Jauron, Babylon and Beyond Photography/Getty Images) | [![Sealed with a hello](https://www.bing.com/th?id=OHR.SealWaving_EN-GB3833403260_320x240.jpg)](https://www.bing.com/th?id=OHR.SealWaving_EN-GB3833403260_UHD.jpg) |
 
 ## 🦁 [Inglese (India)](bing-UHD-en-IN-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-12-29 | The church that outlived a city | St. Gregory Church in Ani Ruins, Kars, Türkiye (© Kenan Talas/Getty Images) | [![The church that outlived a city](https://www.bing.com/th?id=OHR.AniTurkey_EN-IN9670620964_320x240.jpg)](https://www.bing.com/th?id=OHR.AniTurkey_EN-IN9670620964_UHD.jpg) |
-| 2025-08-03 | Hello yellow! | Sunflowers blooming in a field in summer (© Arsgera/Shutterstock) | [![Hello yellow!](https://www.bing.com/th?id=OHR.HappySunflower_EN-IN9216040655_320x240.jpg)](https://www.bing.com/th?id=OHR.HappySunflower_EN-IN9216040655_UHD.jpg) |
-| 2025-11-24 | Secrets in stone | Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock) | [![Secrets in stone](https://www.bing.com/th?id=OHR.GwailorFort_EN-IN5085312905_320x240.jpg)](https://www.bing.com/th?id=OHR.GwailorFort_EN-IN5085312905_UHD.jpg) |
+| 2025-05-24 | Europe's wild side | Jotunheimen National Park in Norway (© Marisa Estivill/Shutterstock) | [![Europe's wild side](https://www.bing.com/th?id=OHR.JotunheimenPark_EN-IN7530347754_320x240.jpg)](https://www.bing.com/th?id=OHR.JotunheimenPark_EN-IN7530347754_UHD.jpg) |
+| 2025-11-07 | The patience of a polar bear | Polar bear in Churchill, Manitoba, Canada (© karen crewe/Getty Images) | [![The patience of a polar bear](https://www.bing.com/th?id=OHR.WillowBear_EN-IN2726159563_320x240.jpg)](https://www.bing.com/th?id=OHR.WillowBear_EN-IN2726159563_UHD.jpg) |
+| 2025-06-30 | Rock-solid defence | Wolfe Creek Crater, Australia (© Abstract Aerial Art/Getty Images) | [![Rock-solid defence](https://www.bing.com/th?id=OHR.WolfeCrater_EN-IN2493314424_320x240.jpg)](https://www.bing.com/th?id=OHR.WolfeCrater_EN-IN2493314424_UHD.jpg) |
 
 ## 🗽 [Inglese (Stati Uniti)](bing-UHD-en-US-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-06-29 | Flying the flag for Pride | Rainbow flags at New York Pride (© Alan Schein/Getty Images) | [![Flying the flag for Pride](https://www.bing.com/th?id=OHR.PrideParade_EN-US9405333794_320x240.jpg)](https://www.bing.com/th?id=OHR.PrideParade_EN-US9405333794_UHD.jpg) |
-| 2025-10-09 | Camouflage in motion | Day octopus in the waters off Maui, Hawaii (© Dave Fleetham/plainpicture) | [![Camouflage in motion](https://www.bing.com/th?id=OHR.OctopusCyanea_EN-US0194861123_320x240.jpg)](https://www.bing.com/th?id=OHR.OctopusCyanea_EN-US0194861123_UHD.jpg) |
-| 2025-02-02 | Roots of freedom | National Museum of African American History & Culture, Washington, DC (© BrianPIrwin/Shutterstock) | [![Roots of freedom](https://www.bing.com/th?id=OHR.AfricanMuseumDC_EN-US9749048351_320x240.jpg)](https://www.bing.com/th?id=OHR.AfricanMuseumDC_EN-US9749048351_UHD.jpg) |
+| 2025-08-20 | Powered by the sun | Solar Impulse 2 at Kalaeloa Airport, Honolulu, Hawaii (© Solar Impulse/Revillard/Sipa/Shutterstock) | [![Powered by the sun](https://www.bing.com/th?id=OHR.SolarAviation_EN-US1940905760_320x240.jpg)](https://www.bing.com/th?id=OHR.SolarAviation_EN-US1940905760_UHD.jpg) |
+| 2025-11-21 | Sketched into history | Artist Saype poses with his land art painting at UN Headquarters, Geneva, Switzerland (© Valentin Flauraud/EPA-EFE/Shutterstock) | [![Sketched into history](https://www.bing.com/th?id=OHR.SaypeGeneva_EN-US6121087903_320x240.jpg)](https://www.bing.com/th?id=OHR.SaypeGeneva_EN-US6121087903_UHD.jpg) |
+| 2025-08-23 | Nature's green quilt | Rolling hills of the Palouse, Washington (© svetlana57/Getty Images) | [![Nature's green quilt](https://www.bing.com/th?id=OHR.PalouseWA_EN-US2419102005_320x240.jpg)](https://www.bing.com/th?id=OHR.PalouseWA_EN-US2419102005_UHD.jpg) |
 
 ## 🐓 [Francese (Francia)](bing-UHD-fr-FR-2025.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2025-04-09 | L’île aux mille saveurs méditerranéennes | Heure bleue à Naxos, Cyclades, Grèce (© Sizun Eye/Getty Images) | [![L’île aux mille saveurs méditerranéennes](https://www.bing.com/th?id=OHR.BlueNaxos_FR-FR7466920458_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueNaxos_FR-FR7466920458_UHD.jpg) |
-| 2025-02-10 | Un p’tit coin d’parapluie... | Installation artistique de parapluies, Borough Market, Londres, Angleterre (© Malcolm P Chapman/Getty Images) | [![Un p’tit coin d’parapluie...](https://www.bing.com/th?id=OHR.UmbrellaDay_FR-FR6755683409_320x240.jpg)](https://www.bing.com/th?id=OHR.UmbrellaDay_FR-FR6755683409_UHD.jpg) |
-| 2025-10-02 | Grand Teton, grande émotion | Site naturel de Oxbow Bend, parc national du Grand Teton, Wyoming, États-Unis (© DanitaDelimont.com/AWL Images/SuperStock) | [![Grand Teton, grande émotion](https://www.bing.com/th?id=OHR.OxbowBend_FR-FR2570017898_320x240.jpg)](https://www.bing.com/th?id=OHR.OxbowBend_FR-FR2570017898_UHD.jpg) |
+| 2025-04-21 | Le gardien de la Voie Lactée | Arbres de Josué sous la Voie lactée, Californie, États-Unis (© Chao Zhang/Getty Images) | [![Le gardien de la Voie Lactée](https://www.bing.com/th?id=OHR.JoshuaStars_FR-FR1134604793_320x240.jpg)](https://www.bing.com/th?id=OHR.JoshuaStars_FR-FR1134604793_UHD.jpg) |
+| 2025-12-29 | La ville aux mille et une églises | Église Saint-Grégoire à Ani, Kars, Turquie (© Kenan Talas/Getty Images) | [![La ville aux mille et une églises](https://www.bing.com/th?id=OHR.AniTurkey_FR-FR6681755589_320x240.jpg)](https://www.bing.com/th?id=OHR.AniTurkey_FR-FR6681755589_UHD.jpg) |
+| 2025-08-03 | Les petits soleils des champs | Des tournesols en fleurs dans un champ en été (© Arsgera/Shutterstock) | [![Les petits soleils des champs](https://www.bing.com/th?id=OHR.HappySunflower_FR-FR0643817668_320x240.jpg)](https://www.bing.com/th?id=OHR.HappySunflower_FR-FR0643817668_UHD.jpg) |
 
 ## ⭐ [Italiano (Italia)](bing-UHD-it-IT-2025.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2025-06-08 | Tutti per uno, uno per tutti! | Leoni marini di Steller, Isola di Vancouver, British Columbia, Canada (© Steve Woods Photography/Getty Images) | [![Tutti per uno, uno per tutti!](https://www.bing.com/th?id=OHR.StellarSeaLions_IT-IT5341813083_320x240.jpg)](https://www.bing.com/th?id=OHR.StellarSeaLions_IT-IT5341813083_UHD.jpg) |
-| 2025-10-05 | Festeggiamo la saggezza | Civetta capogrosso in una foresta dell'Europa centrale (© Ondrej Prosicky/Alamy) | [![Festeggiamo la saggezza](https://www.bing.com/th?id=OHR.TeacherOwl_IT-IT7269776472_320x240.jpg)](https://www.bing.com/th?id=OHR.TeacherOwl_IT-IT7269776472_UHD.jpg) |
-| 2025-12-14 | Spirito natalizio | Gnomi fatti a mano in un mercatino di Natale (© Veronika Seppanen/Shutterstock) | [![Spirito natalizio](https://www.bing.com/th?id=OHR.ChristmasGnomes_IT-IT0880472693_320x240.jpg)](https://www.bing.com/th?id=OHR.ChristmasGnomes_IT-IT0880472693_UHD.jpg) |
+| 2025-11-24 | Segreti in pietra | Forte di Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Segreti in pietra](https://www.bing.com/th?id=OHR.GwailorFort_IT-IT0586993308_320x240.jpg)](https://www.bing.com/th?id=OHR.GwailorFort_IT-IT0586993308_UHD.jpg) |
+| 2025-06-29 | Sussurri Tropicali | Laguna blu di Pulau Ay, Isole Banda, Indonesia (© fabio lamanna/Alamy Stock Photo) | [![Sussurri Tropicali](https://www.bing.com/th?id=OHR.BandaIsland_IT-IT2071858356_320x240.jpg)](https://www.bing.com/th?id=OHR.BandaIsland_IT-IT2071858356_UHD.jpg) |
+| 2025-10-09 | Universo in Fiore | I Pilastri della Creazione visti dal telescopio spaziale James Webb (© NASA) | [![Universo in Fiore](https://www.bing.com/th?id=OHR.WebbPillars_IT-IT0673029544_320x240.jpg)](https://www.bing.com/th?id=OHR.WebbPillars_IT-IT0673029544_UHD.jpg) |
 
 ## 🌸 [Giapponese (Giappone)](bing-UHD-ja-JP-2025.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2025-09-22 | 色とりどりのくちばしを持つオオハシ | サンショクキムネオオハシ, コスタリカ (© Juan Carlos Vindas/Getty Images) | [![色とりどりのくちばしを持つオオハシ](https://www.bing.com/th?id=OHR.ToucanForest_JA-JP8804759807_320x240.jpg)](https://www.bing.com/th?id=OHR.ToucanForest_JA-JP8804759807_UHD.jpg) |
-| 2025-08-10 | 今日は世界ライオンの日 | マサイマラ国立保護区のライオン, ケニア (© Tandem Stock/Adobe Stock) | [![今日は世界ライオンの日](https://www.bing.com/th?id=OHR.LionessKenya_JA-JP1487330341_320x240.jpg)](https://www.bing.com/th?id=OHR.LionessKenya_JA-JP1487330341_UHD.jpg) |
-| 2025-12-30 | 夕陽に染まる空を舞う冬の使者 | 古徳沼, 茨城県 那珂市 (© Martin Bailey/Shutterstock) | [![夕陽に染まる空を舞う冬の使者](https://www.bing.com/th?id=OHR.JapanSwans_JA-JP3625883145_320x240.jpg)](https://www.bing.com/th?id=OHR.JapanSwans_JA-JP3625883145_UHD.jpg) |
+| 2025-02-02 | 今日はグラウンドホッグデー | アルプスマーモット, 米国 ペンシルバニア州 (© Jonas Fichtner-Pflaum/Getty Images) | [![今日はグラウンドホッグデー](https://www.bing.com/th?id=OHR.AustriaMarmot_JA-JP6210470300_320x240.jpg)](https://www.bing.com/th?id=OHR.AustriaMarmot_JA-JP6210470300_UHD.jpg) |
+| 2025-04-09 | ギリシャ神話に登場する伝説の島 | ナクソス島, ギリシャ (© Sizun Eye/Getty Images) | [![ギリシャ神話に登場する伝説の島](https://www.bing.com/th?id=OHR.BlueNaxos_JA-JP3919761085_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueNaxos_JA-JP3919761085_UHD.jpg) |
+| 2025-02-10 | カラフルな傘が広がる「アンブレラスカイ」 | バラマーケット, イギリス ロンドン (© Malcolm P Chapman/Getty Images) | [![カラフルな傘が広がる「アンブレラスカイ」](https://www.bing.com/th?id=OHR.UmbrellaDay_JA-JP2687142465_320x240.jpg)](https://www.bing.com/th?id=OHR.UmbrellaDay_JA-JP2687142465_UHD.jpg) |
 
 ## 🐉 [Cinese semplificato (Cina)](bing-UHD-zh-CN-2025.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2025-02-26 | 苏格兰战略的最佳体现 | 莱奇湖上的斯托克尔城堡，阿盖尔郡，苏格兰 (© WLDavies/Getty Images) | [![苏格兰战略的最佳体现](https://www.bing.com/th?id=OHR.ArgyllStalker_ZH-CN0970395078_320x240.jpg)](https://www.bing.com/th?id=OHR.ArgyllStalker_ZH-CN0970395078_UHD.jpg) |
-| 2025-10-20 | 慢节奏的生活 | 霍氏树懒，厄瓜多尔 (© Murray Cooper/Minden Pictures) | [![慢节奏的生活](https://www.bing.com/th?id=OHR.HoffmansSloth_ZH-CN7563408641_320x240.jpg)](https://www.bing.com/th?id=OHR.HoffmansSloth_ZH-CN7563408641_UHD.jpg) |
-| 2025-03-08 | 原始纯净的自然天堂 | 石勒苏益格-荷尔斯泰因州瓦登海国家公园，德国 (© 3quarks/Getty Images) | [![原始纯净的自然天堂](https://www.bing.com/th?id=OHR.WaddenSeaBiosphereReserve_ZH-CN9012125146_320x240.jpg)](https://www.bing.com/th?id=OHR.WaddenSeaBiosphereReserve_ZH-CN9012125146_UHD.jpg) |
+| 2025-10-02 | 法定自然区 | 蛇河上的牛轭湖, 大提顿国家公园, 怀俄明州, 美国 (© DanitaDelimont.com/AWL Images/SuperStock) | [![法定自然区](https://www.bing.com/th?id=OHR.OxbowBend_ZH-CN7211791969_320x240.jpg)](https://www.bing.com/th?id=OHR.OxbowBend_ZH-CN7211791969_UHD.jpg) |
+| 2025-06-08 | 来自彼岸的问候 | 北海狮, 温哥华岛, 不列颠哥伦比亚省, 加拿大 (© Steve Woods Photography/Getty Images) | [![来自彼岸的问候](https://www.bing.com/th?id=OHR.StellarSeaLions_ZH-CN2859514359_320x240.jpg)](https://www.bing.com/th?id=OHR.StellarSeaLions_ZH-CN2859514359_UHD.jpg) |
+| 2025-10-05 | 庆祝智慧！ | 中欧森林里的鬼鸮 (© Ondrej Prosicky/Alamy) | [![庆祝智慧！](https://www.bing.com/th?id=OHR.TeacherOwl_ZH-CN8289875605_320x240.jpg)](https://www.bing.com/th?id=OHR.TeacherOwl_ZH-CN8289875605_UHD.jpg) |
 

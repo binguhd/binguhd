@@ -1,6 +1,6 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2024
 
-> 最后更新：2026-11-29 08:53:08 UTC
+> 最后更新：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2024.md) | [en-CA](README-en-CA-2024.md) | [en-GB](README-en-GB-2024.md) | [en-IN](README-en-IN-2024.md) | [en-US](README-en-US-2024.md) | [fr-FR](README-fr-FR-2024.md) | [it-IT](README-it-IT-2024.md) | [ja-JP](README-ja-JP-2024.md) | [zh-CN](README-zh-CN-2024.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2024-11-08 | Das Land aus Feuer und Eis | Luftaufnahme von Gletscherflüssen in Island (© rybarmarekk/Shutterstock) | [![Das Land aus Feuer und Eis](https://www.bing.com/th?id=OHR.GlacialRivers_DE-DE4755000150_320x240.jpg)](https://www.bing.com/th?id=OHR.GlacialRivers_DE-DE4755000150_UHD.jpg) |
-| 2024-04-19 | Antike Rituale und Heidenfeste | Der Ring von Brodgar, Orkney, Schottland (© Paul Williams - FunkyStock/Getty Images) | [![Antike Rituale und Heidenfeste](https://www.bing.com/th?id=OHR.OrkneyStones_DE-DE4276550885_320x240.jpg)](https://www.bing.com/th?id=OHR.OrkneyStones_DE-DE4276550885_UHD.jpg) |
-| 2024-05-24 | Bis zur Spitze | Añisclo-Schlucht, Nationalpark Ordesa y Monte Perdido, Huesca, Spanien (© Marisa Estivill/Shutterstock) | [![Bis zur Spitze](https://www.bing.com/th?id=OHR.OrdesaNationalPark_DE-DE9218921574_320x240.jpg)](https://www.bing.com/th?id=OHR.OrdesaNationalPark_DE-DE9218921574_UHD.jpg) |
+| 2024-03-14 | Pi mal Daumen | Wat Phra Ngam, Geschichtspark Ayutthaya, Thailand (© boonchai wedmakawand/Alamy Stock Photo) | [![Pi mal Daumen](https://www.bing.com/th?id=OHR.AyutthayaTree_DE-DE1912781060_320x240.jpg)](https://www.bing.com/th?id=OHR.AyutthayaTree_DE-DE1912781060_UHD.jpg) |
+| 2024-05-13 | Weite Himmel, unendliche Schluchten | Fischfluss-Canyon, Namibia (© R. M. Nunes/Getty Images) | [![Weite Himmel, unendliche Schluchten](https://www.bing.com/th?id=OHR.NamibiaCanyon_DE-DE8827731731_320x240.jpg)](https://www.bing.com/th?id=OHR.NamibiaCanyon_DE-DE8827731731_UHD.jpg) |
+| 2024-07-26 | Mögen die Spiele beginnen! | Pont Neuf über der Seine, Paris, Frankreich (© f11photo/Getty Images) | [![Mögen die Spiele beginnen!](https://www.bing.com/th?id=OHR.PontNeuf_DE-DE3491182844_320x240.jpg)](https://www.bing.com/th?id=OHR.PontNeuf_DE-DE3491182844_UHD.jpg) |
 
 ## 🍁 [英语（加拿大）](bing-UHD-en-CA-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-10-04 | Grand gesture of love | Taj Mahal in Agra, Uttar Pradesh, India (© Tanarch/Getty Images) | [![Grand gesture of love](https://www.bing.com/th?id=OHR.TajMahalReflection_EN-CA5616417702_320x240.jpg)](https://www.bing.com/th?id=OHR.TajMahalReflection_EN-CA5616417702_UHD.jpg) |
-| 2024-09-04 | Unspoiled beauty for all | Crystal Lake in the Enchantments, Alpine Lakes Wilderness, Washington (© Mitch Pittman/Tandem Stills + Motion) | [![Unspoiled beauty for all](https://www.bing.com/th?id=OHR.AlpineLakes_EN-CA4889089553_320x240.jpg)](https://www.bing.com/th?id=OHR.AlpineLakes_EN-CA4889089553_UHD.jpg) |
-| 2024-04-02 | Don't believe your eyes | 'Vanishing Point' by French street artist JR on the facade of Palazzo Farnese, Rome, Italy (© Fabrizio Troiani/Alamy) | [![Don't believe your eyes](https://www.bing.com/th?id=OHR.PalazzoFarnese_EN-CA0548986466_320x240.jpg)](https://www.bing.com/th?id=OHR.PalazzoFarnese_EN-CA0548986466_UHD.jpg) |
+| 2024-06-30 | Corsican win this race | Cyclists in the 2013 Tour de France, Corsica, France (© Pascal Pochard-Casabianca/AFP via Getty Images) | [![Corsican win this race](https://www.bing.com/th?id=OHR.TourCorsica_EN-CA6661370949_320x240.jpg)](https://www.bing.com/th?id=OHR.TourCorsica_EN-CA6661370949_UHD.jpg) |
+| 2024-10-09 | Ocean's eight | Mototi octopus, Lembeh Strait, Indonesia (© Howard Chew/Alamy Stock Photo) | [![Ocean's eight](https://www.bing.com/th?id=OHR.MototiOctopus_EN-CA0168451476_320x240.jpg)](https://www.bing.com/th?id=OHR.MototiOctopus_EN-CA0168451476_UHD.jpg) |
+| 2024-04-14 | Canopy of blossoms | Cherry blossoms in Queen Elizabeth Park, Vancouver (© Yun Han Xu/Moment Open/Getty Images) | [![Canopy of blossoms](https://www.bing.com/th?id=OHR.SakuraDaysJapanFair_EN-CA3687472576_320x240.jpg)](https://www.bing.com/th?id=OHR.SakuraDaysJapanFair_EN-CA3687472576_UHD.jpg) |
 
 ## 🌹 [英语（英国）](bing-UHD-en-GB-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-02-25 | Whispers of spring | Almond trees in full bloom, California, USA (© Jeffrey Lewis/Tandem Stills + Motion) | [![Whispers of spring](https://www.bing.com/th?id=OHR.AlmondBloom_EN-GB1597354160_320x240.jpg)](https://www.bing.com/th?id=OHR.AlmondBloom_EN-GB1597354160_UHD.jpg) |
-| 2024-05-16 | Photon pavilion | 'Feelings are Facts,' by artist Olafur Eliasson and architect Ma Yansong, Beijing, China (© Feng Li/Getty Images News) | [![Photon pavilion](https://www.bing.com/th?id=OHR.DayOfLight_EN-GB6642931428_320x240.jpg)](https://www.bing.com/th?id=OHR.DayOfLight_EN-GB6642931428_UHD.jpg) |
-| 2024-11-02 | A proud heritage | Aerial view of vineyards in autumn, Varnhalt, Black Forest, Germany (© Sabine Gerold/Amazing Aerial Agency) | [![A proud heritage](https://www.bing.com/th?id=OHR.VineyardsBlackForestFall_EN-GB0455898190_320x240.jpg)](https://www.bing.com/th?id=OHR.VineyardsBlackForestFall_EN-GB0455898190_UHD.jpg) |
+| 2024-11-08 | Wolves in the wild | Vancouver Coastal Sea wolves in Great Bear Rainforest, British Columbia, Canada (© Nick Garbutt/Alamy Stock Photo) | [![Wolves in the wild](https://www.bing.com/th?id=OHR.CanadaWolves_EN-GB5040698081_320x240.jpg)](https://www.bing.com/th?id=OHR.CanadaWolves_EN-GB5040698081_UHD.jpg) |
+| 2024-04-18 | Wall of fame | Medieval city walls, Ávila, Spain (© Scott Suriano/Getty Images) | [![Wall of fame](https://www.bing.com/th?id=OHR.AvilaSpain_EN-GB3098487745_320x240.jpg)](https://www.bing.com/th?id=OHR.AvilaSpain_EN-GB3098487745_UHD.jpg) |
+| 2024-05-23 | Looking for a shell-ter | Indian star tortoise, Sri Lanka (© Robin Chittenden/Minden Pictures) | [![Looking for a shell-ter](https://www.bing.com/th?id=OHR.IndianStarTortoise_EN-GB7128491716_320x240.jpg)](https://www.bing.com/th?id=OHR.IndianStarTortoise_EN-GB7128491716_UHD.jpg) |
 
 ## 🦁 [英语（印度）](bing-UHD-en-IN-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-09-20 | A buccaneer's final haven | Ocracoke Lighthouse on Ocracoke Island, North Carolina, USA (© Chansak Joe/Getty Images) | [![A buccaneer's final haven](https://www.bing.com/th?id=OHR.OcracokeLight_EN-IN6376239162_320x240.jpg)](https://www.bing.com/th?id=OHR.OcracokeLight_EN-IN6376239162_UHD.jpg) |
-| 2024-03-24 | Could you scoot over a little, please? | Silvereyes on a cherry blossom branch, South Korea (© TigerSeo/Getty Images) | [![Could you scoot over a little, please?](https://www.bing.com/th?id=OHR.WhiteEyes_EN-IN1161324930_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteEyes_EN-IN1161324930_UHD.jpg) |
-| 2024-12-11 | The triumphant trio | Tre Cime di Lavaredo, Italy (© Daniel Maran/Getty Images) | [![The triumphant trio](https://www.bing.com/th?id=OHR.DolomitesSky_EN-IN3020670588_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesSky_EN-IN3020670588_UHD.jpg) |
+| 2024-10-04 | A blue moon | Jupiter's icy moon Europa (© NASA/JPL-Caltech/SETI Institute) | [![A blue moon](https://www.bing.com/th?id=OHR.EuropaMoon_EN-IN7952428847_320x240.jpg)](https://www.bing.com/th?id=OHR.EuropaMoon_EN-IN7952428847_UHD.jpg) |
+| 2024-09-04 | Birds of a feather hoot together | Dusky eagle-owls, Pakistan (© zahoor salmi/Getty Images) | [![Birds of a feather hoot together](https://www.bing.com/th?id=OHR.DuskyOwls_EN-IN2854960722_320x240.jpg)](https://www.bing.com/th?id=OHR.DuskyOwls_EN-IN2854960722_UHD.jpg) |
+| 2024-04-02 | Beneath a ray of light | Beech trees and wild anemones, Jutland, Denmark (© Nick Brundle Photography/Getty Images) | [![Beneath a ray of light](https://www.bing.com/th?id=OHR.JutlandSpring_EN-IN7251097604_320x240.jpg)](https://www.bing.com/th?id=OHR.JutlandSpring_EN-IN7251097604_UHD.jpg) |
 
 ## 🗽 [英语（美国）](bing-UHD-en-US-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-12-06 | The rise of tufa | Tufa formations in Mono Lake, California (© Susanna Patras/TANDEM Stills + Motion) | [![The rise of tufa](https://www.bing.com/th?id=OHR.MonoTufa_EN-US7607210506_320x240.jpg)](https://www.bing.com/th?id=OHR.MonoTufa_EN-US7607210506_UHD.jpg) |
-| 2024-06-18 | Spread the pollen | Green-crowned brilliant hummingbird with giant thistle, Cerro de la Muerte, Costa Rica (© adrian hepworth/Alamy) | [![Spread the pollen](https://www.bing.com/th?id=OHR.HummingThistle_EN-US9897642087_320x240.jpg)](https://www.bing.com/th?id=OHR.HummingThistle_EN-US9897642087_UHD.jpg) |
-| 2024-05-15 | Rocking in the deep | Walkway leading into the Big Room, Carlsbad Caverns, New Mexico (© Doug Meek/Getty Images) | [![Rocking in the deep](https://www.bing.com/th?id=OHR.CarlsbadNP_EN-US2282243740_320x240.jpg)](https://www.bing.com/th?id=OHR.CarlsbadNP_EN-US2282243740_UHD.jpg) |
+| 2024-02-27 | Deeply chasm-matic | Grand Canyon National Park, Arizona (© Jeremy Janus/Getty Images) | [![Deeply chasm-matic](https://www.bing.com/th?id=OHR.GrandCanyonWinter_EN-US3010552047_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandCanyonWinter_EN-US3010552047_UHD.jpg) |
+| 2024-05-17 | Into the light | 'Feelings are Facts,' by artist Olafur Eliasson and architect Ma Yansong, Beijing, China (© Feng Li/Getty Images News) | [![Into the light](https://www.bing.com/th?id=OHR.DayOfLight_EN-US1723401316_320x240.jpg)](https://www.bing.com/th?id=OHR.DayOfLight_EN-US1723401316_UHD.jpg) |
+| 2024-11-02 | Celebrating America's Native heritage | Pueblo ruins, Hovenweep National Monument, Utah (© Alan Majchrowicz/Getty Images) | [![Celebrating America's Native heritage](https://www.bing.com/th?id=OHR.HovenweepRuins_EN-US3883549583_320x240.jpg)](https://www.bing.com/th?id=OHR.HovenweepRuins_EN-US3883549583_UHD.jpg) |
 
 ## 🐓 [法语（法国）](bing-UHD-fr-FR-2024.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2024-10-12 | Le cousin d’Amérique | Canard branchu, Québec, Canada (© Maxime Riendeau/Getty Images) | [![Le cousin d’Amérique](https://www.bing.com/th?id=OHR.QuebecDuck_FR-FR4323551846_320x240.jpg)](https://www.bing.com/th?id=OHR.QuebecDuck_FR-FR4323551846_UHD.jpg) |
-| 2024-11-10 | La flamboyance en vol | Les Sables-d'Olonne, la Tour d'Arundel, le casino, le fort Saint-Nicolas et le chenal menant au port (© Leroy Francis/Hemis/Alamy Stock Photo) | [![La flamboyance en vol](https://www.bing.com/th?id=OHR.VendeeGlobe_FR-FR8019139667_320x240.jpg)](https://www.bing.com/th?id=OHR.VendeeGlobe_FR-FR8019139667_UHD.jpg) |
-| 2024-01-04 | Là où les rêves deviennent réalité ! | Pont du Golden Gate, San Francisco, Californie, États-Unis (© Jim Patterson/Tandem Stills + Motion) | [![Là où les rêves deviennent réalité !](https://www.bing.com/th?id=OHR.GoldenGateLight_FR-FR0705317378_320x240.jpg)](https://www.bing.com/th?id=OHR.GoldenGateLight_FR-FR0705317378_UHD.jpg) |
+| 2024-09-20 | L'ultime refuge des flibustiers | Phare de l’île d'Ocracoke, Caroline du Nord, États-Unis (© Chansak Joe/Getty Images) | [![L'ultime refuge des flibustiers](https://www.bing.com/th?id=OHR.OcracokeLight_FR-FR4610560475_320x240.jpg)](https://www.bing.com/th?id=OHR.OcracokeLight_FR-FR4610560475_UHD.jpg) |
+| 2024-03-24 | Prêt pour l’atterrissage ! | Zostérops du Japon sur une branche de cerisier en fleur, Corée du Sud (© TigerSeo/Getty Images) | [![Prêt pour l’atterrissage !](https://www.bing.com/th?id=OHR.WhiteEyes_FR-FR8585803906_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteEyes_FR-FR8585803906_UHD.jpg) |
+| 2024-12-11 | Les géants des Dolomites italiennes | Tre Cime di Lavaredo, Italie (© Daniel Maran/Getty Images) | [![Les géants des Dolomites italiennes](https://www.bing.com/th?id=OHR.DolomitesSky_FR-FR2183933361_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesSky_FR-FR2183933361_UHD.jpg) |
 
 ## ⭐ [意大利语（意大利）](bing-UHD-it-IT-2024.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2024-12-08 | Una fiaba natalizia? | Santa Lucia, Belluno, Veneto (© Moreno Geremetta/Mauritius images GmbH/Alamy Stock Photo) | [![Una fiaba natalizia?](https://www.bing.com/th?id=OHR.PonteDeellImmacolata_IT-IT7974246156_320x240.jpg)](https://www.bing.com/th?id=OHR.PonteDeellImmacolata_IT-IT7974246156_UHD.jpg) |
-| 2024-06-24 | Vulcani d'acqua? | Laghi del cratere vulcanico di Kelimutu, Flores, Indonesia (© Shane P. White/Minden Pictures) | [![Vulcani d'acqua?](https://www.bing.com/th?id=OHR.FloresIsland_IT-IT4545607892_320x240.jpg)](https://www.bing.com/th?id=OHR.FloresIsland_IT-IT4545607892_UHD.jpg) |
-| 2024-02-25 | Un raggio di sole nella nebbia | Nebbia nella valle Cowichan a Vancouver Island, Columbia Britannica, Canada (© Kevin Oke/Alamy) | [![Un raggio di sole nella nebbia](https://www.bing.com/th?id=OHR.MtPrevostDuncan_IT-IT3250174651_320x240.jpg)](https://www.bing.com/th?id=OHR.MtPrevostDuncan_IT-IT3250174651_UHD.jpg) |
+| 2024-12-06 | Felice anniversario! | Città vecchia di Helsinki, Finlandia (© Oleksiy Mark/Shutterstock) | [![Felice anniversario!](https://www.bing.com/th?id=OHR.HelsinkiDusk_IT-IT9045834080_320x240.jpg)](https://www.bing.com/th?id=OHR.HelsinkiDusk_IT-IT9045834080_UHD.jpg) |
+| 2024-06-18 | Strade scandinave | Campi di lupini e una chiesa all'alba, penisola di Snæfellsnes, Islanda (© Matteo Colombo/Getty Images) | [![Strade scandinave](https://www.bing.com/th?id=OHR.LupinIceland_IT-IT2902162777_320x240.jpg)](https://www.bing.com/th?id=OHR.LupinIceland_IT-IT2902162777_UHD.jpg) |
+| 2024-05-15 | Persi in una terra azzurra e meravigliosa | La città blu di Jodhpur, India (© cinoby/Getty Images) | [![Persi in una terra azzurra e meravigliosa](https://www.bing.com/th?id=OHR.BlueCityIndia_IT-IT7121297677_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueCityIndia_IT-IT7121297677_UHD.jpg) |
 
 ## 🌸 [日语（日本）](bing-UHD-ja-JP-2024.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2024-12-11 | 今日は国際山岳デー | トレ・チーメ・ディ・ラヴァレード, イタリア (© Daniel Maran/Getty Images) | [![今日は国際山岳デー](https://www.bing.com/th?id=OHR.DolomitesSky_JA-JP9035342357_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesSky_JA-JP9035342357_UHD.jpg) |
-| 2024-09-25 | 地球最大の巨木セコイアデンドロン | セコイア国立公園, 米国 カリフォルニア州 (© Galyna Andrushko/Shutterstock) | [![地球最大の巨木セコイアデンドロン](https://www.bing.com/th?id=OHR.GiantSequoias_JA-JP1712203970_320x240.jpg)](https://www.bing.com/th?id=OHR.GiantSequoias_JA-JP1712203970_UHD.jpg) |
-| 2024-12-21 | 今日は冬至 | ライトアップされた青い池, 北海道 美瑛町 (© Sean Pavone/Alamy Stock Photo) | [![今日は冬至](https://www.bing.com/th?id=OHR.BluePond2024_JA-JP2198755551_320x240.jpg)](https://www.bing.com/th?id=OHR.BluePond2024_JA-JP2198755551_UHD.jpg) |
+| 2024-10-12 | 今日は「世界渡り鳥の日」 | アメリカオシ, カナダ ケベック州 (© Maxime Riendeau/Getty Images) | [![今日は「世界渡り鳥の日」](https://www.bing.com/th?id=OHR.QuebecDuck_JA-JP7270367085_320x240.jpg)](https://www.bing.com/th?id=OHR.QuebecDuck_JA-JP7270367085_UHD.jpg) |
+| 2024-11-10 | 上空から見たフラミンゴたちの群舞 | ユカタン半島のベニイロフラミンゴ, メキシコ  (© Claudio Contreras/NPL/Minden Pictures) | [![上空から見たフラミンゴたちの群舞](https://www.bing.com/th?id=OHR.YucatanFlamingos_JA-JP2002783035_320x240.jpg)](https://www.bing.com/th?id=OHR.YucatanFlamingos_JA-JP2002783035_UHD.jpg) |
+| 2024-01-04 | ライトアップされた美しい吊り橋 | ゴールデン・ゲート・ブリッジ, 米国 サンフランシスコ (© Jim Patterson/Tandem Stills + Motion) | [![ライトアップされた美しい吊り橋](https://www.bing.com/th?id=OHR.GoldenGateLight_JA-JP2205373586_320x240.jpg)](https://www.bing.com/th?id=OHR.GoldenGateLight_JA-JP2205373586_UHD.jpg) |
 
 ## 🐉 [简体中文（中国）](bing-UHD-zh-CN-2024.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2024-09-21 | 为慕尼黑啤酒节干杯！ | Oktoberfest in Munich at sunset (© AllesSuper21/iStock/Getty Images) | [![为慕尼黑啤酒节干杯！](https://www.bing.com/th?id=OHR.MunichBeerfest_ZH-CN0304560562_320x240.jpg)](https://www.bing.com/th?id=OHR.MunichBeerfest_ZH-CN0304560562_UHD.jpg) |
-| 2024-02-05 | 唤醒沉睡的湖泊 | 从奥索伊尼察观景点看日出时的布莱德湖，斯洛文尼亚 (© Rasica/Getty Images) | [![唤醒沉睡的湖泊](https://www.bing.com/th?id=OHR.LakeBledSunrise_ZH-CN5580697031_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeBledSunrise_ZH-CN5580697031_UHD.jpg) |
-| 2024-04-12 | 一座天然拱门 | 拱门国家公园，犹他州，美国 (© Anthony Heflin/Shutterstock) | [![一座天然拱门](https://www.bing.com/th?id=OHR.SunsetArchesNP_ZH-CN9875945974_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetArchesNP_ZH-CN9875945974_UHD.jpg) |
+| 2024-12-08 | 巴黎圣母院再度回归 | 巴黎圣母院，巴黎，法国 (© Julien Fromentin/Getty Images) | [![巴黎圣母院再度回归](https://www.bing.com/th?id=OHR.ReopeningNotreDame_ZH-CN6512133762_320x240.jpg)](https://www.bing.com/th?id=OHR.ReopeningNotreDame_ZH-CN6512133762_UHD.jpg) |
+| 2024-06-24 | 让人心旷神怡的美景 | 克里穆图的火山口湖，弗洛勒斯岛，印度尼西亚 (© Shane P. White/Minden Pictures) | [![让人心旷神怡的美景](https://www.bing.com/th?id=OHR.FloresIsland_ZH-CN6930246149_320x240.jpg)](https://www.bing.com/th?id=OHR.FloresIsland_ZH-CN6930246149_UHD.jpg) |
+| 2024-02-25 | 薄雾笼罩 | 考伊琴山谷的薄雾，温哥华岛，加拿大不列颠哥伦比亚省 (© Kevin Oke/Alamy) | [![薄雾笼罩](https://www.bing.com/th?id=OHR.MtPrevostDuncan_ZH-CN2333619635_320x240.jpg)](https://www.bing.com/th?id=OHR.MtPrevostDuncan_ZH-CN2333619635_UHD.jpg) |
 

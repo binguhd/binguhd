@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2023
 
-> 最終更新：2026-11-29 08:53:08 UTC
+> 最終更新：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2023.md) | [en-CA](README-en-CA-2023.md) | [en-GB](README-en-GB-2023.md) | [en-IN](README-en-IN-2023.md) | [en-US](README-en-US-2023.md) | [fr-FR](README-fr-FR-2023.md) | [it-IT](README-it-IT-2023.md) | [ja-JP](README-ja-JP-2023.md) | [zh-CN](README-zh-CN-2023.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2023-04-30 | Swing Jazz Swing | Preservation Hall, New Orleans, Louisiana, USA (© Cosmo Condina North America/Alamy) | [![Swing Jazz Swing](https://www.bing.com/th?id=OHR.ExteriorPreservationHall_DE-DE8207516768_320x240.jpg)](https://www.bing.com/th?id=OHR.ExteriorPreservationHall_DE-DE8207516768_UHD.jpg) |
+| 2023-12-16 | Sternen-Gewölbe | Festlich beleuchtete Marktkirche, Hannover, Niedersachsen (© picture alliance/Alamy) | [![Sternen-Gewölbe](https://www.bing.com/th?id=OHR.FestivelyIlluminated_DE-DE8371347371_320x240.jpg)](https://www.bing.com/th?id=OHR.FestivelyIlluminated_DE-DE8371347371_UHD.jpg) |
+| 2023-07-07 | Die Lieblingsfrucht eines Schokoladenliebhabers | Kakaobohnen aus Ambanja, Madagaskar (© pierivb/Getty Images) | [![Die Lieblingsfrucht eines Schokoladenliebhabers](https://www.bing.com/th?id=OHR.CocoaPods_DE-DE2913342823_320x240.jpg)](https://www.bing.com/th?id=OHR.CocoaPods_DE-DE2913342823_UHD.jpg) |
 | 2023-05-22 | Schützen wir die biologische Vielfalt unserer Heimat | Arenal Vulkan, Monteverde, Costa Rica (© Kevin Wells/Getty Images) | [![Schützen wir die biologische Vielfalt unserer Heimat](https://www.bing.com/th?id=OHR.BiodiverseCostaRica_DE-DE1731534946_320x240.jpg)](https://www.bing.com/th?id=OHR.BiodiverseCostaRica_DE-DE1731534946_UHD.jpg) |
-| 2023-09-15 | Da simmer dabei, dat ist prima, Viva Colonia! | Luftaufnahme von Köln (© Romas_Photo/Shutterstock) | [![Da simmer dabei, dat ist prima, Viva Colonia!](https://www.bing.com/th?id=OHR.AerialCologne_DE-DE6638991328_320x240.jpg)](https://www.bing.com/th?id=OHR.AerialCologne_DE-DE6638991328_UHD.jpg) |
 
 ## 🍁 [英語（カナダ）](bing-UHD-en-CA-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-09-06 | A digital creation? Nor-way! | Mount Segla, Senja Island, Troms og Finnmark, Norway (© imageBROKER/Moritz Wolf/Getty Images) | [![A digital creation? Nor-way!](https://www.bing.com/th?id=OHR.MountSegla_EN-CA8072268665_320x240.jpg)](https://www.bing.com/th?id=OHR.MountSegla_EN-CA8072268665_UHD.jpg) |
-| 2023-08-23 | A 'standing ovation' to Roman architecture | Amphitheatre of El Jem, Tunisia (© Westend61/Getty Images) | [![A 'standing ovation' to Roman architecture](https://www.bing.com/th?id=OHR.TunisiaAmphitheatre_EN-CA6113114508_320x240.jpg)](https://www.bing.com/th?id=OHR.TunisiaAmphitheatre_EN-CA6113114508_UHD.jpg) |
-| 2023-03-04 | What are these predators doing? | Killer whales in the waters off Spildra, Norway (© Alex Mustard/Minden Pictures) | [![What are these predators doing?](https://www.bing.com/th?id=OHR.OrcaNorway_EN-CA7137099836_320x240.jpg)](https://www.bing.com/th?id=OHR.OrcaNorway_EN-CA7137099836_UHD.jpg) |
+| 2023-08-24 | Making a splash | Skógafoss waterfall, Iceland (© Maridav/Shutterstock) | [![Making a splash](https://www.bing.com/th?id=OHR.SkogafossWaterfall_EN-CA7806747245_320x240.jpg)](https://www.bing.com/th?id=OHR.SkogafossWaterfall_EN-CA7806747245_UHD.jpg) |
+| 2023-09-03 | Stopping for a blossom beverage | Allen's hummingbird, Santa Cruz, California (© mallardg500/Getty Images) | [![Stopping for a blossom beverage](https://www.bing.com/th?id=OHR.TinyHummer_EN-CA4440623117_320x240.jpg)](https://www.bing.com/th?id=OHR.TinyHummer_EN-CA4440623117_UHD.jpg) |
+| 2023-09-27 | Waves for wheels | Venice Beach Skatepark at sunset, Los Angeles, California (© EXTREME-PHOTOGRAPHER/Getty Images) | [![Waves for wheels](https://www.bing.com/th?id=OHR.VeniceSkatePark_EN-CA1676969637_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceSkatePark_EN-CA1676969637_UHD.jpg) |
 
 ## 🌹 [英語（イギリス）](bing-UHD-en-GB-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-07-10 | A scented sea of purple | Field of lavender, Somerset, England (© Doug Chinnery/Getty Images) | [![A scented sea of purple](https://www.bing.com/th?id=OHR.SomersetLavender_EN-GB4406056307_320x240.jpg)](https://www.bing.com/th?id=OHR.SomersetLavender_EN-GB4406056307_UHD.jpg) |
-| 2023-08-16 | On the open ocean road | Overseas Highway in the Florida Keys (© Evgeny Vasenev/Cavan Images) | [![On the open ocean road](https://www.bing.com/th?id=OHR.KeyWestBridge_EN-GB5461803500_320x240.jpg)](https://www.bing.com/th?id=OHR.KeyWestBridge_EN-GB5461803500_UHD.jpg) |
-| 2023-04-23 | The beauty of intricate carvings | Monastery, St. George, Prague (© ArTono/Shutterstock) | [![The beauty of intricate carvings](https://www.bing.com/th?id=OHR.CzechRepublic_EN-GB8472200065_320x240.jpg)](https://www.bing.com/th?id=OHR.CzechRepublic_EN-GB8472200065_UHD.jpg) |
+| 2023-04-29 | An ocean of stars above the desert | Milky Way over Joshua Tree National Park, California (© Schroptschop/Getty Images) | [![An ocean of stars above the desert](https://www.bing.com/th?id=OHR.JTNPMilkyWay_EN-GB5660603519_320x240.jpg)](https://www.bing.com/th?id=OHR.JTNPMilkyWay_EN-GB5660603519_UHD.jpg) |
+| 2023-05-21 | A bridge that holds up history | River Seine, Paris, France (© StockByM/Getty Images) | [![A bridge that holds up history](https://www.bing.com/th?id=OHR.PontdArcole_EN-GB6835023826_320x240.jpg)](https://www.bing.com/th?id=OHR.PontdArcole_EN-GB6835023826_UHD.jpg) |
+| 2023-09-14 | Just two pals horsin’ around | Przewalski's horses, Hustai National Park, Mongolia (© Ondrej Prosicky/Shutterstock) | [![Just two pals horsin’ around](https://www.bing.com/th?id=OHR.MongoliaHorses_EN-GB2849288889_320x240.jpg)](https://www.bing.com/th?id=OHR.MongoliaHorses_EN-GB2849288889_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-03-19 | Who’s the wisest of them all? | Barn owl, England (© Ondrej Prosicky/Getty Images) | [![Who’s the wisest of them all?](https://www.bing.com/th?id=OHR.BarnOwlWinter_EN-IN3777694319_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlWinter_EN-IN3777694319_UHD.jpg) |
-| 2023-01-04 | So close, yet so far | The Earth as seen from the International Space Station (© JSC/NASA) | [![So close, yet so far](https://www.bing.com/th?id=OHR.Perihelion_EN-IN9134939468_320x240.jpg)](https://www.bing.com/th?id=OHR.Perihelion_EN-IN9134939468_UHD.jpg) |
-| 2023-01-24 | The envy of postcards and snowglobes | Colle Santa Lucia in the Dolomites, Italy (© mauritius images GmbH/Alamy) | [![The envy of postcards and snowglobes](https://www.bing.com/th?id=OHR.ColleSantaLucia_EN-IN1640555463_320x240.jpg)](https://www.bing.com/th?id=OHR.ColleSantaLucia_EN-IN1640555463_UHD.jpg) |
+| 2023-09-06 | Ready to drop anchor? | Old Venetian harbour, Rethymno, Crete Island, Greece (© Gatsi/Getty Images) | [![Ready to drop anchor?](https://www.bing.com/th?id=OHR.CreteHarbor_EN-IN7844383498_320x240.jpg)](https://www.bing.com/th?id=OHR.CreteHarbor_EN-IN7844383498_UHD.jpg) |
+| 2023-08-23 | Reaching beyond Earth's boundaries | Full Moon set at dawn, behind Cenotaphs, Orchha, Madhya Pradesh, India (© Vaibhav Tripathi/Alamy Stock Photo) | [![Reaching beyond Earth's boundaries](https://www.bing.com/th?id=OHR.IndiaMoon_EN-IN4180677379_320x240.jpg)](https://www.bing.com/th?id=OHR.IndiaMoon_EN-IN4180677379_UHD.jpg) |
+| 2023-03-04 | The road less taken? | Road to Mount Pico, Portugal (© Marco Bottigelli/Getty Images) | [![The road less taken?](https://www.bing.com/th?id=OHR.PicoVolcano_EN-IN2622183822_320x240.jpg)](https://www.bing.com/th?id=OHR.PicoVolcano_EN-IN2622183822_UHD.jpg) |
 
 ## 🗽 [英語（アメリカ合衆国）](bing-UHD-en-US-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-09-17 | Prost to you and yours! | A beer tent at Oktoberfest in Theresienwiese, Munich, Germany (© Peter Kneffel/picture alliance via Getty Images) | [![Prost to you and yours!](https://www.bing.com/th?id=OHR.OktoberfestWorkers_EN-US5478786117_320x240.jpg)](https://www.bing.com/th?id=OHR.OktoberfestWorkers_EN-US5478786117_UHD.jpg) |
-| 2023-05-20 | On the edge of extinction | Sumatran rhinoceros female eating leaves, Way Kambas National Park, Sumatra, Indonesia (© Cyril Ruoso/Minden Pictures) | [![On the edge of extinction](https://www.bing.com/th?id=OHR.SumatranRhino_EN-US0245305253_320x240.jpg)](https://www.bing.com/th?id=OHR.SumatranRhino_EN-US0245305253_UHD.jpg) |
-| 2023-02-28 | A warm hug in the icy North | Polar bears asleep in Canada (© David Pike/Minden Pictures) | [![A warm hug in the icy North](https://www.bing.com/th?id=OHR.PolarBearFrost_EN-US9888741440_320x240.jpg)](https://www.bing.com/th?id=OHR.PolarBearFrost_EN-US9888741440_UHD.jpg) |
+| 2023-07-11 | A scented sea of purple | Field of lavender, Somerset, England (© Doug Chinnery/Getty Images) | [![A scented sea of purple](https://www.bing.com/th?id=OHR.SomersetLavender_EN-US0165780359_320x240.jpg)](https://www.bing.com/th?id=OHR.SomersetLavender_EN-US0165780359_UHD.jpg) |
+| 2023-08-17 | On the open ocean road | Overseas Highway in the Florida Keys (© Evgeny Vasenev/Cavan Images) | [![On the open ocean road](https://www.bing.com/th?id=OHR.KeyWestBridge_EN-US9752501933_320x240.jpg)](https://www.bing.com/th?id=OHR.KeyWestBridge_EN-US9752501933_UHD.jpg) |
+| 2023-04-24 | A book lover's paradise | Stuttgart Public Library, Germany (© Axel Brunst/Tandem Stills + Motion) | [![A book lover's paradise](https://www.bing.com/th?id=OHR.StuttgartPublicLibrary_EN-US3925069856_320x240.jpg)](https://www.bing.com/th?id=OHR.StuttgartPublicLibrary_EN-US3925069856_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2023.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2023-08-03 | Un joyau couleur turquoise | Réserve Naturelle de Zelenci, Slovénie (© Andrey Danilovich/Getty Images) | [![Un joyau couleur turquoise](https://www.bing.com/th?id=OHR.ZelenciSprings_FR-FR0997298659_320x240.jpg)](https://www.bing.com/th?id=OHR.ZelenciSprings_FR-FR0997298659_UHD.jpg) |
-| 2023-10-09 | Un témoignage venu du lointain | Pétroglyphes du peuple précolombien Fremont, Dinosaur National Monument, Jensen, Utah, États-Unis (© Dan Leeth/Alamy) | [![Un témoignage venu du lointain](https://www.bing.com/th?id=OHR.FremontPetroglyph_FR-FR0691774760_320x240.jpg)](https://www.bing.com/th?id=OHR.FremontPetroglyph_FR-FR0691774760_UHD.jpg) |
-| 2023-12-09 | Sur les pas de Victor Hugo… | La Rocque Harbour, St. Clement, Île de Jersey (© Reinhard Schmid/Huber/eStock Photo) | [![Sur les pas de Victor Hugo…](https://www.bing.com/th?id=OHR.JerseyIsland_FR-FR4014866072_320x240.jpg)](https://www.bing.com/th?id=OHR.JerseyIsland_FR-FR4014866072_UHD.jpg) |
+| 2023-03-19 | L’animal symbole La sagesse | Chouette effraie dans l'herbe blanche du matin, Angleterre (© Ondrej Prosicky/Getty Images) | [![L’animal symbole La sagesse](https://www.bing.com/th?id=OHR.BarnOwlWinter_FR-FR4890018385_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlWinter_FR-FR4890018385_UHD.jpg) |
+| 2023-01-04 | Collé-Serré | La Terre vue depuis la Station spatiale internationale (© JSC/NASA) | [![Collé-Serré](https://www.bing.com/th?id=OHR.Perihelion_FR-FR4598962992_320x240.jpg)](https://www.bing.com/th?id=OHR.Perihelion_FR-FR4598962992_UHD.jpg) |
+| 2023-01-24 | Un paysage digne d'une boule à neige | Colle Santa Lucia dans les Dolomites, Italie (© mauritius images GmbH/Alamy) | [![Un paysage digne d'une boule à neige](https://www.bing.com/th?id=OHR.ColleSantaLucia_FR-FR7690725851_320x240.jpg)](https://www.bing.com/th?id=OHR.ColleSantaLucia_FR-FR7690725851_UHD.jpg) |
 
 ## ⭐ [イタリア語（イタリア）](bing-UHD-it-IT-2023.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2023-05-01 | Che splendido tramonto! | Ponte del Quebec sul fiume San Lorenzo, Canada  (© Ronald Santerre/Getty Images) | [![Che splendido tramonto!](https://www.bing.com/th?id=OHR.QuebecCityBridge_IT-IT2390988840_320x240.jpg)](https://www.bing.com/th?id=OHR.QuebecCityBridge_IT-IT2390988840_UHD.jpg) |
-| 2023-06-03 | Dov’è questo splendido panorama? | Sentiero South Kaibab nel Parco Nazionale del Grand Canyon, Arizona, Stati Uniti (© Roman Khomlyak/Getty Images) | [![Dov’è questo splendido panorama?](https://www.bing.com/th?id=OHR.SouthKaibabTrail_IT-IT5648929650_320x240.jpg)](https://www.bing.com/th?id=OHR.SouthKaibabTrail_IT-IT5648929650_UHD.jpg) |
-| 2023-12-15 | Il bosco magico di Babbo Natale | SantaPark a Rovaniemi, Lapponia, Finlandia (© lukutin77/Getty Images) | [![Il bosco magico di Babbo Natale](https://www.bing.com/th?id=OHR.SantaPark_IT-IT7841222687_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaPark_IT-IT7841222687_UHD.jpg) |
+| 2023-09-17 | Volando tra le alte cime | Parapendio che sorvola le Dolomiti, visto dal Sass Pordoi (© Ilan Shacham/Getty Images) | [![Volando tra le alte cime](https://www.bing.com/th?id=OHR.DolomitesParaglider_IT-IT3096263531_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesParaglider_IT-IT3096263531_UHD.jpg) |
+| 2023-05-20 | Cos'è questo ronzio? | Api europee a Sheffield, Inghilterra (© Deborah Vernon/Alamy) | [![Cos'è questo ronzio?](https://www.bing.com/th?id=OHR.EuropeanHoneybee_IT-IT9793007364_320x240.jpg)](https://www.bing.com/th?id=OHR.EuropeanHoneybee_IT-IT9793007364_UHD.jpg) |
+| 2023-02-28 | Una cartolina dall'Italia | Atrani, Costiera Amalfitana (© Amazing Aerial/Shutterstock) | [![Una cartolina dall'Italia](https://www.bing.com/th?id=OHR.AtraniAmalfi_IT-IT2694956413_320x240.jpg)](https://www.bing.com/th?id=OHR.AtraniAmalfi_IT-IT2694956413_UHD.jpg) |
 
 ## 🌸 [日本語（日本）](bing-UHD-ja-JP-2023.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2023-02-21 | 今日はマルディグラの開催日 | フレンチ・クォーター ニューオリンズ, 米国 ルイジアナ州 (© f11photo/Getty Images) | [![今日はマルディグラの開催日](https://www.bing.com/th?id=OHR.MardiGrasNOLA_JA-JP5656868488_320x240.jpg)](https://www.bing.com/th?id=OHR.MardiGrasNOLA_JA-JP5656868488_UHD.jpg) |
-| 2023-03-16 | 今日はナショナルパンダデー | 成都ジャイアントパンダ繁殖研究基地, 中国 四川省 (© Jim Zuckerman/Jaynes Gallery/DanitaDelimont) | [![今日はナショナルパンダデー](https://www.bing.com/th?id=OHR.ChengduPanda_JA-JP6801734483_320x240.jpg)](https://www.bing.com/th?id=OHR.ChengduPanda_JA-JP6801734483_UHD.jpg) |
-| 2023-05-01 | 青く輝く湖と険しい山々 | シルブレッタアルプスと湖, スイス (© Florin Baumann/Getty Images) | [![青く輝く湖と険しい山々](https://www.bing.com/th?id=OHR.KlostersSerneus_JA-JP1346156954_320x240.jpg)](https://www.bing.com/th?id=OHR.KlostersSerneus_JA-JP1346156954_UHD.jpg) |
+| 2023-08-03 | 青々とした森林に囲まれたゼレンチ湖 | ゼレンチ自然保護区, スロベニア (© Andrey Danilovich/Getty Images) | [![青々とした森林に囲まれたゼレンチ湖](https://www.bing.com/th?id=OHR.ZelenciSprings_JA-JP9838460197_320x240.jpg)](https://www.bing.com/th?id=OHR.ZelenciSprings_JA-JP9838460197_UHD.jpg) |
+| 2023-10-09 | 今日は米国の先住民の日 | ダイナソー国定公園のペトログリフ, 米国 ユタ州 (© Dan Leeth/Alamy) | [![今日は米国の先住民の日](https://www.bing.com/th?id=OHR.FremontPetroglyph_JA-JP4463942591_320x240.jpg)](https://www.bing.com/th?id=OHR.FremontPetroglyph_JA-JP4463942591_UHD.jpg) |
+| 2023-12-09 | 今日はリャマの日 | ロス・グラシアレス国立公園, アルゼンチン サンタクルス州 (© Yva Momatiuk and John Eastcott/Minden Pictures) | [![今日はリャマの日](https://www.bing.com/th?id=OHR.PatagoniaGuanaco_JA-JP9289899395_320x240.jpg)](https://www.bing.com/th?id=OHR.PatagoniaGuanaco_JA-JP9289899395_UHD.jpg) |
 
 ## 🐉 [簡体字中国語（中国）](bing-UHD-zh-CN-2023.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2023-04-11 | 这个隐秘的瀑布在哪里？ | 哥伦比亚河峡谷，俄勒冈州，美国 (© Chase Dekker Wild-Life Images/Getty Images) | [![这个隐秘的瀑布在哪里？](https://www.bing.com/th?id=OHR.MossyGrottoFalls_ZH-CN2490591617_320x240.jpg)](https://www.bing.com/th?id=OHR.MossyGrottoFalls_ZH-CN2490591617_UHD.jpg) |
-| 2023-08-11 | 独一无二的一朵“水花” | '朱庇特艺术园的“入口”水池，爱丁堡，苏格兰 (© Owen Humphreys/PA Images/Alamy) | [![独一无二的一朵“水花”](https://www.bing.com/th?id=OHR.JupiterArtland_ZH-CN7955790073_320x240.jpg)](https://www.bing.com/th?id=OHR.JupiterArtland_ZH-CN7955790073_UHD.jpg) |
-| 2023-11-25 | 永恒之城托莱多 | 托莱多，西班牙 (© Carlos Fernandez/Getty Images) | [![永恒之城托莱多](https://www.bing.com/th?id=OHR.TajoRiver_ZH-CN1752559204_320x240.jpg)](https://www.bing.com/th?id=OHR.TajoRiver_ZH-CN1752559204_UHD.jpg) |
+| 2023-05-01 | 工程学杰作 | 横跨圣劳伦斯河下游的魁北克大桥，加拿大 (© Ronald Santerre/Getty Images) | [![工程学杰作](https://www.bing.com/th?id=OHR.QuebecCityBridge_ZH-CN9618387961_320x240.jpg)](https://www.bing.com/th?id=OHR.QuebecCityBridge_ZH-CN9618387961_UHD.jpg) |
+| 2023-06-03 | 一睹最壮观的峡谷 | 大峡谷国家公园的南凯巴布步道，亚利桑那州，美国 (© Roman Khomlyak/Getty Images) | [![一睹最壮观的峡谷](https://www.bing.com/th?id=OHR.SouthKaibabTrail_ZH-CN1186135534_320x240.jpg)](https://www.bing.com/th?id=OHR.SouthKaibabTrail_ZH-CN1186135534_UHD.jpg) |
+| 2023-12-15 | 圣诞老人的乐园 | 罗瓦涅米的圣诞老人公园，拉普兰德，芬兰 (© lukutin77/Getty Images) | [![圣诞老人的乐园](https://www.bing.com/th?id=OHR.SantaPark_ZH-CN7444715899_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaPark_ZH-CN7444715899_UHD.jpg) |
 

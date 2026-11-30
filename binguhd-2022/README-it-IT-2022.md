@@ -1,6 +1,6 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2022
 
-> Ultimo aggiornamento：2026-11-29 08:53:08 UTC
+> Ultimo aggiornamento：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2022.md) | [en-CA](README-en-CA-2022.md) | [en-GB](README-en-GB-2022.md) | [en-IN](README-en-IN-2022.md) | [en-US](README-en-US-2022.md) | [fr-FR](README-fr-FR-2022.md) | [it-IT](README-it-IT-2022.md) | [ja-JP](README-ja-JP-2022.md) | [zh-CN](README-zh-CN-2022.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2022-10-28 | In einer dunklen und stürmischen Nacht … | Aufziehendes Gewitter über dem Genfersee bei Lausanne, Schweiz (© Suradech Singhanat) | [![In einer dunklen und stürmischen Nacht …](https://www.bing.com/th?id=OHR.FrankensteinFriday_DE-DE0293571099_320x240.jpg)](https://www.bing.com/th?id=OHR.FrankensteinFriday_DE-DE0293571099_UHD.jpg) |
-| 2022-09-06 | Hier kommt das Abendessen! | Eichhörnchen beim Transport eines Pilzes (© Michael Quinton/Minden Pictures) | [![Hier kommt das Abendessen!](https://www.bing.com/th?id=OHR.SquirrelMushroom_DE-DE7899243806_320x240.jpg)](https://www.bing.com/th?id=OHR.SquirrelMushroom_DE-DE7899243806_UHD.jpg) |
-| 2022-08-27 | 40 Jahre Erholung | Boundary Trail im Mount St. Helens National Volcanic Monument, Washington, USA (© Don Geyer/Alamy) | [![40 Jahre Erholung](https://www.bing.com/th?id=OHR.MSHV_DE-DE4587986859_320x240.jpg)](https://www.bing.com/th?id=OHR.MSHV_DE-DE4587986859_UHD.jpg) |
+| 2022-11-28 | Vierter Planet von der Sonne aus | Mars (© NASA/Alamy) | [![Vierter Planet von der Sonne aus](https://www.bing.com/th?id=OHR.RedPlanetDay_DE-DE6545623622_320x240.jpg)](https://www.bing.com/th?id=OHR.RedPlanetDay_DE-DE6545623622_UHD.jpg) |
+| 2022-11-15 | Nur schauen, nicht anfassen! | Braunbrustigel in Sussex, England, Vereinigtes Königreich (© Jules Cox/Minden Pictures) | [![Nur schauen, nicht anfassen!](https://www.bing.com/th?id=OHR.HedgehogNest_DE-DE7501309062_320x240.jpg)](https://www.bing.com/th?id=OHR.HedgehogNest_DE-DE7501309062_UHD.jpg) |
+| 2022-07-05 | Seepanorama auf 1.900 Metern Höhe | Fannette Island in der Emerald Bay, Lake Tahoe, Kalifornien, USA (© Rachid Dahnoun/Tandem Stills + Motion) | [![Seepanorama auf 1.900 Metern Höhe](https://www.bing.com/th?id=OHR.FannetteIsland_DE-DE6884034914_320x240.jpg)](https://www.bing.com/th?id=OHR.FannetteIsland_DE-DE6884034914_UHD.jpg) |
 
 ## 🍁 [Inglese (Canada)](bing-UHD-en-CA-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-06-08 | Part science experiment, part public park | Haaga Rhododendron Park, Helsinki, Finland (© Samuli Vainionpää/Getty Images) | [![Part science experiment, part public park](https://www.bing.com/th?id=OHR.HaagaRhododendron_EN-CA2029533533_320x240.jpg)](https://www.bing.com/th?id=OHR.HaagaRhododendron_EN-CA2029533533_UHD.jpg) |
-| 2022-11-29 | Fourth rock from the sun | Mars (© NASA/Alamy) | [![Fourth rock from the sun](https://www.bing.com/th?id=OHR.RedPlanetDay_EN-CA6802228398_320x240.jpg)](https://www.bing.com/th?id=OHR.RedPlanetDay_EN-CA6802228398_UHD.jpg) |
-| 2022-08-11 | Desert daggers? | Joshua trees in Joshua Tree National Park, California (© Tim Fitzharris/Minden Pictures) | [![Desert daggers?](https://www.bing.com/th?id=OHR.AnniversaryJTNP_EN-CA5282348679_320x240.jpg)](https://www.bing.com/th?id=OHR.AnniversaryJTNP_EN-CA5282348679_UHD.jpg) |
+| 2022-08-05 | Pastel perfection | Farmers collecting the water lilies in the Satla marshland near Bagdha, Barishal, Bangladesh (© Mustasinur Rahman Alvi/Future Publishing via Getty Images) | [![Pastel perfection](https://www.bing.com/th?id=OHR.BangladeshWaterLilies_EN-CA4461842343_320x240.jpg)](https://www.bing.com/th?id=OHR.BangladeshWaterLilies_EN-CA4461842343_UHD.jpg) |
+| 2022-07-09 | It’s time for the Calgary Stampede! | Members of the Calgary Stampede marching band in action, during the Calgary Stampede 2016 (© Artur Widak/NurPhoto/Getty Images) | [![It’s time for the Calgary Stampede!](https://www.bing.com/th?id=OHR.StampedeBand_EN-CA3607523189_320x240.jpg)](https://www.bing.com/th?id=OHR.StampedeBand_EN-CA3607523189_UHD.jpg) |
+| 2022-06-05 | Rugged coasts and temperate rainforests | Aerial view of Clayoquot Sound and the Pacific Rim National Park Reserve in British Columbia (© Yuri Choufour/Danita Delimont) | [![Rugged coasts and temperate rainforests](https://www.bing.com/th?id=OHR.AerialPacificRim_EN-CA4751718969_320x240.jpg)](https://www.bing.com/th?id=OHR.AerialPacificRim_EN-CA4751718969_UHD.jpg) |
 
 ## 🌹 [Inglese (Regno Unito)](bing-UHD-en-GB-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-09-10 | The other great barrier reef | Forested reef, Blue Hole National Monument, Belize (© Tom Till/Alamy) | [![The other great barrier reef](https://www.bing.com/th?id=OHR.BHNMBelize_EN-GB4429321690_320x240.jpg)](https://www.bing.com/th?id=OHR.BHNMBelize_EN-GB4429321690_UHD.jpg) |
-| 2022-05-27 | Nothing says ‘San Francisco’ quite like... | Golden Gate Bridge and Marin Headlands in San Francisco, California, USA (© Jeff Lewis/Tandem Stills + Motion) | [![Nothing says ‘San Francisco’ quite like...](https://www.bing.com/th?id=OHR.MarinHeadlands_EN-GB6227645999_320x240.jpg)](https://www.bing.com/th?id=OHR.MarinHeadlands_EN-GB6227645999_UHD.jpg) |
-| 2022-11-01 | Who's in this creepy copse? | Trees in Wychwood Forest near Chipping Norton, Oxfordshire (© Frederick Ardley/Getty Images) | [![Who's in this creepy copse?](https://www.bing.com/th?id=OHR.WychwoodForest_EN-GB9336729827_320x240.jpg)](https://www.bing.com/th?id=OHR.WychwoodForest_EN-GB9336729827_UHD.jpg) |
+| 2022-05-15 | Get ready for the blood moon | Panoramic view of the Bernina Range with blood moon, Eastern Alps, Switzerland (© Bernd Zoller/Shutterstock) | [![Get ready for the blood moon](https://www.bing.com/th?id=OHR.BerninaBloodMoon_EN-GB1356164428_320x240.jpg)](https://www.bing.com/th?id=OHR.BerninaBloodMoon_EN-GB1356164428_UHD.jpg) |
+| 2022-09-22 | Life on the lake | Aerial view of Fraueninsel island in Chiemsee, Bavaria, Germany (© Malorny/Getty Images) | [![Life on the lake](https://www.bing.com/th?id=OHR.FraueninselChiemsee_EN-GB8092129360_320x240.jpg)](https://www.bing.com/th?id=OHR.FraueninselChiemsee_EN-GB8092129360_UHD.jpg) |
+| 2022-10-25 | Park of the Monsters | Orcus sculpture in the Gardens of Bomarzo in Bomarzo, Italy (© Scott Wilson/Alamy) | [![Park of the Monsters](https://www.bing.com/th?id=OHR.OrcusMouth_EN-GB0886069095_320x240.jpg)](https://www.bing.com/th?id=OHR.OrcusMouth_EN-GB0886069095_UHD.jpg) |
 
 ## 🦁 [Inglese (India)](bing-UHD-en-IN-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-05-17 | Incan ingenuity | Salt ponds of Maras in Peru's Sacred Valley of the Incas (© Fotofeeling/Westend61 on Offset/Shutterstock) | [![Incan ingenuity](https://www.bing.com/th?id=OHR.SaltPondsMaras_EN-IN6340913672_320x240.jpg)](https://www.bing.com/th?id=OHR.SaltPondsMaras_EN-IN6340913672_UHD.jpg) |
-| 2022-07-04 | Spiralling upward... | Bay Marker Lookout, Sydney Olympic Park, Australia (© ai_yoshi/Getty Images) | [![Spiralling upward...](https://www.bing.com/th?id=OHR.SpiralHill_EN-IN0136137611_320x240.jpg)](https://www.bing.com/th?id=OHR.SpiralHill_EN-IN0136137611_UHD.jpg) |
-| 2022-06-23 | The ‘Old Bridge,’ reborn | Stari Most in Mostar, Bosnia and Herzegovina (© Ayhan Altun/Getty Images) | [![The ‘Old Bridge,’ reborn](https://www.bing.com/th?id=OHR.MostarBridge_EN-IN2244419347_320x240.jpg)](https://www.bing.com/th?id=OHR.MostarBridge_EN-IN2244419347_UHD.jpg) |
+| 2022-08-09 | 9,000-year-old handprints | Cueva de las Manos (Cave of the Hands) in Santa Cruz, Argentina (© Adwo/Alamy) | [![9,000-year-old handprints](https://www.bing.com/th?id=OHR.CuevaManos_EN-IN8465913365_320x240.jpg)](https://www.bing.com/th?id=OHR.CuevaManos_EN-IN8465913365_UHD.jpg) |
+| 2022-08-12 | Family on parade | Herd of African elephants in Amboseli National Park, Kenya (© Susan Portnoy/Shutterstock) | [![Family on parade](https://www.bing.com/th?id=OHR.AmboseliElephants_EN-IN1129209449_320x240.jpg)](https://www.bing.com/th?id=OHR.AmboseliElephants_EN-IN1129209449_UHD.jpg) |
+| 2022-10-31 | Who's in this creepy copse? | Trees in Wychwood Forest near Chipping Norton, Oxfordshire, England (© Frederick Ardley/Getty Images) | [![Who's in this creepy copse?](https://www.bing.com/th?id=OHR.WychwoodForest_EN-IN4221356081_320x240.jpg)](https://www.bing.com/th?id=OHR.WychwoodForest_EN-IN4221356081_UHD.jpg) |
 
 ## 🗽 [Inglese (Stati Uniti)](bing-UHD-en-US-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-12-16 | Winter wonderland for your wallet | Borovets, Bulgaria (© Grigor Ivanov/Cavan Images) | [![Winter wonderland for your wallet](https://www.bing.com/th?id=OHR.Borovets_EN-US3037571286_320x240.jpg)](https://www.bing.com/th?id=OHR.Borovets_EN-US3037571286_UHD.jpg) |
-| 2022-05-21 | Something to 'bee' thankful for | Honey bee flying over crocuses in the Tatra Mountains, Poland (© Mirek Kijewski/Getty Images) | [![Something to 'bee' thankful for](https://www.bing.com/th?id=OHR.ApisMellifera_EN-US1549924485_320x240.jpg)](https://www.bing.com/th?id=OHR.ApisMellifera_EN-US1549924485_UHD.jpg) |
-| 2022-05-02 | Sunrise at the birthplace of hula | Dancers on a hula pa'a on the site of a lele (altar) on the island of Molokai, Hawaii (© Alvis Upitis/Getty Images) | [![Sunrise at the birthplace of hula](https://www.bing.com/th?id=OHR.LeiDay_EN-US2557797109_320x240.jpg)](https://www.bing.com/th?id=OHR.LeiDay_EN-US2557797109_UHD.jpg) |
+| 2022-10-28 | A kiss and a sigh | Bridge of Sighs in Venice, Italy (© Doug Pearson/Alamy) | [![A kiss and a sigh](https://www.bing.com/th?id=OHR.BridgeofSighs_EN-US5335369208_320x240.jpg)](https://www.bing.com/th?id=OHR.BridgeofSighs_EN-US5335369208_UHD.jpg) |
+| 2022-09-06 | Celebrating workers' fights and rights | Labor Day parade in 1934, Gastonia, North Carolina (© Bettmann/Getty Images) | [![Celebrating workers' fights and rights](https://www.bing.com/th?id=OHR.GastoniaParade_EN-US8873564493_320x240.jpg)](https://www.bing.com/th?id=OHR.GastoniaParade_EN-US8873564493_UHD.jpg) |
+| 2022-08-27 | Add wind, combine with water, and you'll get... | Kiteboarders and windsurfers off the Pelješac Peninsula, Croatia (© helivideo/Getty Images) | [![Add wind, combine with water, and you'll get...](https://www.bing.com/th?id=OHR.PeljesacWind_EN-US5380116190_320x240.jpg)](https://www.bing.com/th?id=OHR.PeljesacWind_EN-US5380116190_UHD.jpg) |
 
 ## 🐓 [Francese (Francia)](bing-UHD-fr-FR-2022.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2022-09-11 | Là où l’air est le plus pur | Massif du Mont Blanc au coucher du soleil se reflétant sur l’un des lacs de Chéserys, Chamonix, France (© Stefan Huwiler/imageBROKER/Alamy) | [![Là où l’air est le plus pur](https://www.bing.com/th?id=OHR.LacChesserys_FR-FR0870000876_320x240.jpg)](https://www.bing.com/th?id=OHR.LacChesserys_FR-FR0870000876_UHD.jpg) |
-| 2022-09-16 | Miaou ! | Puma dans le parc national Torres del Paine, Patagonie, Chili (© Ingo Arndt/Minden Pictures) | [![Miaou !](https://www.bing.com/th?id=OHR.PianePuma_FR-FR1798497777_320x240.jpg)](https://www.bing.com/th?id=OHR.PianePuma_FR-FR1798497777_UHD.jpg) |
-| 2022-11-27 | Bleu naturel | Feuille de cécropie et pétales en forme de pinces de homard, Mexique (© Gerry Ellis/Minden Pictures) | [![Bleu naturel](https://www.bing.com/th?id=OHR.Cecropia_FR-FR9701836077_320x240.jpg)](https://www.bing.com/th?id=OHR.Cecropia_FR-FR9701836077_UHD.jpg) |
+| 2022-06-08 | Dîner d’équipe | Dauphins communs à long bec et fous du cap chassant les sardines au large du Cap-Oriental, Afrique du sud (© Pete Oxford/Minden Pictures) | [![Dîner d’équipe](https://www.bing.com/th?id=OHR.CommonDolphin_FR-FR2399309224_320x240.jpg)](https://www.bing.com/th?id=OHR.CommonDolphin_FR-FR2399309224_UHD.jpg) |
+| 2022-11-29 | Esprit d’équipe | Grand héron apportant des brindilles à sa compagne pour construire un nid dans les marais de Wakodahatchee, Delray Beach, Floride, États-Unis (© Imagebroker/Alamy) | [![Esprit d’équipe](https://www.bing.com/th?id=OHR.HeronGiving_FR-FR0180452185_320x240.jpg)](https://www.bing.com/th?id=OHR.HeronGiving_FR-FR0180452185_UHD.jpg) |
+| 2022-08-11 | La vraie fête | Détail de la façade des arènes de Dax, Landes (© Daniele Schneider/Photononstop/Alamy) | [![La vraie fête](https://www.bing.com/th?id=OHR.Dax_FR-FR1660029157_320x240.jpg)](https://www.bing.com/th?id=OHR.Dax_FR-FR1660029157_UHD.jpg) |
 
 ## ⭐ [Italiano (Italia)](bing-UHD-it-IT-2022.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2022-10-23 | Montagne avvolte dalla nebbia | Montagne carsiche nel Guilin e Lijiang River National Park, Cina (© Sean Pavone/Alamy) | [![Montagne avvolte dalla nebbia](https://www.bing.com/th?id=OHR.KarstMountains_IT-IT9557058549_320x240.jpg)](https://www.bing.com/th?id=OHR.KarstMountains_IT-IT9557058549_UHD.jpg) |
-| 2022-07-30 | È questa l’ottava meraviglia? | Foresta pluviale vicino a Milford Sound/Piopiotahi in Nuova Zelanda (© Jim Patterson/Tandem Stills + Motion) | [![È questa l’ottava meraviglia?](https://www.bing.com/th?id=OHR.FiordlandRainforest_IT-IT3158058315_320x240.jpg)](https://www.bing.com/th?id=OHR.FiordlandRainforest_IT-IT3158058315_UHD.jpg) |
-| 2022-11-20 | Creare un mondo migliore | Opera d’arte effimera intitolata 'World in Progress II' dell'artista Saype presso la sede delle Nazioni Unite a New York City, Stati Uniti (© Valentin Flauraud/Shutterstock) | [![Creare un mondo migliore](https://www.bing.com/th?id=OHR.LandartPainting_IT-IT5351009585_320x240.jpg)](https://www.bing.com/th?id=OHR.LandartPainting_IT-IT5351009585_UHD.jpg) |
+| 2022-09-11 | Il paese di Dio | Veduta aerea di una barca in Kerala, India (© Shutterstock) | [![Il paese di Dio](https://www.bing.com/th?id=OHR.KeralaIndia_IT-IT1808898393_320x240.jpg)](https://www.bing.com/th?id=OHR.KeralaIndia_IT-IT1808898393_UHD.jpg) |
+| 2022-05-28 | Rilievi della Bungle Bungle Range a forma di alveare | Parco nazionale Purnululu, Australia (© Francesco Riccardo Iacomino/Getty Images) | [![Rilievi della Bungle Bungle Range a forma di alveare](https://www.bing.com/th?id=OHR.PurnululuNP_IT-IT3946313058_320x240.jpg)](https://www.bing.com/th?id=OHR.PurnululuNP_IT-IT3946313058_UHD.jpg) |
+| 2022-11-01 | Cosa festeggiano questi scheletri? | Scheletri (calacas) travestiti per le celebrazioni del Día de los Muertos in Messico (© Amelia Fuentes Marin/Getty Images) | [![Cosa festeggiano questi scheletri?](https://www.bing.com/th?id=OHR.Calacas_IT-IT0389753487_320x240.jpg)](https://www.bing.com/th?id=OHR.Calacas_IT-IT0389753487_UHD.jpg) |
 
 ## 🌸 [Giapponese (Giappone)](bing-UHD-ja-JP-2022.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2022-09-22 | 今日は世界サイの日 | インドサイ, インド アッサム州 (© Robert Harding World Imagery/Shutterstock) | [![今日は世界サイの日](https://www.bing.com/th?id=OHR.RhinocerosUnicornis_JA-JP5127781121_320x240.jpg)](https://www.bing.com/th?id=OHR.RhinocerosUnicornis_JA-JP5127781121_UHD.jpg) |
-| 2022-12-26 | 今日は「ボクシング・デー」 | ビバリー・ウェストウッドのブラックミル, 英国 (© Les Gibbon/Alamy) | [![今日は「ボクシング・デー」](https://www.bing.com/th?id=OHR.BeverleyWestwood_JA-JP4358160111_320x240.jpg)](https://www.bing.com/th?id=OHR.BeverleyWestwood_JA-JP4358160111_UHD.jpg) |
-| 2022-10-24 | 今日は「ディワリ」 | ディワリを祝うランゴリ, インド グワーハーティー (© Biju Boro/Getty Images) | [![今日は「ディワリ」](https://www.bing.com/th?id=OHR.GuwahatiDiwali_JA-JP0301518111_320x240.jpg)](https://www.bing.com/th?id=OHR.GuwahatiDiwali_JA-JP0301518111_UHD.jpg) |
+| 2022-05-17 | 聖なる谷の、インカ帝国の塩田 | マラス塩田, ペルー ウルバンバの谷 (© Fotofeeling/Westend61 on Offset/Shutterstock) | [![聖なる谷の、インカ帝国の塩田](https://www.bing.com/th?id=OHR.SaltPondsMaras_JA-JP9424623100_320x240.jpg)](https://www.bing.com/th?id=OHR.SaltPondsMaras_JA-JP9424623100_UHD.jpg) |
+| 2022-07-04 | 中東のアカギツネ | 朝日の中のアカギツネ, イスラエル (© Yossi Eshbol/Minden Pictures) | [![中東のアカギツネ](https://www.bing.com/th?id=OHR.SummerDogs_JA-JP0110814838_320x240.jpg)](https://www.bing.com/th?id=OHR.SummerDogs_JA-JP0110814838_UHD.jpg) |
+| 2022-06-23 | ボスニア・ヘルツェゴビナの世界遺産 | スタリ・モスト, ボスニア・ヘルツェゴビナ (© Ayhan Altun/Getty Images) | [![ボスニア・ヘルツェゴビナの世界遺産](https://www.bing.com/th?id=OHR.MostarBridge_JA-JP7587669140_320x240.jpg)](https://www.bing.com/th?id=OHR.MostarBridge_JA-JP7587669140_UHD.jpg) |
 
 ## 🐉 [Cinese semplificato (Cina)](bing-UHD-zh-CN-2022.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2022-10-07 | 英国中部最美丽的风景 | 温德米尔湖的风景，坎布里亚湖区，英格兰 (© Chris Warren/eStock Photo) | [![英国中部最美丽的风景](https://www.bing.com/th?id=OHR.WindermereHills_ZH-CN6614218161_320x240.jpg)](https://www.bing.com/th?id=OHR.WindermereHills_ZH-CN6614218161_UHD.jpg) |
-| 2022-07-19 | “巴伐利亚海”中的岛屿 | 基姆湖上的淑女岛，德国巴伐利亚州 (© Malorny/Getty Images) | [![“巴伐利亚海”中的岛屿](https://www.bing.com/th?id=OHR.FraueninselChiemsee_ZH-CN3541482552_320x240.jpg)](https://www.bing.com/th?id=OHR.FraueninselChiemsee_ZH-CN3541482552_UHD.jpg) |
-| 2022-06-21 | 夏季来临 | 格拉斯顿伯里山丘上的日出，英格兰 (© Guy Edwardes/Minden Pictures) | [![夏季来临](https://www.bing.com/th?id=OHR.GlastonburySolstice_ZH-CN9694169797_320x240.jpg)](https://www.bing.com/th?id=OHR.GlastonburySolstice_ZH-CN9694169797_UHD.jpg) |
+| 2022-12-16 | 令人难忘的景色 | 杜德萨加尔瀑布，印度果阿 (© Lucky-photographer/Getty Images) | [![令人难忘的景色](https://www.bing.com/th?id=OHR.DudhsagarFallsGoa_ZH-CN0466471017_320x240.jpg)](https://www.bing.com/th?id=OHR.DudhsagarFallsGoa_ZH-CN0466471017_UHD.jpg) |
+| 2022-05-21 | “瀑布之城”中的小瀑布 | 阿尔比恩瀑布，汉密尔顿，加拿大安大略省 (© Alexander Sviridov/Shutterstock) | [![“瀑布之城”中的小瀑布](https://www.bing.com/th?id=OHR.AlbionFalls_ZH-CN8302577218_320x240.jpg)](https://www.bing.com/th?id=OHR.AlbionFalls_ZH-CN8302577218_UHD.jpg) |
+| 2022-05-02 | 天堂般的温泉 | 土耳其棉花堡的石灰华梯田 (© bybostanci/Getty Images) | [![天堂般的温泉](https://www.bing.com/th?id=OHR.TravertineTurkey_ZH-CN6430409651_320x240.jpg)](https://www.bing.com/th?id=OHR.TravertineTurkey_ZH-CN6430409651_UHD.jpg) |
 

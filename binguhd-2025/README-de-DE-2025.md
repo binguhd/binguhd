@@ -1,6 +1,6 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2025
 
-> Zuletzt aktualisiert：2026-11-29 08:53:07 UTC
+> Zuletzt aktualisiert：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2025.md) | [en-CA](README-en-CA-2025.md) | [en-GB](README-en-GB-2025.md) | [en-IN](README-en-IN-2025.md) | [en-US](README-en-US-2025.md) | [fr-FR](README-fr-FR-2025.md) | [it-IT](README-it-IT-2025.md) | [ja-JP](README-ja-JP-2025.md) | [zh-CN](README-zh-CN-2025.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2025-07-10 | Die Wellen der Freiheit | Türkisfarbenes Wasser der Bahamas (© BlueOrange Studio/Adobe Stock) | [![Die Wellen der Freiheit](https://www.bing.com/th?id=OHR.BahamaBlues_DE-DE5750119392_320x240.jpg)](https://www.bing.com/th?id=OHR.BahamaBlues_DE-DE5750119392_UHD.jpg) |
-| 2025-10-10 | Ein Hauch von Freiheit | Korallenriff rund um die Insel Monuriki, Mamanuca-Inseln, Fidschi (© David Wall/SuperStock) | [![Ein Hauch von Freiheit](https://www.bing.com/th?id=OHR.MonurikiFiji_DE-DE3464420542_320x240.jpg)](https://www.bing.com/th?id=OHR.MonurikiFiji_DE-DE3464420542_UHD.jpg) |
-| 2025-03-03 | Federn und Freiheit | Südliche Gelbschnabeltoko im Kruger-Nationalpark, Südafrika (© Richard Du Toit/Minden Pictures) | [![Federn und Freiheit](https://www.bing.com/th?id=OHR.HornbillPair_DE-DE7709056749_320x240.jpg)](https://www.bing.com/th?id=OHR.HornbillPair_DE-DE7709056749_UHD.jpg) |
+| 2025-07-24 | Auf den Spuren von Richard Wagner | Innenansicht des Bayreuther Festspielhauses, Bayreuth, Bayern (© Bruce Yuanyue Bi/Getty Images) | [![Auf den Spuren von Richard Wagner](https://www.bing.com/th?id=OHR.BayreuthTheatre_DE-DE1209418300_320x240.jpg)](https://www.bing.com/th?id=OHR.BayreuthTheatre_DE-DE1209418300_UHD.jpg) |
+| 2025-05-21 | Die Kunst der Entspannung | Teegarten im Dorf Yangjiatang, Kreis Songyang, China (© feng xu/Getty Images) | [![Die Kunst der Entspannung](https://www.bing.com/th?id=OHR.SongyangTeaGarden_DE-DE9062718883_320x240.jpg)](https://www.bing.com/th?id=OHR.SongyangTeaGarden_DE-DE9062718883_UHD.jpg) |
+| 2025-02-11 | Wächter unendlicher Weisheit | Yungang-Grotten, Datong, Provinz Shanxi, China (© Eric Yang/Getty Images) | [![Wächter unendlicher Weisheit](https://www.bing.com/th?id=OHR.YungangGrottoes_DE-DE7812500680_320x240.jpg)](https://www.bing.com/th?id=OHR.YungangGrottoes_DE-DE7812500680_UHD.jpg) |
 
 ## 🍁 [Englisch (Kanada)](bing-UHD-en-CA-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-04-10 | Before the stars take over | Blue hour in Naxos, Cyclades, Greece (© Sizun Eye/Getty Images) | [![Before the stars take over](https://www.bing.com/th?id=OHR.BlueNaxos_EN-CA7494029338_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueNaxos_EN-CA7494029338_UHD.jpg) |
-| 2025-01-26 | Golden hour in Porto | Porto, Portugal (© Starcevic/Getty Images) | [![Golden hour in Porto](https://www.bing.com/th?id=OHR.PortoSunset_EN-CA0543189674_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoSunset_EN-CA0543189674_UHD.jpg) |
-| 2025-07-21 | Dancing in the moonlight | The moon's surface seen through a telescope (© Sergey Kuznetsov/Getty Images) | [![Dancing in the moonlight](https://www.bing.com/th?id=OHR.BigMoon_EN-CA7425798401_320x240.jpg)](https://www.bing.com/th?id=OHR.BigMoon_EN-CA7425798401_UHD.jpg) |
+| 2025-09-27 | The fast and the furriest | Least chipmunk, Kootenai National Forest, Montana, United States (© Donald M. Jones/Minden Pictures) | [![The fast and the furriest](https://www.bing.com/th?id=OHR.AutumnChipmunk_EN-CA7669023856_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnChipmunk_EN-CA7669023856_UHD.jpg) |
+| 2025-01-22 | Feeling squirrely? | Eurasian red squirrel with toadstool (© Edwin Giesbers/Minden Pictures) | [![Feeling squirrely?](https://www.bing.com/th?id=OHR.DutchSquirrel_EN-CA8161264304_320x240.jpg)](https://www.bing.com/th?id=OHR.DutchSquirrel_EN-CA8161264304_UHD.jpg) |
+| 2025-02-11 | Chill out in one of the coolest spots | Banff National Park in winter, Alberta, Canada (© Waitforlight/Moment/Getty Images) | [![Chill out in one of the coolest spots](https://www.bing.com/th?id=OHR.BanffSnow25_EN-CA9095652551_320x240.jpg)](https://www.bing.com/th?id=OHR.BanffSnow25_EN-CA9095652551_UHD.jpg) |
 
 ## 🌹 [Englisch (Vereinigtes Königreich)](bing-UHD-en-GB-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-02-10 | A point worth pondering | Alstrom Point, Lake Powell, Utah, United States (© T.M. Schultze/TANDEM Stills + Motion) | [![A point worth pondering](https://www.bing.com/th?id=OHR.AlstromPoint_EN-GB5387097476_320x240.jpg)](https://www.bing.com/th?id=OHR.AlstromPoint_EN-GB5387097476_UHD.jpg) |
-| 2025-10-14 | Dreams painted in blue and white | Village of Oia, Santorini, Greece (© f9photos/Getty Images) | [![Dreams painted in blue and white](https://www.bing.com/th?id=OHR.OiaSantorini_EN-GB8058945435_320x240.jpg)](https://www.bing.com/th?id=OHR.OiaSantorini_EN-GB8058945435_UHD.jpg) |
-| 2025-09-11 | Pastel dreams and still waters | Gdańsk on the banks of the Motława river, Poland (© Oscar Dominguez/TANDEM Stills + Motion) | [![Pastel dreams and still waters](https://www.bing.com/th?id=OHR.BlueGdansk_EN-GB1148120483_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueGdansk_EN-GB1148120483_UHD.jpg) |
+| 2025-06-09 | Explore King's Landing | Old City of Dubrovnik in Dalmatia, Croatia (© bluejayphoto/Getty Images) | [![Explore King's Landing](https://www.bing.com/th?id=OHR.DubrovnikTwilight_EN-GB2328954017_320x240.jpg)](https://www.bing.com/th?id=OHR.DubrovnikTwilight_EN-GB2328954017_UHD.jpg) |
+| 2025-07-09 | The rise of a republic | Constitución railway station, Buenos Aires, Argentina (© Grafissimo/Getty Images) | [![The rise of a republic](https://www.bing.com/th?id=OHR.ConstitucionStation_EN-GB3672762444_320x240.jpg)](https://www.bing.com/th?id=OHR.ConstitucionStation_EN-GB3672762444_UHD.jpg) |
+| 2025-10-09 | Universe in bloom | The Pillars of Creation viewed by the James Webb Space Telescope (© NASA) | [![Universe in bloom](https://www.bing.com/th?id=OHR.WebbPillars_EN-GB5169547738_320x240.jpg)](https://www.bing.com/th?id=OHR.WebbPillars_EN-GB5169547738_UHD.jpg) |
 
 ## 🦁 [Englisch (Indien)](bing-UHD-en-IN-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-02-14 | Look at these lovebirds | Two Magellanic penguins, Falkland Islands (© Vicki Jauron, Babylon and Beyond Photography/Getty Images) | [![Look at these lovebirds](https://www.bing.com/th?id=OHR.PenguinLove_EN-IN9647996808_320x240.jpg)](https://www.bing.com/th?id=OHR.PenguinLove_EN-IN9647996808_UHD.jpg) |
-| 2025-08-03 | Hello yellow! | Sunflowers blooming in a field in summer (© Arsgera/Shutterstock) | [![Hello yellow!](https://www.bing.com/th?id=OHR.HappySunflower_EN-IN9216040655_320x240.jpg)](https://www.bing.com/th?id=OHR.HappySunflower_EN-IN9216040655_UHD.jpg) |
-| 2025-11-17 | The trails' call | Autumn colours in Shenandoah National Park, Virginia, United States (© Michael Ver Sprill/Getty Images) | [![The trails' call](https://www.bing.com/th?id=OHR.ShenandoahTrail_EN-IN3789880572_320x240.jpg)](https://www.bing.com/th?id=OHR.ShenandoahTrail_EN-IN3789880572_UHD.jpg) |
+| 2025-03-03 | Wild about wildlife | Southern yellow-billed hornbills in Kruger National Park, South Africa (© Richard Du Toit/Minden Pictures) | [![Wild about wildlife](https://www.bing.com/th?id=OHR.HornbillPair_EN-IN8859837972_320x240.jpg)](https://www.bing.com/th?id=OHR.HornbillPair_EN-IN8859837972_UHD.jpg) |
+| 2025-04-10 | Wild at heart | Red fox cubs near their den (© WildMedia/Shutterstock) | [![Wild at heart](https://www.bing.com/th?id=OHR.LittleFoxes_EN-IN0436750405_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleFoxes_EN-IN0436750405_UHD.jpg) |
+| 2025-01-26 | Three shades, one spirit | India Gate, New Delhi (© Amith Nag Photography/Getty Images) | [![Three shades, one spirit](https://www.bing.com/th?id=OHR.IndiaGateTriColour_EN-IN3150557359_320x240.jpg)](https://www.bing.com/th?id=OHR.IndiaGateTriColour_EN-IN3150557359_UHD.jpg) |
 
 ## 🗽 [Englisch (Vereinigte Staaten)](bing-UHD-en-US-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-05-20 | Twists and turns of Mount Hamilton | Mount Hamilton, near San Jose, California (© Jeffrey Lewis/TANDEM Stills + Motion) | [![Twists and turns of Mount Hamilton](https://www.bing.com/th?id=OHR.MountHamilton_EN-US3808058743_320x240.jpg)](https://www.bing.com/th?id=OHR.MountHamilton_EN-US3808058743_UHD.jpg) |
-| 2025-02-02 | Roots of freedom | National Museum of African American History & Culture, Washington, DC (© BrianPIrwin/Shutterstock) | [![Roots of freedom](https://www.bing.com/th?id=OHR.AfricanMuseumDC_EN-US9749048351_320x240.jpg)](https://www.bing.com/th?id=OHR.AfricanMuseumDC_EN-US9749048351_UHD.jpg) |
-| 2025-02-24 | Wind of Fuji, my souvenir from Edo | Mount Fuji at sunrise, Lake Kawaguchi, Japan (© Twenty47studio/Getty Images) | [![Wind of Fuji, my souvenir from Edo](https://www.bing.com/th?id=OHR.MtFujiSunrise_EN-US2218385739_320x240.jpg)](https://www.bing.com/th?id=OHR.MtFujiSunrise_EN-US2218385739_UHD.jpg) |
+| 2025-07-21 | Dancing in the moonlight | The moon's surface photographed through a telescope (© Sergey Kuznetsov/Getty Images) | [![Dancing in the moonlight](https://www.bing.com/th?id=OHR.BigMoon_EN-US5436003142_320x240.jpg)](https://www.bing.com/th?id=OHR.BigMoon_EN-US5436003142_UHD.jpg) |
+| 2025-02-12 | The watchful eyes of history | Yungang Grottoes, Datong, Shanxi province, China (© Eric Yang/Getty Images) | [![The watchful eyes of history](https://www.bing.com/th?id=OHR.YungangGrottoes_EN-US6896904893_320x240.jpg)](https://www.bing.com/th?id=OHR.YungangGrottoes_EN-US6896904893_UHD.jpg) |
+| 2025-10-15 | Dreams painted in blue and white | Village of Oia, Santorini, Greece (© f9photos/Getty Images) | [![Dreams painted in blue and white](https://www.bing.com/th?id=OHR.OiaSantorini_EN-US0585833457_320x240.jpg)](https://www.bing.com/th?id=OHR.OiaSantorini_EN-US0585833457_UHD.jpg) |
 
 ## 🐓 [Französisch (Frankreich)](bing-UHD-fr-FR-2025.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2025-04-27 | Les géants de la côte californienne | Bosquet de séquoias côtiers dans les parcs nationaux de Redwood, Californie, États-Unis (© Bob Pool/Getty Images) | [![Les géants de la côte californienne](https://www.bing.com/th?id=OHR.RedwoodGrove_FR-FR2313979234_320x240.jpg)](https://www.bing.com/th?id=OHR.RedwoodGrove_FR-FR2313979234_UHD.jpg) |
-| 2025-10-30 | Le « bosse » du sable | Chameaux d’Arabie à Jaisalmer, Rajasthan, Inde (© f9photos/Getty Images) | [![Le « bosse » du sable](https://www.bing.com/th?id=OHR.PushkarFair_FR-FR0781642371_320x240.jpg)](https://www.bing.com/th?id=OHR.PushkarFair_FR-FR0781642371_UHD.jpg) |
-| 2025-05-04 | Séville, entre étoiles et sabres laser ! | Place d'Espagne, Séville, Espagne (© Horia Merla/Getty Images) | [![Séville, entre étoiles et sabres laser !](https://www.bing.com/th?id=OHR.SevilleNaboo_FR-FR2052386392_320x240.jpg)](https://www.bing.com/th?id=OHR.SevilleNaboo_FR-FR2052386392_UHD.jpg) |
+| 2025-09-12 | Les danseurs de la mer Rouge | Groupe de dauphins à long bec dans la mer Rouge, Marsa Alam, Égypte (© Franco Banfi/Nature Picture Library) | [![Les danseurs de la mer Rouge](https://www.bing.com/th?id=OHR.SpinnerDolphins_FR-FR4369584175_320x240.jpg)](https://www.bing.com/th?id=OHR.SpinnerDolphins_FR-FR4369584175_UHD.jpg) |
+| 2025-02-14 | Regardez ces tourtereaux | Deux manchots de Magellan, îles Malouines (© Vicki Jauron, Babylon and Beyond Photography/Getty Images) | [![Regardez ces tourtereaux](https://www.bing.com/th?id=OHR.PenguinLove_FR-FR7793534409_320x240.jpg)](https://www.bing.com/th?id=OHR.PenguinLove_FR-FR7793534409_UHD.jpg) |
+| 2025-08-03 | Les petits soleils des champs | Des tournesols en fleurs dans un champ en été (© Arsgera/Shutterstock) | [![Les petits soleils des champs](https://www.bing.com/th?id=OHR.HappySunflower_FR-FR0643817668_320x240.jpg)](https://www.bing.com/th?id=OHR.HappySunflower_FR-FR0643817668_UHD.jpg) |
 
 ## ⭐ [Italienisch (Italien)](bing-UHD-it-IT-2025.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2025-06-26 | Rocce, Onde, Stelle | La Via Lattea sopra Horse Head Rock, Nuovo Galles del Sud, Australia (© Philip Thurston/Getty Images) | [![Rocce, Onde, Stelle](https://www.bing.com/th?id=OHR.HorseheadRock_IT-IT0871929651_320x240.jpg)](https://www.bing.com/th?id=OHR.HorseheadRock_IT-IT0871929651_UHD.jpg) |
-| 2025-12-03 | Volge a Nord? | Domaso, Lago di Como, Lombardia (© Roberto Moiola/Getty Images) | [![Volge a Nord?](https://www.bing.com/th?id=OHR.ComoChristmas_IT-IT9407440928_320x240.jpg)](https://www.bing.com/th?id=OHR.ComoChristmas_IT-IT9407440928_UHD.jpg) |
-| 2025-02-01 | Trono di pietra? | Fortezza di Königstein, Svizzera sassone, Germania (© Bildagentur-online/Exss/Alamy) | [![Trono di pietra?](https://www.bing.com/th?id=OHR.FestungKonigsteinElbsandsteingebirge_IT-IT3107556613_320x240.jpg)](https://www.bing.com/th?id=OHR.FestungKonigsteinElbsandsteingebirge_IT-IT3107556613_UHD.jpg) |
+| 2025-11-17 | Puri parchi? | Parco Nazionale Shenandoah, Virginia, USA (© Michael Ver Sprill/Getty Images) | [![Puri parchi?](https://www.bing.com/th?id=OHR.ShenandoahTrail_IT-IT9971763643_320x240.jpg)](https://www.bing.com/th?id=OHR.ShenandoahTrail_IT-IT9971763643_UHD.jpg) |
+| 2025-05-20 | Oro e Lavanda | Ape da miele su fiori di lavanda (© Anthony Brown/Alamy Stock Photo) | [![Oro e Lavanda](https://www.bing.com/th?id=OHR.HoneyBeeLavender_IT-IT7564514094_320x240.jpg)](https://www.bing.com/th?id=OHR.HoneyBeeLavender_IT-IT7564514094_UHD.jpg) |
+| 2025-02-02 | Pronti, partenza, via! | Portofino, Liguria, Italia (© Haveseen/Shutterstock) | [![Pronti, partenza, via!](https://www.bing.com/th?id=OHR.PortofinoMarathon_IT-IT1822275112_320x240.jpg)](https://www.bing.com/th?id=OHR.PortofinoMarathon_IT-IT1822275112_UHD.jpg) |
 
 ## 🌸 [Japanisch (Japan)](bing-UHD-ja-JP-2025.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2025-06-17 | 潮風に揺れる森 | カンバーランド島国立海岸, 米国 ジョージア州 (© Chris Moore/TANDEM Stills + Motion) | [![潮風に揺れる森](https://www.bing.com/th?id=OHR.CumberlandOaks_JA-JP7607865039_320x240.jpg)](https://www.bing.com/th?id=OHR.CumberlandOaks_JA-JP7607865039_UHD.jpg) |
-| 2025-09-19 | 川に浮かぶ 1,800 の島々 | サウザンド諸島 (© benedek/Getty Images) | [![川に浮かぶ 1,800 の島々](https://www.bing.com/th?id=OHR.ThousandIslands_JA-JP7633482914_320x240.jpg)](https://www.bing.com/th?id=OHR.ThousandIslands_JA-JP7633482914_UHD.jpg) |
-| 2025-03-07 | 寒さの中に凛とした姿で咲く花 | 梅の花, 中国 (© zhikun sun/Getty Images) | [![寒さの中に凛とした姿で咲く花](https://www.bing.com/th?id=OHR.PlumBlossom_JA-JP3242294823_320x240.jpg)](https://www.bing.com/th?id=OHR.PlumBlossom_JA-JP3242294823_UHD.jpg) |
+| 2025-02-24 | 歴史的な鉄道橋 | リブルヘッド高架橋, イングランド ノース・ヨークシャー (© AWL Images/DanitaDelimont.com) | [![歴史的な鉄道橋](https://www.bing.com/th?id=OHR.RibbleheadViaduct_JA-JP0769503543_320x240.jpg)](https://www.bing.com/th?id=OHR.RibbleheadViaduct_JA-JP0769503543_UHD.jpg) |
+| 2025-04-27 | 今日は米国の国立公園週間の最終日 | レッドウッド国立公園, 米国 カリフォルニア州 (© Bob Pool/Getty Images) | [![今日は米国の国立公園週間の最終日](https://www.bing.com/th?id=OHR.RedwoodGrove_JA-JP2501396373_320x240.jpg)](https://www.bing.com/th?id=OHR.RedwoodGrove_JA-JP2501396373_UHD.jpg) |
+| 2025-10-30 | 今日からプシュカル・キャメルフェア | 砂漠を歩くラクダたち, インド ラージャスターン州 (© f9photos/Getty Images) | [![今日からプシュカル・キャメルフェア](https://www.bing.com/th?id=OHR.PushkarFair_JA-JP5237549354_320x240.jpg)](https://www.bing.com/th?id=OHR.PushkarFair_JA-JP5237549354_UHD.jpg) |
 
 ## 🐉 [Vereinfachtes Chinesisch (China)](bing-UHD-zh-CN-2025.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2025-07-02 | 触手之间的依赖 | 被泡尖海葵包围的刺颊海葵鱼，米尔恩湾，巴布亚新几内亚 (© Fred Bavendam/Nature Picture Library) | [![触手之间的依赖](https://www.bing.com/th?id=OHR.MaroonClownfish_ZH-CN5071934692_320x240.jpg)](https://www.bing.com/th?id=OHR.MaroonClownfish_ZH-CN5071934692_UHD.jpg) |
-| 2025-06-10 | 草之河流 | 大沼泽地国家公园的鸟瞰图，佛罗里达州，美国 (© Robert DelVecchio - OcuDrone/Getty Images) | [![草之河流](https://www.bing.com/th?id=OHR.AerialEverglades_ZH-CN3388982881_320x240.jpg)](https://www.bing.com/th?id=OHR.AerialEverglades_ZH-CN3388982881_UHD.jpg) |
-| 2025-10-24 | 从“灰色幽灵”到幽灵传说 | 玛丽皇后号邮轮的夜景, 长滩, 加利福尼亚州, 美国 (© Kit Leong/Shutterstock) | [![从“灰色幽灵”到幽灵传说](https://www.bing.com/th?id=OHR.QueenMary_ZH-CN0468294074_320x240.jpg)](https://www.bing.com/th?id=OHR.QueenMary_ZH-CN0468294074_UHD.jpg) |
+| 2025-05-04 | 欢迎来到纳布星球！ | 西班牙广场，塞维利亚，西班牙 (© Horia Merla/Getty Images) | [![欢迎来到纳布星球！](https://www.bing.com/th?id=OHR.SevilleNaboo_ZH-CN1065227658_320x240.jpg)](https://www.bing.com/th?id=OHR.SevilleNaboo_ZH-CN1065227658_UHD.jpg) |
+| 2025-06-26 | 海岸线附近的“马戏” | 马头岩上空的银河, 新南威尔士州, 澳大利亚 (© Philip Thurston/Getty Images) | [![海岸线附近的“马戏”](https://www.bing.com/th?id=OHR.HorseheadRock_ZH-CN9319651125_320x240.jpg)](https://www.bing.com/th?id=OHR.HorseheadRock_ZH-CN9319651125_UHD.jpg) |
+| 2025-12-03 | 曙光中的鹤影 | 日出时的沙丘鹤, ‌阿帕奇森林国家野生动物保护区, 新墨西哥州, 美国 (© Jack Dykinga/Minden Pictures) | [![曙光中的鹤影](https://www.bing.com/th?id=OHR.BosqueCranes_ZH-CN1838488224_320x240.jpg)](https://www.bing.com/th?id=OHR.BosqueCranes_ZH-CN1838488224_UHD.jpg) |
 

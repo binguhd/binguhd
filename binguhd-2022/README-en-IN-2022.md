@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2022
 
-> Last updated：2026-11-29 08:53:08 UTC
+> Last updated：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2022.md) | [en-CA](README-en-CA-2022.md) | [en-GB](README-en-GB-2022.md) | [en-IN](README-en-IN-2022.md) | [en-US](README-en-US-2022.md) | [fr-FR](README-fr-FR-2022.md) | [it-IT](README-it-IT-2022.md) | [ja-JP](README-ja-JP-2022.md) | [zh-CN](README-zh-CN-2022.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2022-11-19 | Der Zion-Nationalpark wird 103! | Virgin River im Zion-Nationalpark, Utah, USA (© Jonathan Ross/Getty) | [![Der Zion-Nationalpark wird 103!](https://www.bing.com/th?id=OHR.ZNPVR_DE-DE4002735203_320x240.jpg)](https://www.bing.com/th?id=OHR.ZNPVR_DE-DE4002735203_UHD.jpg) |
-| 2022-07-23 | Flagge zeigen zum CSD Berlin Pride | Regenbogenflagge (© Matt Jeacock/Getty Images) | [![Flagge zeigen zum CSD Berlin Pride](https://www.bing.com/th?id=OHR.Pride2022_DE-DE6638080002_320x240.jpg)](https://www.bing.com/th?id=OHR.Pride2022_DE-DE6638080002_UHD.jpg) |
-| 2022-08-23 | „Die Perle Frankreichs“ | Menton, Frankreich (© Flavio Foglietta/Getty Images) | [![„Die Perle Frankreichs“](https://www.bing.com/th?id=OHR.MentonFrance_DE-DE5707526244_320x240.jpg)](https://www.bing.com/th?id=OHR.MentonFrance_DE-DE5707526244_UHD.jpg) |
+| 2022-12-03 | Die Kunstwelt zu Gast in Miami Beach | Ocean Drive, Miami Beach, Florida, USA (© Matteo Colombo/Getty Images) | [![Die Kunstwelt zu Gast in Miami Beach](https://www.bing.com/th?id=OHR.MiamiDT_DE-DE9731630617_320x240.jpg)](https://www.bing.com/th?id=OHR.MiamiDT_DE-DE9731630617_UHD.jpg) |
+| 2022-11-04 | Grab des goldenen Pharaos | Darstellung von Gottheiten aus dem Grab des Tutanchamun im Ägyptischen Museum, Kairo, Ägypten (© Stefan Lippmann/Universal Images Group via Getty Images) | [![Grab des goldenen Pharaos](https://www.bing.com/th?id=OHR.Deities_DE-DE4699314120_320x240.jpg)](https://www.bing.com/th?id=OHR.Deities_DE-DE4699314120_UHD.jpg) |
+| 2022-08-20 | Retten und feiern Sie die Honigbienen | Bienenstöcke im Biosphärenreservat Muniellos, Provinz Asturien, Spanien (© ABB Photo/Shutterstock) | [![Retten und feiern Sie die Honigbienen](https://www.bing.com/th?id=OHR.BearProof_DE-DE4987066662_320x240.jpg)](https://www.bing.com/th?id=OHR.BearProof_DE-DE4987066662_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-04-30 | The sprout with amazing potential | A young giant sequoia sprouting out of an old log in Prairie Creek Redwoods State Park, California (© Hutch Axilrod/Getty Images) | [![The sprout with amazing potential](https://www.bing.com/th?id=OHR.RedwoodSprout_EN-CA9372164406_320x240.jpg)](https://www.bing.com/th?id=OHR.RedwoodSprout_EN-CA9372164406_UHD.jpg) |
-| 2022-12-25 | All is calm | Amalga Harbor, Alaska (© Mark Kelley/Tandem Stills + Motion) | [![All is calm](https://www.bing.com/th?id=OHR.AmalgaTree_EN-CA9499665170_320x240.jpg)](https://www.bing.com/th?id=OHR.AmalgaTree_EN-CA9499665170_UHD.jpg) |
-| 2022-05-26 | Pearl among the emeralds | Alhambra in Granada, Andalucia, Spain (© Armand Tamboly/Getty Images) | [![Pearl among the emeralds](https://www.bing.com/th?id=OHR.Alhambra_EN-CA2527467089_320x240.jpg)](https://www.bing.com/th?id=OHR.Alhambra_EN-CA2527467089_UHD.jpg) |
+| 2022-05-01 | Get in tune with International Jazz Day | The North Beach Jazz Mural created by artist Bill Weber in San Francisco (© Kosso/Getty Images) | [![Get in tune with International Jazz Day](https://www.bing.com/th?id=OHR.NorthBeachJazz_EN-CA9570246807_320x240.jpg)](https://www.bing.com/th?id=OHR.NorthBeachJazz_EN-CA9570246807_UHD.jpg) |
+| 2022-11-21 | Creating a better world | Land art painting entitled 'World in Progress II' by artist Saype at the Headquarters of the United Nations in New York City (© Valentin Flauraud/Shutterstock) | [![Creating a better world](https://www.bing.com/th?id=OHR.LandartPainting_EN-CA4503438649_320x240.jpg)](https://www.bing.com/th?id=OHR.LandartPainting_EN-CA4503438649_UHD.jpg) |
+| 2022-11-05 | Tomb of the Golden Pharaoh | Depiction of deities from the Tomb of Tutankhamun at the Egyptian Museum, Cairo, Egypt (© Stefan Lippmann/Universal Images Group via Getty Images) | [![Tomb of the Golden Pharaoh](https://www.bing.com/th?id=OHR.Deities_EN-CA0440553272_320x240.jpg)](https://www.bing.com/th?id=OHR.Deities_EN-CA0440553272_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-10-20 | Hangin' around | Hoffmann's two-toed sloth mother and young, Puerto Viejo de Talamanca, Costa Rica (© Suzi Eszterhas/Minden Pictures) | [![Hangin' around](https://www.bing.com/th?id=OHR.SlothDay_EN-GB1112193539_320x240.jpg)](https://www.bing.com/th?id=OHR.SlothDay_EN-GB1112193539_UHD.jpg) |
-| 2022-05-11 | Sunset on Santorini | The village of Oia on the island of Santorini, Greece (© Zebra-Studio/Shutterstock) | [![Sunset on Santorini](https://www.bing.com/th?id=OHR.OiaVillage_EN-GB8555086133_320x240.jpg)](https://www.bing.com/th?id=OHR.OiaVillage_EN-GB8555086133_UHD.jpg) |
-| 2022-11-18 | Night outside the museum | Guggenheim Museum Bilbao, Spain (© Jeremy Horner/Getty Images) | [![Night outside the museum](https://www.bing.com/th?id=OHR.GB25Anni_EN-GB0345961428_320x240.jpg)](https://www.bing.com/th?id=OHR.GB25Anni_EN-GB0345961428_UHD.jpg) |
+| 2022-10-28 | On a dark and stormy night... | Stormy sky over Lake Geneva in Lausanne, Switzerland (© Suradech Singhanat/Shutterstock) | [![On a dark and stormy night...](https://www.bing.com/th?id=OHR.FrankensteinFriday_EN-GB7069572820_320x240.jpg)](https://www.bing.com/th?id=OHR.FrankensteinFriday_EN-GB7069572820_UHD.jpg) |
+| 2022-09-27 | Where fire and water meet | Upper Geyser Basin in Yellowstone National Park, Wyoming, USA (© Ray Urner/Tandem Stills + Motion) | [![Where fire and water meet](https://www.bing.com/th?id=OHR.YellowstoneUGB_EN-GB0810222579_320x240.jpg)](https://www.bing.com/th?id=OHR.YellowstoneUGB_EN-GB0810222579_UHD.jpg) |
+| 2022-11-03 | In the foothills of Snowdon | Nant Gwynant valley, Snowdonia National Park, Gwynedd. (© Sebastian Wasek/Alamy) | [![In the foothills of Snowdon](https://www.bing.com/th?id=OHR.NantGwynant_EN-GB9730780270_320x240.jpg)](https://www.bing.com/th?id=OHR.NantGwynant_EN-GB9730780270_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-12-24 | All is calm | Amalga Harbor, Alaska (© Mark Kelley/Tandem Stills + Motion) | [![All is calm](https://www.bing.com/th?id=OHR.AmalgaTree_EN-IN0530683542_320x240.jpg)](https://www.bing.com/th?id=OHR.AmalgaTree_EN-IN0530683542_UHD.jpg) |
-| 2022-11-12 | A convocation of eagles assembles | Group of bald eagles near Haines, Alaska (© Marion Vollborn/Minden Pictures) | [![A convocation of eagles assembles](https://www.bing.com/th?id=OHR.HainesEagle_EN-IN9562184202_320x240.jpg)](https://www.bing.com/th?id=OHR.HainesEagle_EN-IN9562184202_UHD.jpg) |
-| 2022-05-07 | Eyes on the skies | Swedish antenna at La Silla ESO Observatory, Chile (© Alberto Ghizzi Panizza/Getty Images) | [![Eyes on the skies](https://www.bing.com/th?id=OHR.SwedishAntenna_EN-IN4771356380_320x240.jpg)](https://www.bing.com/th?id=OHR.SwedishAntenna_EN-IN4771356380_UHD.jpg) |
+| 2022-05-01 | Keep practicing, little guy | Fox kits practice their hunting skills, Quebec, Canada (© Vlad Kamenski/Shutterstock) | [![Keep practicing, little guy](https://www.bing.com/th?id=OHR.FoxSkills_EN-IN2855762577_320x240.jpg)](https://www.bing.com/th?id=OHR.FoxSkills_EN-IN2855762577_UHD.jpg) |
+| 2022-06-15 | The top of Tennessee | Great Smoky Mountains National Park, Tennessee (© Tony Barber/Getty Images) | [![The top of Tennessee](https://www.bing.com/th?id=OHR.ClingmansDome_EN-IN7443474790_320x240.jpg)](https://www.bing.com/th?id=OHR.ClingmansDome_EN-IN7443474790_UHD.jpg) |
+| 2022-11-21 | Kickoff in Qatar | Ahmad Bin Ali Stadium in Doha, Qatar (© Qatar 2022/Supreme Committee via Getty Images) | [![Kickoff in Qatar](https://www.bing.com/th?id=OHR.FIFA2022_EN-IN0747471587_320x240.jpg)](https://www.bing.com/th?id=OHR.FIFA2022_EN-IN0747471587_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-11-10 | Look, but don't touch | European hedgehog in Sussex, England (© Jules Cox/Minden Pictures) | [![Look, but don't touch](https://www.bing.com/th?id=OHR.HedgehogNest_EN-US0590169065_320x240.jpg)](https://www.bing.com/th?id=OHR.HedgehogNest_EN-US0590169065_UHD.jpg) |
-| 2022-11-06 | Reflecting its stylish past today | Tigh Mor Trossachs on Loch Achray, Scotland (© Fortunato Gatto/eStock Photo) | [![Reflecting its stylish past today](https://www.bing.com/th?id=OHR.Trossachs_EN-US0183507678_320x240.jpg)](https://www.bing.com/th?id=OHR.Trossachs_EN-US0183507678_UHD.jpg) |
-| 2022-06-29 | An oasis in a sea of sand | An old kasbah in the Tafilalet region, Morocco (© José Antonio Moreno/agefotostock) | [![An oasis in a sea of sand](https://www.bing.com/th?id=OHR.TafilaletOasis_EN-US7798050717_320x240.jpg)](https://www.bing.com/th?id=OHR.TafilaletOasis_EN-US7798050717_UHD.jpg) |
+| 2022-11-19 | Keyholes to the kingdom | The gates of the Royal Palace (Dar al-Makhzen) in Fez, Morocco (© Adam Smigielski/Getty Images) | [![Keyholes to the kingdom](https://www.bing.com/th?id=OHR.IslamicArt_EN-US8618450174_320x240.jpg)](https://www.bing.com/th?id=OHR.IslamicArt_EN-US8618450174_UHD.jpg) |
+| 2022-07-23 | An island made from a vow | Our Lady of the Rocks and Saint George Island in the Bay of Kotor, Perast, Montenegro (© Dmitrii Sakharov/Shutterstock) | [![An island made from a vow](https://www.bing.com/th?id=OHR.SGIMontenegro_EN-US4280095085_320x240.jpg)](https://www.bing.com/th?id=OHR.SGIMontenegro_EN-US4280095085_UHD.jpg) |
+| 2022-08-23 | Rebels of the owl world | A burrowing owl chick and adult in South Florida (© Carlos Carreno/Getty Images) | [![Rebels of the owl world](https://www.bing.com/th?id=OHR.TenderMoment_EN-US3269942524_320x240.jpg)](https://www.bing.com/th?id=OHR.TenderMoment_EN-US3269942524_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2022.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2022-10-15 | L’histoire contée par la pierre | Le site archéologique de Naqsh-e Rustam près de Persépolis, Iran (© mshirani/Shutterstock) | [![L’histoire contée par la pierre](https://www.bing.com/th?id=OHR.NaqsheRustam_FR-FR7870768659_320x240.jpg)](https://www.bing.com/th?id=OHR.NaqsheRustam_FR-FR7870768659_UHD.jpg) |
-| 2022-12-15 | Du ski à petits prix | Borovets, Bulgarie (© Grigor Ivanov/Cavan Images) | [![Du ski à petits prix](https://www.bing.com/th?id=OHR.Borovets_FR-FR5469173399_320x240.jpg)](https://www.bing.com/th?id=OHR.Borovets_FR-FR5469173399_UHD.jpg) |
-| 2022-05-20 | Le roi de la pêche | Martin-pêcheur en chasse dans une rivière de Lorraine (© Michel Poinsignon/Minden) | [![Le roi de la pêche](https://www.bing.com/th?id=OHR.Martin_FR-FR7076602689_320x240.jpg)](https://www.bing.com/th?id=OHR.Martin_FR-FR7076602689_UHD.jpg) |
+| 2022-04-30 | Jazz time ! | La fresque de North Beach Jazz créée par l’artiste Bill Weber à San Francisco, États-Unis (© Kosso/Getty Images) | [![Jazz time !](https://www.bing.com/th?id=OHR.NorthBeachJazz_FR-FR0663297223_320x240.jpg)](https://www.bing.com/th?id=OHR.NorthBeachJazz_FR-FR0663297223_UHD.jpg) |
+| 2022-12-25 | Joyeux Noël ! | Scène de Noël à Strasbourg (© Kavalenkava Volha/Alamy) | [![Joyeux Noël !](https://www.bing.com/th?id=OHR.ChristmasSouvenir_FR-FR8978266919_320x240.jpg)](https://www.bing.com/th?id=OHR.ChristmasSouvenir_FR-FR8978266919_UHD.jpg) |
+| 2022-05-26 | Au-dessus des arbres | Pont suspendu dans la réserve biologique de Monteverde, Costa Rica (© Dmitriy Burlakov/Getty Images) | [![Au-dessus des arbres](https://www.bing.com/th?id=OHR.Monteverde_FR-FR8373694674_320x240.jpg)](https://www.bing.com/th?id=OHR.Monteverde_FR-FR8373694674_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2022.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2022-07-18 | Le Alpi in mezzo al mare | Isola di Omijima nel Parco seminazionale Kita-Nagato Kaigan, Giappone (© Sean Pavone Photo/Adobe Stock) | [![Le Alpi in mezzo al mare](https://www.bing.com/th?id=OHR.OmijimaIsland_IT-IT8907721796_320x240.jpg)](https://www.bing.com/th?id=OHR.OmijimaIsland_IT-IT8907721796_UHD.jpg) |
-| 2022-07-23 | Impollinatori alternativi | Falena elefante su un fiore di digitale purpurea (© David Chapman/Alamy) | [![Impollinatori alternativi](https://www.bing.com/th?id=OHR.FoxgloveHawkmoth_IT-IT4654185472_320x240.jpg)](https://www.bing.com/th?id=OHR.FoxgloveHawkmoth_IT-IT4654185472_UHD.jpg) |
-| 2022-11-22 | Una volpe tra le dune | Volpe rossa nella Riserva Naturale Amsterdamse Waterleidingduinen nei Paesi Bassi (© Edwin Giesbers/Minden Pictures) | [![Una volpe tra le dune](https://www.bing.com/th?id=OHR.Waterleidingduinen_IT-IT5819363203_320x240.jpg)](https://www.bing.com/th?id=OHR.Waterleidingduinen_IT-IT5819363203_UHD.jpg) |
+| 2022-10-21 | Gli alberi che amano vivere nelle paludi | Cipressi in autunno, Georgia, USA (© Chris Moore/Tandem Stills + Motion) | [![Gli alberi che amano vivere nelle paludi](https://www.bing.com/th?id=OHR.GeorgiaCypress_IT-IT6973135331_320x240.jpg)](https://www.bing.com/th?id=OHR.GeorgiaCypress_IT-IT6973135331_UHD.jpg) |
+| 2022-05-12 | Pionieri della Croce Rossa Americana | Infermiere della Croce Rossa Americana a Parigi, nel maggio 1919 (© Universal History Archive/Universal Images Group via Getty Images) | [![Pionieri della Croce Rossa Americana](https://www.bing.com/th?id=OHR.RedCross_IT-IT6231651988_320x240.jpg)](https://www.bing.com/th?id=OHR.RedCross_IT-IT6231651988_UHD.jpg) |
+| 2022-11-18 | Alle porte di un regno incantato | Le porte del Palazzo Reale (Dar El Makhzen) a Fez, in Marocco (© Adam Smigielski/Getty Images) | [![Alle porte di un regno incantato](https://www.bing.com/th?id=OHR.IslamicArt_IT-IT4726604829_320x240.jpg)](https://www.bing.com/th?id=OHR.IslamicArt_IT-IT4726604829_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2022.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2022-06-08 | 今日は世界海洋デー | マイルカとケープシロカツオドリ, 南アフリカ (© Pete Oxford/Minden Pictures) | [![今日は世界海洋デー](https://www.bing.com/th?id=OHR.CommonDolphin_JA-JP7729997499_320x240.jpg)](https://www.bing.com/th?id=OHR.CommonDolphin_JA-JP7729997499_UHD.jpg) |
-| 2022-12-01 | 今日は「世界南極の日」 | パラダイス湾, 南極 (© SinghaphanAllB/Getty Images) | [![今日は「世界南極の日」](https://www.bing.com/th?id=OHR.AntarcticaDay_JA-JP9857203060_320x240.jpg)](https://www.bing.com/th?id=OHR.AntarcticaDay_JA-JP9857203060_UHD.jpg) |
-| 2022-05-15 | 今日は「沖縄本土復帰記念日」 | コンドイ浜, 沖縄 竹富島 (© Matjaz Corel/Alamy Stock  Photo) | [![今日は「沖縄本土復帰記念日」](https://www.bing.com/th?id=OHR.OkinawaDay22_JA-JP9292207096_320x240.jpg)](https://www.bing.com/th?id=OHR.OkinawaDay22_JA-JP9292207096_UHD.jpg) |
+| 2022-12-24 | アラスカ アマルガ港のクリスマスツリー | アマルガ港のクリスマスツリー, 米国 アラスカ (© Mark Kelley/Tandem Stills + Motion) | [![アラスカ アマルガ港のクリスマスツリー](https://www.bing.com/th?id=OHR.AmalgaTree_JA-JP3864422935_320x240.jpg)](https://www.bing.com/th?id=OHR.AmalgaTree_JA-JP3864422935_UHD.jpg) |
+| 2022-11-12 | アラスカ ハクトウワシフェスティバル | ハクトウワシの休息, 米国 アラスカ州 (© Marion Vollborn/Minden Pictures) | [![アラスカ ハクトウワシフェスティバル](https://www.bing.com/th?id=OHR.HainesEagle_JA-JP4825839071_320x240.jpg)](https://www.bing.com/th?id=OHR.HainesEagle_JA-JP4825839071_UHD.jpg) |
+| 2022-05-07 | 今日は「世界天文の日」 | ラ・シヤ天文台, チリ (© Alberto Ghizzi Panizza/Getty Images) | [![今日は「世界天文の日」](https://www.bing.com/th?id=OHR.SwedishAntenna_JA-JP6821376842_320x240.jpg)](https://www.bing.com/th?id=OHR.SwedishAntenna_JA-JP6821376842_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2022.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2022-10-23 | 疣鼻天鹅 | 疣鼻天鹅，荷兰瓦尔肯霍斯特自然保护区 (© David Pattyn/Minden Pictures) | [![疣鼻天鹅](https://www.bing.com/th?id=OHR.Knobbelzwaan_ZH-CN4850245302_320x240.jpg)](https://www.bing.com/th?id=OHR.Knobbelzwaan_ZH-CN4850245302_UHD.jpg) |
-| 2022-06-27 | 一望无际的田野 | 普罗旺斯瓦朗索勒高原上的薰衣草田，法国 (© Shutterstock) | [![一望无际的田野](https://www.bing.com/th?id=OHR.ValensoleLavender_ZH-CN8778885260_320x240.jpg)](https://www.bing.com/th?id=OHR.ValensoleLavender_ZH-CN8778885260_UHD.jpg) |
-| 2022-10-13 | 驼鹿发情的季节 | 迪纳利国家公园里的两只驼鹿，美国阿拉斯加州 (© Yva Momatiuk and John Eastcott/Minden Pictures) | [![驼鹿发情的季节](https://www.bing.com/th?id=OHR.AlaskaMoose_ZH-CN9148253690_320x240.jpg)](https://www.bing.com/th?id=OHR.AlaskaMoose_ZH-CN9148253690_UHD.jpg) |
+| 2022-11-10 | 恶地国家公园的一场闪电？ | 雷暴中恶地国家公园的岩层，美国南达科他州 (© DEEPOL by plainpicture) | [![恶地国家公园的一场闪电？](https://www.bing.com/th?id=OHR.BadLightning_ZH-CN1049646409_320x240.jpg)](https://www.bing.com/th?id=OHR.BadLightning_ZH-CN1049646409_UHD.jpg) |
+| 2022-11-06 | 跑过纽约五个行政区 | 1990年纽约市马拉松比赛，参赛者穿过韦拉扎诺海峡大桥 (© David Madison/Getty Images) | [![跑过纽约五个行政区](https://www.bing.com/th?id=OHR.MarathonSunday_ZH-CN9833453732_320x240.jpg)](https://www.bing.com/th?id=OHR.MarathonSunday_ZH-CN9833453732_UHD.jpg) |
+| 2022-06-29 | 在热带，陆地与海洋热情相拥 | 攀牙湾安达曼海的红树林，泰国 (© Ratnakorn Piyasirisorost/Getty Images) | [![在热带，陆地与海洋热情相拥](https://www.bing.com/th?id=OHR.PhangNgaBay_ZH-CN9408705933_320x240.jpg)](https://www.bing.com/th?id=OHR.PhangNgaBay_ZH-CN9408705933_UHD.jpg) |
 

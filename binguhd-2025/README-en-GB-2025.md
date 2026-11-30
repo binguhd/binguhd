@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2025
 
-> Last updated：2026-11-29 08:53:07 UTC
+> Last updated：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2025.md) | [en-CA](README-en-CA-2025.md) | [en-GB](README-en-GB-2025.md) | [en-IN](README-en-IN-2025.md) | [en-US](README-en-US-2025.md) | [fr-FR](README-fr-FR-2025.md) | [it-IT](README-it-IT-2025.md) | [ja-JP](README-ja-JP-2025.md) | [zh-CN](README-zh-CN-2025.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2025-05-25 | Zauberhafte Blütenvielfalt | Butchart Gardens in Brentwood Bay, British Columbia, Kanada (© 2009fotofriends/Shutterstock) | [![Zauberhafte Blütenvielfalt](https://www.bing.com/th?id=OHR.ButchartFlowers_DE-DE6034854764_320x240.jpg)](https://www.bing.com/th?id=OHR.ButchartFlowers_DE-DE6034854764_UHD.jpg) |
-| 2025-09-03 | Unberührte Wildnis | Boundary Waters Canoe Area Wilderness, Minnesota, USA (© s.tomas/Shutterstock) | [![Unberührte Wildnis](https://www.bing.com/th?id=OHR.MinnesotaWaters_DE-DE6807349928_320x240.jpg)](https://www.bing.com/th?id=OHR.MinnesotaWaters_DE-DE6807349928_UHD.jpg) |
-| 2025-09-02 | Stumme Zeugen der Vergangenheit | Kameldornbäume, Deadvlei, Namib-Naukluft-Park, Namibia (© Inge Johnsson/Alamy) | [![Stumme Zeugen der Vergangenheit](https://www.bing.com/th?id=OHR.DeadvleiTrees_DE-DE6613331232_320x240.jpg)](https://www.bing.com/th?id=OHR.DeadvleiTrees_DE-DE6613331232_UHD.jpg) |
+| 2025-09-17 | Ein ehrfürchtiger Einzelgänger | Ein junger Elchbulle im Denali-Nationalpark, Alaska, USA (© Grant Ordelheide/TANDEM Stills + Motion) | [![Ein ehrfürchtiger Einzelgänger](https://www.bing.com/th?id=OHR.YoungMoose_DE-DE0761999333_320x240.jpg)](https://www.bing.com/th?id=OHR.YoungMoose_DE-DE0761999333_UHD.jpg) |
+| 2025-01-25 | Die goldene Stunde | Porto, Portugal (© Starcevic/Getty Images) | [![Die goldene Stunde](https://www.bing.com/th?id=OHR.PortoSunset_DE-DE2650196473_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoSunset_DE-DE2650196473_UHD.jpg) |
+| 2025-11-17 | Majestätische Jäger der Nacht | Europäischer Uhu auf einem herbstlichen Baumstamm, Deutschland (© Ondrej Prosicky/Shutterstock) | [![Majestätische Jäger der Nacht](https://www.bing.com/th?id=OHR.GermanyOwl_DE-DE5134865756_320x240.jpg)](https://www.bing.com/th?id=OHR.GermanyOwl_DE-DE5134865756_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-07-19 | Water, air, rock | Orosei, Sardinia, Italy (© EyeEm Mobile GmbH/Getty Images) | [![Water, air, rock](https://www.bing.com/th?id=OHR.OroseiSardegna_EN-CA6517988362_320x240.jpg)](https://www.bing.com/th?id=OHR.OroseiSardegna_EN-CA6517988362_UHD.jpg) |
-| 2025-02-04 | Bridging history, one arch at a time | Ribblehead Viaduct and Ingleborough mountain, North Yorkshire, England, United Kingdom (© AWL Images/DanitaDelimont.com) | [![Bridging history, one arch at a time](https://www.bing.com/th?id=OHR.RibbleheadViaduct_EN-CA3107714600_320x240.jpg)](https://www.bing.com/th?id=OHR.RibbleheadViaduct_EN-CA3107714600_UHD.jpg) |
-| 2025-05-20 | 'May Two-Four' | British Columbia Parliament Buildings (© bluejayphoto/Getty Images) | [!['May Two-Four'](https://www.bing.com/th?id=OHR.Victoria25Day_EN-CA7366662879_320x240.jpg)](https://www.bing.com/th?id=OHR.Victoria25Day_EN-CA7366662879_UHD.jpg) |
+| 2025-03-02 | Celestial reflections | Aurora borealis over Maligne Lake in Jasper National Park, Alberta, Canada (© Mumemories/Getty Images) | [![Celestial reflections](https://www.bing.com/th?id=OHR.MaligneLakeJasper_EN-CA0802451019_320x240.jpg)](https://www.bing.com/th?id=OHR.MaligneLakeJasper_EN-CA0802451019_UHD.jpg) |
+| 2025-02-06 | Baa, baa, black sheep? No. | Scottish Blackface sheep, Aberdeenshire, Scotland (© Mike Powles/Getty Images) | [![Baa, baa, black sheep? No.](https://www.bing.com/th?id=OHR.ScottishSheep_EN-CA4202362647_320x240.jpg)](https://www.bing.com/th?id=OHR.ScottishSheep_EN-CA4202362647_UHD.jpg) |
+| 2025-12-31 | Whoop, there they fly | Whooper swans, Kotoku Pond, Japan (© Martin Bailey/Shutterstock) | [![Whoop, there they fly](https://www.bing.com/th?id=OHR.JapanSwans_EN-CA0491937119_320x240.jpg)](https://www.bing.com/th?id=OHR.JapanSwans_EN-CA0491937119_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-11-11 | Life hidden beneath the prairie | Black-tailed prairie dogs at Roberts Prairie Dog Town, Badlands National Park, South Dakota, USA (© Greg Vaughn/Getty Images) | [![Life hidden beneath the prairie](https://www.bing.com/th?id=OHR.PrairieDogTown_EN-GB8796991019_320x240.jpg)](https://www.bing.com/th?id=OHR.PrairieDogTown_EN-GB8796991019_UHD.jpg) |
-| 2025-06-14 | A royal birthday parade | Trooping the Colour procession along The Mall in London, England, on June 16, 2007 (© Tim Graham Photo Library/Getty Images) | [![A royal birthday parade](https://www.bing.com/th?id=OHR.TroopingTheColour2025_EN-GB7387782428_320x240.jpg)](https://www.bing.com/th?id=OHR.TroopingTheColour2025_EN-GB7387782428_UHD.jpg) |
-| 2025-11-04 | Just jellin' | Jellyfish swimming in the Pacific, Guerrero, Mexico (© Christian Vizl/TANDEM Stills + Motion) | [![Just jellin'](https://www.bing.com/th?id=OHR.MexicoJelly_EN-GB3540800984_320x240.jpg)](https://www.bing.com/th?id=OHR.MexicoJelly_EN-GB3540800984_UHD.jpg) |
+| 2025-05-29 | Flowing through the centuries | Miravet on the Ebro river, Tarragona, Catalonia, Spain (© Eloi_Omella/Getty Images) | [![Flowing through the centuries](https://www.bing.com/th?id=OHR.MiravetSpain_EN-GB3438322242_320x240.jpg)](https://www.bing.com/th?id=OHR.MiravetSpain_EN-GB3438322242_UHD.jpg) |
+| 2025-05-24 | Europe's wild side | Jotunheimen National Park in Norway (© Marisa Estivill/Shutterstock) | [![Europe's wild side](https://www.bing.com/th?id=OHR.JotunheimenPark_EN-GB2812229668_320x240.jpg)](https://www.bing.com/th?id=OHR.JotunheimenPark_EN-GB2812229668_UHD.jpg) |
+| 2025-09-02 | Ghosts of Deadvlei | Camel thorn trees, Deadvlei, Namib-Naukluft Park, Namibia (© Inge Johnsson/Alamy Stock Photo) | [![Ghosts of Deadvlei](https://www.bing.com/th?id=OHR.DeadvleiTrees_EN-GB0679166785_320x240.jpg)](https://www.bing.com/th?id=OHR.DeadvleiTrees_EN-GB0679166785_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-01-18 | 1,001 Mexican dunes | Sunset at White Sands National Park, New Mexico, USA (© Image Professionals GmbH/Alamy Stock Photo) | [![1,001 Mexican dunes](https://www.bing.com/th?id=OHR.WhiteSandsNP_EN-IN4617317381_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteSandsNP_EN-IN4617317381_UHD.jpg) |
-| 2025-10-01 | Gracefully divine | Goddess Durga idol at a puja pandal in Kolkata, West Bengal (© Arnav Pratap Singh/Getty Images) | [![Gracefully divine](https://www.bing.com/th?id=OHR.GoddessDurga2025_EN-IN4254679403_320x240.jpg)](https://www.bing.com/th?id=OHR.GoddessDurga2025_EN-IN4254679403_UHD.jpg) |
-| 2025-06-30 | Rock-solid defence | Wolfe Creek Crater, Australia (© Abstract Aerial Art/Getty Images) | [![Rock-solid defence](https://www.bing.com/th?id=OHR.WolfeCrater_EN-IN2493314424_320x240.jpg)](https://www.bing.com/th?id=OHR.WolfeCrater_EN-IN2493314424_UHD.jpg) |
+| 2025-09-02 | Ghosts of Deadvlei | Camel thorn trees, Deadvlei, Namib-Naukluft Park, Namibia (© Inge Johnsson/Alamy Stock Photo) | [![Ghosts of Deadvlei](https://www.bing.com/th?id=OHR.DeadvleiTrees_EN-IN4217239314_320x240.jpg)](https://www.bing.com/th?id=OHR.DeadvleiTrees_EN-IN4217239314_UHD.jpg) |
+| 2025-07-19 | A leaf insect | Luna moth resting on cedar elm, New Braunfels, Texas, United States (© Rolf Nussbaumer/Nature Picture Library) | [![A leaf insect](https://www.bing.com/th?id=OHR.MothWeek_EN-IN7635547471_320x240.jpg)](https://www.bing.com/th?id=OHR.MothWeek_EN-IN7635547471_UHD.jpg) |
+| 2025-02-04 | A walk among the clouds | Golden Bridge, Bà Nà Hills, Da Nang, Vietnam (© Hien Phung Thu/Shutterstock) | [![A walk among the clouds](https://www.bing.com/th?id=OHR.GoldenBridge_EN-IN3517654384_320x240.jpg)](https://www.bing.com/th?id=OHR.GoldenBridge_EN-IN3517654384_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-06-19 | Let the pollinating games begin! | Asian swallowtail butterfly on a red spider lily (© lzh/Getty Images) | [![Let the pollinating games begin!](https://www.bing.com/th?id=OHR.AsianSwallowtail_EN-US1924189362_320x240.jpg)](https://www.bing.com/th?id=OHR.AsianSwallowtail_EN-US1924189362_UHD.jpg) |
-| 2025-03-22 | Long live the trees | Mist over a lowland rainforest, Danum Valley, Sabah, Borneo, Malaysia (© Nick Garbutt/Alamy) | [![Long live the trees](https://www.bing.com/th?id=OHR.DanumValley_EN-US1030783251_320x240.jpg)](https://www.bing.com/th?id=OHR.DanumValley_EN-US1030783251_UHD.jpg) |
-| 2025-02-04 | Bridging history, one arch at a time | Ribblehead Viaduct and Ingleborough mountain, North Yorkshire, England (© AWL Images/DanitaDelimont.com) | [![Bridging history, one arch at a time](https://www.bing.com/th?id=OHR.RibbleheadViaduct_EN-US0244245382_320x240.jpg)](https://www.bing.com/th?id=OHR.RibbleheadViaduct_EN-US0244245382_UHD.jpg) |
+| 2025-05-20 | Twists and turns of Mount Hamilton | Mount Hamilton, near San Jose, California (© Jeffrey Lewis/TANDEM Stills + Motion) | [![Twists and turns of Mount Hamilton](https://www.bing.com/th?id=OHR.MountHamilton_EN-US3808058743_320x240.jpg)](https://www.bing.com/th?id=OHR.MountHamilton_EN-US3808058743_UHD.jpg) |
+| 2025-11-11 | Life hidden beneath the prairie | Black-tailed prairie dogs at Roberts Prairie Dog Town, Badlands National Park, South Dakota (© Greg Vaughn/Getty Images) | [![Life hidden beneath the prairie](https://www.bing.com/th?id=OHR.PrairieDogTown_EN-US6854295076_320x240.jpg)](https://www.bing.com/th?id=OHR.PrairieDogTown_EN-US6854295076_UHD.jpg) |
+| 2025-06-15 | Waving with pride | Flag display at the US Capitol, Washington, DC (© kmiragaya/Adobe Stock) | [![Waving with pride](https://www.bing.com/th?id=OHR.FlagCapitolDC_EN-US1553861171_320x240.jpg)](https://www.bing.com/th?id=OHR.FlagCapitolDC_EN-US1553861171_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2025.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2025-03-26 | Le géant paisible des mers | Lamantin à Crystal River, Floride, États-Unis (© Stephen Frink/Getty Images) | [![Le géant paisible des mers](https://www.bing.com/th?id=OHR.CrystalManatee_FR-FR9678954985_320x240.jpg)](https://www.bing.com/th?id=OHR.CrystalManatee_FR-FR9678954985_UHD.jpg) |
-| 2025-01-10 | Le plus célèbre des journalistes | Route de la bande dessinée, peinture murale de Tintin de Hergé à Bruxelles (© travelpix/Alamy Stock Photo) | [![Le plus célèbre des journalistes](https://www.bing.com/th?id=OHR.DayTintin_FR-FR0911497926_320x240.jpg)](https://www.bing.com/th?id=OHR.DayTintin_FR-FR0911497926_UHD.jpg) |
-| 2025-12-27 | Une immensité argentée sans pareille | Plaques de glace sur le lac Supérieur, Minnesota, États-Unis (© wanderluster/Getty Images) | [![Une immensité argentée sans pareille](https://www.bing.com/th?id=OHR.SuperiorIceMN_FR-FR4676327003_320x240.jpg)](https://www.bing.com/th?id=OHR.SuperiorIceMN_FR-FR4676327003_UHD.jpg) |
+| 2025-11-04 | Pont-pourri d’histoire et d’ingéniosité | Tower Bridge, Londres, Angleterre (© Nick Brundle Photography/Getty Images) | [![Pont-pourri d’histoire et d’ingéniosité](https://www.bing.com/th?id=OHR.TowerBridgeUK_FR-FR4381465243_320x240.jpg)](https://www.bing.com/th?id=OHR.TowerBridgeUK_FR-FR4381465243_UHD.jpg) |
+| 2025-01-18 | Le désert mexicain | Coucher de soleil, parc national de White Sands, Nouveau Mexique, États-Unis (© Image Professionals GmbH/Alamy) | [![Le désert mexicain](https://www.bing.com/th?id=OHR.WhiteSandsNP_FR-FR0107552593_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteSandsNP_FR-FR0107552593_UHD.jpg) |
+| 2025-10-01 | Un parc Yosé-mythique ! | Clark Range, Sierra Nevada, parc national de Yosemite, Californie, États-Unis (© Robb Hirsch/TANDEM Stills + Motion) | [![Un parc Yosé-mythique !](https://www.bing.com/th?id=OHR.YosemiteClark_FR-FR2430625241_320x240.jpg)](https://www.bing.com/th?id=OHR.YosemiteClark_FR-FR2430625241_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2025.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2025-09-28 | Simmetria e Pecorino | Pienza, Provincia di Siena, Toscana (© zpagistock/Getty Images) | [![Simmetria e Pecorino](https://www.bing.com/th?id=OHR.PienzaItaly_IT-IT9023162912_320x240.jpg)](https://www.bing.com/th?id=OHR.PienzaItaly_IT-IT9023162912_UHD.jpg) |
-| 2025-10-17 | Rugiada di luce | Rock River Falls, Penisola Superiore, Michigan, USA (© Matt Anderson Photography/Getty Images) | [![Rugiada di luce](https://www.bing.com/th?id=OHR.RockRiverFalls_IT-IT3239553748_320x240.jpg)](https://www.bing.com/th?id=OHR.RockRiverFalls_IT-IT3239553748_UHD.jpg) |
-| 2025-05-16 | "Sì, viaggiare..." | Un treno che corre lungo il fiume Hozugawa ad Arashiyama, Kyoto, Giappone (© Alvin Huang/Getty Images) | [!["Sì, viaggiare..."](https://www.bing.com/th?id=OHR.Arashiyama2025_IT-IT8185963195_320x240.jpg)](https://www.bing.com/th?id=OHR.Arashiyama2025_IT-IT8185963195_UHD.jpg) |
+| 2025-06-30 | Eco dell'Universo | Cratere di Wolfe Creek, Australia (© Abstract Aerial Art/Getty Images) | [![Eco dell'Universo](https://www.bing.com/th?id=OHR.WolfeCrater_IT-IT2121882402_320x240.jpg)](https://www.bing.com/th?id=OHR.WolfeCrater_IT-IT2121882402_UHD.jpg) |
+| 2025-06-19 | Storie sulla Sabbia | Spiaggia a Santa Catarina, Brasile (© CaioCarvalhoPhotography/Getty Images) | [![Storie sulla Sabbia](https://www.bing.com/th?id=OHR.WinterBegins_IT-IT6219104998_320x240.jpg)](https://www.bing.com/th?id=OHR.WinterBegins_IT-IT6219104998_UHD.jpg) |
+| 2025-03-22 | Gocce di luce nel ventre della Terra | Ninfee sulla superficie del Cenote Nicte-Ha, Tulum, Messico (© Franco Banfi/NPL/Minden) | [![Gocce di luce nel ventre della Terra](https://www.bing.com/th?id=OHR.CenoteLilies_IT-IT2531353898_320x240.jpg)](https://www.bing.com/th?id=OHR.CenoteLilies_IT-IT2531353898_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2025.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2025-05-22 | 今日は「国際生物多様性の日」 | バオバブの巨木, マダガスカル (© Framalicious/Shutterstock) | [![今日は「国際生物多様性の日」](https://www.bing.com/th?id=OHR.BaobabAvenue_JA-JP8303382337_320x240.jpg)](https://www.bing.com/th?id=OHR.BaobabAvenue_JA-JP8303382337_UHD.jpg) |
-| 2025-01-15 | 今日は小正月 | カラフルな餅花, 愛知県 豊田市 (© Photo taken by Bong Grit/Getty Images) | [![今日は小正月](https://www.bing.com/th?id=OHR.Mochibana2025_JA-JP8291657654_320x240.jpg)](https://www.bing.com/th?id=OHR.Mochibana2025_JA-JP8291657654_UHD.jpg) |
-| 2025-07-15 | 幻想的なペルセウス座流星群 | グレートベースン国立公園, 米国 ネバダ州 (© Wirestock Creators/Shutterstock) | [![幻想的なペルセウス座流星群](https://www.bing.com/th?id=OHR.PerseidsPine_JA-JP0980673364_320x240.jpg)](https://www.bing.com/th?id=OHR.PerseidsPine_JA-JP0980673364_UHD.jpg) |
+| 2025-02-04 | 今日からさっぽろ雪まつり | 犬山城の大雪像, 北海道 札幌市 (© Randy Green/Alamy Stock Photo) | [![今日からさっぽろ雪まつり](https://www.bing.com/th?id=OHR.YukiMatsuri2025_JA-JP6765872006_320x240.jpg)](https://www.bing.com/th?id=OHR.YukiMatsuri2025_JA-JP6765872006_UHD.jpg) |
+| 2025-03-26 | 今日はマナティー感謝の日 | クリスタルリバーのマナティー, 米国 フロリダ州 (© Stephen Frink/Getty Images) | [![今日はマナティー感謝の日](https://www.bing.com/th?id=OHR.CrystalManatee_JA-JP0403735948_320x240.jpg)](https://www.bing.com/th?id=OHR.CrystalManatee_JA-JP0403735948_UHD.jpg) |
+| 2025-01-10 | アイスバブルの聖地 | アブラハム湖, カナダ アルバータ州 (© Basic Elements Photography/Getty Images) | [![アイスバブルの聖地](https://www.bing.com/th?id=OHR.BubbleLake_JA-JP3345547738_320x240.jpg)](https://www.bing.com/th?id=OHR.BubbleLake_JA-JP3345547738_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2025.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2025-01-09 | 变换的地平线 | 苏丝斯黎沙丘，纳米布沙漠，纳米比亚 (© Airpano/Amazing Aerial Agency) | [![变换的地平线](https://www.bing.com/th?id=OHR.NamibiaDunes_ZH-CN5102483490_320x240.jpg)](https://www.bing.com/th?id=OHR.NamibiaDunes_ZH-CN5102483490_UHD.jpg) |
-| 2025-10-14 | 蓝与白的梦境 | 伊亚镇，圣托里尼岛，希腊 (© f9photos/Getty Images) | [![蓝与白的梦境](https://www.bing.com/th?id=OHR.OiaSantorini_ZH-CN0531650189_320x240.jpg)](https://www.bing.com/th?id=OHR.OiaSantorini_ZH-CN0531650189_UHD.jpg) |
-| 2025-12-24 | 流动的传统 | 巴伐利亚阿尔卑斯山脉的雪中教堂与圣诞树，德国 (© mauritius images GmbH/Alamy) | [![流动的传统](https://www.bing.com/th?id=OHR.ElmauChapel_ZH-CN6919330333_320x240.jpg)](https://www.bing.com/th?id=OHR.ElmauChapel_ZH-CN6919330333_UHD.jpg) |
+| 2025-12-27 | 冬之碎片 | 苏必利尔湖沿岸的冰层，大马雷，明尼苏达州，美国 (© wanderluster/Getty Images) | [![冬之碎片](https://www.bing.com/th?id=OHR.SuperiorIceMN_ZH-CN5339027344_320x240.jpg)](https://www.bing.com/th?id=OHR.SuperiorIceMN_ZH-CN5339027344_UHD.jpg) |
+| 2025-09-28 | 品味皮恩扎 | 托斯卡纳的皮恩扎镇, 意大利 (© zpagistock/Getty Images) | [![品味皮恩扎](https://www.bing.com/th?id=OHR.PienzaItaly_ZH-CN6564335348_320x240.jpg)](https://www.bing.com/th?id=OHR.PienzaItaly_ZH-CN6564335348_UHD.jpg) |
+| 2025-10-17 | 爱上密歇根 | 罗克河瀑布，上半岛，密歇根州，美国 (© Matt Anderson Photography/Getty Images) | [![爱上密歇根](https://www.bing.com/th?id=OHR.RockRiverFalls_ZH-CN6532185546_320x240.jpg)](https://www.bing.com/th?id=OHR.RockRiverFalls_ZH-CN6532185546_UHD.jpg) |
 

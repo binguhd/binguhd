@@ -1,6 +1,6 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2022
 
-> Zuletzt aktualisiert：2026-11-29 08:53:08 UTC
+> Zuletzt aktualisiert：2026-11-30 06:07:12 UTC
 
 [de-DE](README-de-DE-2022.md) | [en-CA](README-en-CA-2022.md) | [en-GB](README-en-GB-2022.md) | [en-IN](README-en-IN-2022.md) | [en-US](README-en-US-2022.md) | [fr-FR](README-fr-FR-2022.md) | [it-IT](README-it-IT-2022.md) | [ja-JP](README-ja-JP-2022.md) | [zh-CN](README-zh-CN-2022.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2022-07-09 | Die Regenbogenbrücke | Milchstraße über den Dolomiten, Italien (© Carlos Fernandez/Getty Images) | [![Die Regenbogenbrücke](https://www.bing.com/th?id=OHR.DolomitesMW_DE-DE7742879523_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesMW_DE-DE7742879523_UHD.jpg) |
-| 2022-10-19 | „Wart! Berg, du sollst mir eine Burg werden!“ | Wartburg im Herbst, Thüringer Wald, Thüringen (© ezypix/Getty Images) | [![„Wart! Berg, du sollst mir eine Burg werden!“](https://www.bing.com/th?id=OHR.WartburgCastle_DE-DE7442950218_320x240.jpg)](https://www.bing.com/th?id=OHR.WartburgCastle_DE-DE7442950218_UHD.jpg) |
-| 2022-06-22 | Die Lunge der Erde | Nationalpark Yasuní im Amazonastiefland Ecuadors (© Paul Bertner/Minden Pictures) | [![Die Lunge der Erde](https://www.bing.com/th?id=OHR.AmazonianEcuador_DE-DE8387887234_320x240.jpg)](https://www.bing.com/th?id=OHR.AmazonianEcuador_DE-DE8387887234_UHD.jpg) |
+| 2022-06-09 | Ein wahres Symbol der Liebe | Sweetheart Abbey, Dumfries und Galloway, Schottland, Vereinigtes Königreich (© Westend61/Getty Images) | [![Ein wahres Symbol der Liebe](https://www.bing.com/th?id=OHR.SweetheartAbbey_DE-DE0298966642_320x240.jpg)](https://www.bing.com/th?id=OHR.SweetheartAbbey_DE-DE0298966642_UHD.jpg) |
+| 2022-11-27 | Ung-laub-lich! | Blatt eines Ameisenbaums mit Blüten der Hängenden Hummerschere, Mexiko (© Gerry Ellis/Minden Pictures) | [![Ung-laub-lich!](https://www.bing.com/th?id=OHR.Cecropia_DE-DE6397457902_320x240.jpg)](https://www.bing.com/th?id=OHR.Cecropia_DE-DE6397457902_UHD.jpg) |
+| 2022-06-10 | Mährische Toskana | Blühender Mohn, Mähren, Tschechische Republik (© rusm/Getty Images) | [![Mährische Toskana](https://www.bing.com/th?id=OHR.CRPoppies_DE-DE0447763489_320x240.jpg)](https://www.bing.com/th?id=OHR.CRPoppies_DE-DE0447763489_UHD.jpg) |
 
 ## 🍁 [Englisch (Kanada)](bing-UHD-en-CA-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-08-06 | Festival fever | Edinburgh city skyline at night, Scotland (© Suranga Weeratuna/Alamy) | [![Festival fever](https://www.bing.com/th?id=OHR.MilitaryTattoo_EN-CA4590477064_320x240.jpg)](https://www.bing.com/th?id=OHR.MilitaryTattoo_EN-CA4590477064_UHD.jpg) |
-| 2022-09-20 | Farewell, Ma’am | Floral tributes left in London, England, following the death of Queen Elizabeth II (© Maja Smiejkowska/Reuters) | [![Farewell, Ma’am](https://www.bing.com/th?id=OHR.QueenFuneral_EN-CA7840965596_320x240.jpg)](https://www.bing.com/th?id=OHR.QueenFuneral_EN-CA7840965596_UHD.jpg) |
-| 2022-12-05 | Trunks packed for road | Elephants near Mount Kilimanjaro, Amboseli National Park, Kenya (© Diana Robinson Photography/Getty Images) | [![Trunks packed for road](https://www.bing.com/th?id=OHR.KilimanjaroElephants_EN-CA1609894075_320x240.jpg)](https://www.bing.com/th?id=OHR.KilimanjaroElephants_EN-CA1609894075_UHD.jpg) |
+| 2022-06-11 | Three petals and three leaves | A close-up of the red trillium flower in Algonquin Provincial Park, Ont. (© Jaynes Gallery/Danita Delimont) | [![Three petals and three leaves](https://www.bing.com/th?id=OHR.RedTrillium_EN-CA3763085365_320x240.jpg)](https://www.bing.com/th?id=OHR.RedTrillium_EN-CA3763085365_UHD.jpg) |
+| 2022-06-28 | Fragrant fields as far as the eye can see | Lavender fields on the Valensole Plateau in Provence, France (© Shutterstock) | [![Fragrant fields as far as the eye can see](https://www.bing.com/th?id=OHR.ValensoleLavender_EN-CA6579604648_320x240.jpg)](https://www.bing.com/th?id=OHR.ValensoleLavender_EN-CA6579604648_UHD.jpg) |
+| 2022-05-29 | Bungle beehives | Bungle Bungle Range in Purnululu National Park, Australia (© Francesco Riccardo Iacomino/Getty Images) | [![Bungle beehives](https://www.bing.com/th?id=OHR.PurnululuNP_EN-CA3977255779_320x240.jpg)](https://www.bing.com/th?id=OHR.PurnululuNP_EN-CA3977255779_UHD.jpg) |
 
 ## 🌹 [Englisch (Vereinigtes Königreich)](bing-UHD-en-GB-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-09-25 | World Rivers Day | Aerial view of the Amazon River in Brazil (© Curioso.Photography/Shutterstock) | [![World Rivers Day](https://www.bing.com/th?id=OHR.AmazonMangroves_EN-GB9970278307_320x240.jpg)](https://www.bing.com/th?id=OHR.AmazonMangroves_EN-GB9970278307_UHD.jpg) |
-| 2022-06-09 | A longstanding ode to love | Sweetheart Abbey, Dumfries and Galloway (© Westend61/Getty Images) | [![A longstanding ode to love](https://www.bing.com/th?id=OHR.SweetheartAbbey_EN-GB5933965605_320x240.jpg)](https://www.bing.com/th?id=OHR.SweetheartAbbey_EN-GB5933965605_UHD.jpg) |
-| 2022-10-31 | The sun sets on British Summer Time | The sun sets over the Eastgate Clock in Chester. (© ZinCat/Getty Images) | [![The sun sets on British Summer Time](https://www.bing.com/th?id=OHR.EastgateClock_EN-GB8506882527_320x240.jpg)](https://www.bing.com/th?id=OHR.EastgateClock_EN-GB8506882527_UHD.jpg) |
+| 2022-10-19 | Germany's 'green heart' | Thuringian Forest in autumn with Wartburg Castle, Germany (© ezypix/Getty Images) | [![Germany's 'green heart'](https://www.bing.com/th?id=OHR.WartburgCastle_EN-GB0767148856_320x240.jpg)](https://www.bing.com/th?id=OHR.WartburgCastle_EN-GB0767148856_UHD.jpg) |
+| 2022-12-17 | Ludlow aglow | Christmas Lights, Ludlow, Shropshire (© Joe Daniel Price/Getty Images) | [![Ludlow aglow](https://www.bing.com/th?id=OHR.LudlowLights_EN-GB4493176055_320x240.jpg)](https://www.bing.com/th?id=OHR.LudlowLights_EN-GB4493176055_UHD.jpg) |
+| 2022-04-30 | Tune into International Jazz Day | The North Beach Jazz Mural by artist Bill Weber in San Francisco, USA (© Kosso/Getty Images) | [![Tune into International Jazz Day](https://www.bing.com/th?id=OHR.NorthBeachJazz_EN-GB5796324169_320x240.jpg)](https://www.bing.com/th?id=OHR.NorthBeachJazz_EN-GB5796324169_UHD.jpg) |
 
 ## 🦁 [Englisch (Indien)](bing-UHD-en-IN-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-10-22 | Misty mountain hop | Karst mountains in Guilin and Lijiang River National Park, China (© Sean Pavone/Alamy) | [![Misty mountain hop](https://www.bing.com/th?id=OHR.KarstMountains_EN-IN4213912109_320x240.jpg)](https://www.bing.com/th?id=OHR.KarstMountains_EN-IN4213912109_UHD.jpg) |
-| 2022-10-07 | An old bridge in a new light | Designs projected on the Oberbaum Bridge during the yearly Festival of Lights in Berlin, Germany (© John MacDougall/AFP via Getty Images) | [![An old bridge in a new light](https://www.bing.com/th?id=OHR.OberbaumBridge_EN-IN6110054143_320x240.jpg)](https://www.bing.com/th?id=OHR.OberbaumBridge_EN-IN6110054143_UHD.jpg) |
-| 2022-12-19 | Heaven meets Earth! | Dudhsagar Falls, Goa, India (© Lucky-photographer/Getty Images) | [![Heaven meets Earth!](https://www.bing.com/th?id=OHR.DudhsagarFallsGoa_EN-IN2838572674_320x240.jpg)](https://www.bing.com/th?id=OHR.DudhsagarFallsGoa_EN-IN2838572674_UHD.jpg) |
+| 2022-12-10 | When just a pinch of salt won’t do | Salar de Uyuni in Bolivia (© Theo Allofs/Minden Pictures) | [![When just a pinch of salt won’t do](https://www.bing.com/th?id=OHR.SaltDesert_EN-IN5897824225_320x240.jpg)](https://www.bing.com/th?id=OHR.SaltDesert_EN-IN5897824225_UHD.jpg) |
+| 2022-07-28 | Purple mountain majesties | Longs Peak in Rocky Mountain National Park, Colorado (© Andrew R. Slaton/Tandem Stills + Motion) | [![Purple mountain majesties](https://www.bing.com/th?id=OHR.LongsPeak_EN-IN5223004183_320x240.jpg)](https://www.bing.com/th?id=OHR.LongsPeak_EN-IN5223004183_UHD.jpg) |
+| 2022-10-04 | Golden cliffs of deep space | Cosmic Cliffs in the Carina Nebula (© NASA, ESA, CSA, and STScI) | [![Golden cliffs of deep space](https://www.bing.com/th?id=OHR.CosmicCliffs_EN-IN3964319541_320x240.jpg)](https://www.bing.com/th?id=OHR.CosmicCliffs_EN-IN3964319541_UHD.jpg) |
 
 ## 🗽 [Englisch (Vereinigte Staaten)](bing-UHD-en-US-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-07-18 | Ride the wave | The Wave sandstone formation in Coyote Buttes North, Paria Canyon-Vermilion Cliffs National Monument, Arizona (© Dennis Frates/Alamy) | [![Ride the wave](https://www.bing.com/th?id=OHR.CoyoteButtes_EN-US2729289736_320x240.jpg)](https://www.bing.com/th?id=OHR.CoyoteButtes_EN-US2729289736_UHD.jpg) |
-| 2022-12-24 | 'I've got a lot of problems with you penguins!' | Gentoo penguins in Antarctica (© Nature Picture Library/Alamy) | [!['I've got a lot of problems with you penguins!'](https://www.bing.com/th?id=OHR.GentooGrievances_EN-US6133793039_320x240.jpg)](https://www.bing.com/th?id=OHR.GentooGrievances_EN-US6133793039_UHD.jpg) |
-| 2022-10-27 | A ghost on the mountain | Brocken spectre in Central Balkan National Park, Bulgaria (© Maya Karkalicheva/Getty Images) | [![A ghost on the mountain](https://www.bing.com/th?id=OHR.BrockenSpecter_EN-US5247366251_320x240.jpg)](https://www.bing.com/th?id=OHR.BrockenSpecter_EN-US5247366251_UHD.jpg) |
+| 2022-07-09 | A gorge-ous place to drop in | Preveli Gorge with river and palm tree forest, Crete, Greece (© borchee/Getty Images) | [![A gorge-ous place to drop in](https://www.bing.com/th?id=OHR.PreveliGorge_EN-US7830712096_320x240.jpg)](https://www.bing.com/th?id=OHR.PreveliGorge_EN-US7830712096_UHD.jpg) |
+| 2022-10-19 | Night outside the museum | Guggenheim Museum Bilbao, Spain (© Jeremy Horner/Getty Images) | [![Night outside the museum](https://www.bing.com/th?id=OHR.GB25Anni_EN-US8198972228_320x240.jpg)](https://www.bing.com/th?id=OHR.GB25Anni_EN-US8198972228_UHD.jpg) |
+| 2022-06-22 | Summer a-rising | View of Glastonbury Tor from Walton Hill, Somerset, England (© Guy Edwardes/Minden Pictures) | [![Summer a-rising](https://www.bing.com/th?id=OHR.GlastonburySolstice_EN-US7196057692_320x240.jpg)](https://www.bing.com/th?id=OHR.GlastonburySolstice_EN-US7196057692_UHD.jpg) |
 
 ## 🐓 [Französisch (Frankreich)](bing-UHD-fr-FR-2022.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2022-10-15 | L’histoire contée par la pierre | Le site archéologique de Naqsh-e Rustam près de Persépolis, Iran (© mshirani/Shutterstock) | [![L’histoire contée par la pierre](https://www.bing.com/th?id=OHR.NaqsheRustam_FR-FR7870768659_320x240.jpg)](https://www.bing.com/th?id=OHR.NaqsheRustam_FR-FR7870768659_UHD.jpg) |
-| 2022-07-24 | Une vie héroïque | Amelia Earhart en train d’enseigner à Newark, New Jersey, USA (© Bettmann/Getty Images) | [![Une vie héroïque](https://www.bing.com/th?id=OHR.AmeliaEarhart_FR-FR4184656369_320x240.jpg)](https://www.bing.com/th?id=OHR.AmeliaEarhart_FR-FR4184656369_UHD.jpg) |
-| 2022-12-26 | Le lendemain de Noël | Parc près de Beverly, Yorkshire, Angleterre (© Les Gibbon/Alamy) | [![Le lendemain de Noël](https://www.bing.com/th?id=OHR.BeverleyWestwood_FR-FR9155658622_320x240.jpg)](https://www.bing.com/th?id=OHR.BeverleyWestwood_FR-FR9155658622_UHD.jpg) |
+| 2022-08-06 | De la lave ? | Marais salants de la baie de San Francisco, États-Unis (© Jeffrey Lewis/Tandem Stills + Motion) | [![De la lave ?](https://www.bing.com/th?id=OHR.SFSaltFlats_FR-FR0400590211_320x240.jpg)](https://www.bing.com/th?id=OHR.SFSaltFlats_FR-FR0400590211_UHD.jpg) |
+| 2022-09-20 | La meilleure sieste | Radeau de loutres de mer en Alaska, USA (© Robert Harding/Offset/Shutterstock) | [![La meilleure sieste](https://www.bing.com/th?id=OHR.SitkaOtters_FR-FR3538056726_320x240.jpg)](https://www.bing.com/th?id=OHR.SitkaOtters_FR-FR3538056726_UHD.jpg) |
+| 2022-12-05 | Faire le paon | Une grande aigrette dans le parc national des Everglades, Floride, États-Unis (© Troy Harrison/Getty Images) | [![Faire le paon](https://www.bing.com/th?id=OHR.GreatEgret_FR-FR3839545128_320x240.jpg)](https://www.bing.com/th?id=OHR.GreatEgret_FR-FR3839545128_UHD.jpg) |
 
 ## ⭐ [Italienisch (Italien)](bing-UHD-it-IT-2022.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2022-07-29 | Un raro branco | Tigri del lago Telia nella Riserva della Tigre di Tadoba Andhari, India (© Ashish Parmar/Alamy) | [![Un raro branco](https://www.bing.com/th?id=OHR.FourTigresses_IT-IT2811928200_320x240.jpg)](https://www.bing.com/th?id=OHR.FourTigresses_IT-IT2811928200_UHD.jpg) |
-| 2022-10-17 | Il gufo dalle orecchie lunghe | Gufo comune negli altopiani boemo-moravi della Repubblica Ceca (© Ondrej Prosicky/Alamy) | [![Il gufo dalle orecchie lunghe](https://www.bing.com/th?id=OHR.SwedenOwl_IT-IT2837320620_320x240.jpg)](https://www.bing.com/th?id=OHR.SwedenOwl_IT-IT2837320620_UHD.jpg) |
-| 2022-05-06 | Questi sono i fiori preferiti dalle fate | Foresta di campanule nell'Hertfordshire, in Inghilterra (© JayKay57/Getty Images) | [![Questi sono i fiori preferiti dalle fate](https://www.bing.com/th?id=OHR.HertfordshireBluebells_IT-IT0795970711_320x240.jpg)](https://www.bing.com/th?id=OHR.HertfordshireBluebells_IT-IT0795970711_UHD.jpg) |
+| 2022-09-26 | Tanto pericolose quanto affascinanti | Medusa dorata nel Lago delle Meduse sull'isola di Eil Malk, Palau (© Nature Picture Library/Alamy) | [![Tanto pericolose quanto affascinanti](https://www.bing.com/th?id=OHR.GoldenJellyfish_IT-IT8000646203_320x240.jpg)](https://www.bing.com/th?id=OHR.GoldenJellyfish_IT-IT8000646203_UHD.jpg) |
+| 2022-06-10 | La Toscana della Repubblica Ceca | Papaveri in fiore, Moravia, Repubblica Ceca (© rusm/Getty Images) | [![La Toscana della Repubblica Ceca](https://www.bing.com/th?id=OHR.CRPoppies_IT-IT9117435359_320x240.jpg)](https://www.bing.com/th?id=OHR.CRPoppies_IT-IT9117435359_UHD.jpg) |
+| 2022-10-31 | Chi si nasconde in questo bosco? | Alberi nella Foresta di Wychwood vicino Chipping Norton nello Oxfordshire, Inghilterra (© Frederick Ardley/Getty Images) | [![Chi si nasconde in questo bosco?](https://www.bing.com/th?id=OHR.WychwoodForest_IT-IT0337124415_320x240.jpg)](https://www.bing.com/th?id=OHR.WychwoodForest_IT-IT0337124415_UHD.jpg) |
 
 ## 🌸 [Japanisch (Japan)](bing-UHD-ja-JP-2022.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2022-08-30 | イタリア、ピサの自然公園 | ミリアリーノ・サンロッソーレ・マッサチウッコリ州立公園, イタリア (© Stefano Valeri/Alamy) | [![イタリア、ピサの自然公園](https://www.bing.com/th?id=OHR.Migliarino_JA-JP2507600917_320x240.jpg)](https://www.bing.com/th?id=OHR.Migliarino_JA-JP2507600917_UHD.jpg) |
-| 2022-12-02 | アラスカ トリカキラ川 | トリカキラ川, 米国 アラスカ州 (© Dawn Wilson Photography/Getty Images) | [![アラスカ トリカキラ川](https://www.bing.com/th?id=OHR.BraidedRiverDelta_JA-JP5212879318_320x240.jpg)](https://www.bing.com/th?id=OHR.BraidedRiverDelta_JA-JP5212879318_UHD.jpg) |
-| 2022-12-03 | アート・バーゼル・マイアミビーチ | マイアミビーチ, 米国 フロリダ州 (© Matteo Colombo/Getty Images) | [![アート・バーゼル・マイアミビーチ](https://www.bing.com/th?id=OHR.MiamiDT_JA-JP5319718687_320x240.jpg)](https://www.bing.com/th?id=OHR.MiamiDT_JA-JP5319718687_UHD.jpg) |
+| 2022-10-22 | 雲海に浮かぶタワーカルスト | 雲海に浮かぶ桂林のタワーカルスト, 中国 (© Sean Pavone/Alamy) | [![雲海に浮かぶタワーカルスト](https://www.bing.com/th?id=OHR.KarstMountains_JA-JP7408617238_320x240.jpg)](https://www.bing.com/th?id=OHR.KarstMountains_JA-JP7408617238_UHD.jpg) |
+| 2022-10-07 | 今日からベルリン光の祭典 | ベルリン光の祭典, ドイツ (© John MacDougall/AFP via Getty Images) | [![今日からベルリン光の祭典](https://www.bing.com/th?id=OHR.OberbaumBridge_JA-JP2491613136_320x240.jpg)](https://www.bing.com/th?id=OHR.OberbaumBridge_JA-JP2491613136_UHD.jpg) |
+| 2022-12-19 | ショウジョウコウカンチョウ | ショウジョウコウカンチョウ, 米国 イリノイ州 (© Richard and Susan Day/Danita Delimont) | [![ショウジョウコウカンチョウ](https://www.bing.com/th?id=OHR.WinterberryBush_JA-JP2511060992_320x240.jpg)](https://www.bing.com/th?id=OHR.WinterberryBush_JA-JP2511060992_UHD.jpg) |
 
 ## 🐉 [Vereinfachtes Chinesisch (China)](bing-UHD-zh-CN-2022.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2022-07-13 | 巨石中的巨石 | 巨人堤道上的玄武岩柱，英国北爱尔兰 (© Olimpio Fantuz/eStock Photo) | [![巨石中的巨石](https://www.bing.com/th?id=OHR.BasaltGiants_ZH-CN4038085235_320x240.jpg)](https://www.bing.com/th?id=OHR.BasaltGiants_ZH-CN4038085235_UHD.jpg) |
-| 2022-07-27 | 孤独的城堡 | 玛甸沙勒（也被称为黑格拉）的纳巴泰墓，沙特阿拉伯 (© Tuul & Bruno Morandi/Getty Images) | [![孤独的城堡](https://www.bing.com/th?id=OHR.NabateanTomb_ZH-CN5770360385_320x240.jpg)](https://www.bing.com/th?id=OHR.NabateanTomb_ZH-CN5770360385_UHD.jpg) |
-| 2022-11-18 | 通往皇宫的大门 | 菲斯皇宫的大门，摩洛哥 (© Adam Smigielski/Getty Images) | [![通往皇宫的大门](https://www.bing.com/th?id=OHR.IslamicArt_ZH-CN9972614185_320x240.jpg)](https://www.bing.com/th?id=OHR.IslamicArt_ZH-CN9972614185_UHD.jpg) |
+| 2022-07-18 | 海上阿尔卑斯山 | 布满奇石的青海岛，日本北长门海岸国定公园 (© Sean Pavone Photo/Adobe Stock) | [![海上阿尔卑斯山](https://www.bing.com/th?id=OHR.OmijimaIsland_ZH-CN3328515301_320x240.jpg)](https://www.bing.com/th?id=OHR.OmijimaIsland_ZH-CN3328515301_UHD.jpg) |
+| 2022-12-24 | 冰天雪地里的小可爱 | 狍子，特伦蒂诺-上阿迪杰大区，意大利 (© Federica Cattaruzzi/eStock) | [![冰天雪地里的小可爱](https://www.bing.com/th?id=OHR.RoeTrentinoSnow_ZH-CN3122890500_320x240.jpg)](https://www.bing.com/th?id=OHR.RoeTrentinoSnow_ZH-CN3122890500_UHD.jpg) |
+| 2022-10-27 | 一个吻和一声叹息 | 意大利威尼斯的叹息桥 (© Doug Pearson/Alamy) | [![一个吻和一声叹息](https://www.bing.com/th?id=OHR.BridgeofSighs_ZH-CN5414607871_320x240.jpg)](https://www.bing.com/th?id=OHR.BridgeofSighs_ZH-CN5414607871_UHD.jpg) |
 
