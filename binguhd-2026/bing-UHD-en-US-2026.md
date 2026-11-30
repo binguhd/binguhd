@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-11-29 05:33:42 UTC
+> Last updated: 2026-11-30 06:05:04 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-11-30 | Skimming the sea | Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images) | [![Skimming the sea](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg) |
 | 2026-11-29 | Bridges through time | Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images) | [![Bridges through time](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) |
 | 2026-11-28 | Ribbons of gray and gold | Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden) | [![Ribbons of gray and gold](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_320x240.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg) |
 | 2026-11-27 | Turkey twins | Two wild tom turkeys (© davidsdodd/Getty Images) | [![Turkey twins](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_320x240.jpg)](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg) |
