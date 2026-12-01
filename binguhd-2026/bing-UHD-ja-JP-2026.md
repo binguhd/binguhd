@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新: 2026-11-30 06:06:23 UTC
+> 最終更新: 2026-12-01 14:14:24 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-01 | 氷の大地に暮らす皇帝たち | コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library) | [![氷の大地に暮らす皇帝たち](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg) |
 | 2026-11-30 | 今も動き続ける大地 | クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images) | [![今も動き続ける大地](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg) |
 | 2026-11-29 | 海を渡る一本の橋 | 上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images) | [![海を渡る一本の橋](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg) |
 | 2026-11-28 | 歴史をつなぐ橋 | 旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images) | [![歴史をつなぐ橋](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg) |
