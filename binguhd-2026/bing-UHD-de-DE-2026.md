@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-11-30 06:03:09 UTC
+> Zuletzt aktualisiert: 2026-12-01 14:10:54 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-01 | Kaiserliches Reich | Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library) | [![Kaiserliches Reich](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg) |
 | 2026-11-30 | Landschaft in Bewegung | Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images) | [![Landschaft in Bewegung](https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg) |
 | 2026-11-29 | Brücken schlagen | Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images) | [![Brücken schlagen](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg) |
 | 2026-11-28 | Brücken in die Vergangenheit | Altstadt und Moldau, Prag, Tschechien (© Lara_Uhryn/Getty Images) | [![Brücken in die Vergangenheit](https://www.bing.com/th?id=OHR.VltavaPrague_DE-DE9849101774_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_DE-DE9849101774_UHD.jpg) |
