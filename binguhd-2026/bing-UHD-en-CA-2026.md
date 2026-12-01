@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated: 2026-11-30 06:03:31 UTC
+> Last updated: 2026-12-01 14:11:20 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-02 | Home of the emperors | Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library) | [![Home of the emperors](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-CA9624004180_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-CA9624004180_UHD.jpg) |
 | 2026-12-01 | Skye's sliding landscape | The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images) | [![Skye's sliding landscape](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-CA9494783607_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-CA9494783607_UHD.jpg) |
 | 2026-11-30 | Skimming the sea | Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images) | [![Skimming the sea](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-CA3933515001_UHD.jpg) |
 | 2026-11-29 | Bridges through time | Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images) | [![Bridges through time](https://www.bing.com/th?id=OHR.VltavaPrague_EN-CA3635435343_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-CA3635435343_UHD.jpg) |
