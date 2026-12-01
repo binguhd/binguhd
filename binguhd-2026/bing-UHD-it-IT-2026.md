@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-11-30 06:05:56 UTC
+> Ultimo aggiornamento: 2026-12-01 14:13:52 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-01 | La casa degli imperatori | Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library) | [![La casa degli imperatori](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg) |
 | 2026-11-30 | Dove la terra si muove | Quiraing, Trotternish, isola di Skye, Scozia (© Matt Anderson Photography/Getty Images) | [![Dove la terra si muove](https://www.bing.com/th?id=OHR.QuiraingSkye_IT-IT5756435802_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_IT-IT5756435802_UHD.jpg) |
 | 2026-11-29 | A un soffio dal mare | Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images) | [![A un soffio dal mare](https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_IT-IT5156841920_UHD.jpg) |
 | 2026-11-28 | Ponti attraverso il tempo | Città Vecchia, fiume Moldava, Praga, Cechia (© Lara_Uhryn/Getty Images) | [![Ponti attraverso il tempo](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_UHD.jpg) |
