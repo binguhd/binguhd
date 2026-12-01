@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-11-30 06:05:30 UTC
+> Dernière mise à jour: 2026-12-01 14:13:22 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-01 | Le royaume des empereurs | Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library) | [![Le royaume des empereurs](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg) |
 | 2026-11-30 | Géologie en mouvement | Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images) | [![Géologie en mouvement](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg) |
 | 2026-11-29 | Effleurant la mer | Pont de Sommarøy vue du ciel, Tromso, Norvège (© Roberto Moiola/Sysaworld/Getty Images) | [![Effleurant la mer](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg) |
 | 2026-11-28 | De pont en pont | Vieille ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images) | [![De pont en pont](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_UHD.jpg) |
