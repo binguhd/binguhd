@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-01 17:31:54 UTC
+> 最終更新：2026-12-02 20:04:58 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-07-24 | In voller Farbe | Schwarm von Kubaflamingos, Insel Isabela, Galápagos-Inseln, Ecuador (© Tui De Roy/Nature Picture Library) | [![In voller Farbe](https://www.bing.com/th?id=OHR.GalapagosFlamingos_DE-DE1918476943_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosFlamingos_DE-DE1918476943_UHD.jpg) |
-| 2026-09-27 | Nachtgarten der Tiefe | Dekorateurkrabbe auf einer Seefeder, Nationalpark Komodo, Indonesien (© Alex Mustard/Nature Picture Library) | [![Nachtgarten der Tiefe](https://www.bing.com/th?id=OHR.DecoCrab_DE-DE3687547943_320x240.jpg)](https://www.bing.com/th?id=OHR.DecoCrab_DE-DE3687547943_UHD.jpg) |
-| 2026-09-04 | Bögen zum Horizont | Horizontobservatorium, Halde Hoheward, Herten, Nordrhein-Westfalen (© lilly3/Getty Images) | [![Bögen zum Horizont](https://www.bing.com/th?id=OHR.HorizontHerten_DE-DE6847367698_320x240.jpg)](https://www.bing.com/th?id=OHR.HorizontHerten_DE-DE6847367698_UHD.jpg) |
+| 2026-09-30 | Der Klang der Alpen | Alphornbläser in Bayern (© U. J. Alexander/Shutterstock) | [![Der Klang der Alpen](https://www.bing.com/th?id=OHR.AlphornBavaria_DE-DE4197541227_320x240.jpg)](https://www.bing.com/th?id=OHR.AlphornBavaria_DE-DE4197541227_UHD.jpg) |
+| 2026-09-24 | Vulkanische Kontraste | Luftaufnahme des schwarzen Lavastrandes in El Golfo, Lanzarote, Kanarische Inseln, Spanien (© Westend61/Adobe Stock) | [![Vulkanische Kontraste](https://www.bing.com/th?id=OHR.ElGolfo_DE-DE2094132875_320x240.jpg)](https://www.bing.com/th?id=OHR.ElGolfo_DE-DE2094132875_UHD.jpg) |
+| 2026-07-25 | Im Zeichen des Regenbogens | Fernsehturm am Alexanderplatz mit Regenbogen, Berlin (© fhm/Getty Images) | [![Im Zeichen des Regenbogens](https://www.bing.com/th?id=OHR.PrideBerlin_DE-DE3369611592_320x240.jpg)](https://www.bing.com/th?id=OHR.PrideBerlin_DE-DE3369611592_UHD.jpg) |
 
 ## 🍁 [英語（カナダ）](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-14 | After the lights go down | Milky Way over Anza-Borrego Desert State Park, California, United States (© Kevin Key/Slworking)/Getty Images) | [![After the lights go down](https://www.bing.com/th?id=OHR.BorregoStars_EN-CA4735972360_320x240.jpg)](https://www.bing.com/th?id=OHR.BorregoStars_EN-CA4735972360_UHD.jpg) |
-| 2026-08-23 | Sky tinted wings | Common blue butterfly, Devon, England (© Ross Hoddinott/Nature Picture Library) | [![Sky tinted wings](https://www.bing.com/th?id=OHR.CommonBlue_EN-CA6718491810_320x240.jpg)](https://www.bing.com/th?id=OHR.CommonBlue_EN-CA6718491810_UHD.jpg) |
-| 2026-01-02 | Stretch into the New Year | Arctic fox sleeping (© Chansak Joe/Getty Images) | [![Stretch into the New Year](https://www.bing.com/th?id=OHR.NewYearFox_EN-CA1770167062_320x240.jpg)](https://www.bing.com/th?id=OHR.NewYearFox_EN-CA1770167062_UHD.jpg) |
+| 2026-09-29 | History with a view | Sattais Katcheri Hall in Amber Fort near Jaipur, Rajasthan, India (© R.M. Nunes/Getty Images) | [![History with a view](https://www.bing.com/th?id=OHR.AmberHall_EN-CA9553208557_320x240.jpg)](https://www.bing.com/th?id=OHR.AmberHall_EN-CA9553208557_UHD.jpg) |
+| 2026-09-06 | Small birds, big impact | Green-crowned brilliant hummingbirds feeding on lobster-claw flowers, Costa Rica (© Paul Hobson/Nature Picture Library) | [![Small birds, big impact](https://www.bing.com/th?id=OHR.GreenCrowned_EN-CA4098383254_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenCrowned_EN-CA4098383254_UHD.jpg) |
+| 2026-04-15 | Reefside roommates | Common clownfish in a sea anemone, Raja Ampat Islands, Indonesia (© Magnus Lundgren/Nature Picture Library) | [![Reefside roommates](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-CA5297847752_320x240.jpg)](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-CA5297847752_UHD.jpg) |
 
 ## 🌹 [英語（イギリス）](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-07 | One stick at a time | Beaver, Germany (© Andyworks/Getty Images) | [![One stick at a time](https://www.bing.com/th?id=OHR.BeaverPortrait_EN-GB6712196855_320x240.jpg)](https://www.bing.com/th?id=OHR.BeaverPortrait_EN-GB6712196855_UHD.jpg) |
-| 2026-04-15 | Stepping inside the living canvas | The Carrières des Lumières exhibit of Vincent van Gogh, Les Baux-de-Provence, France (© Patrick Aventurier/Getty Images) | [![Stepping inside the living canvas](https://www.bing.com/th?id=OHR.VanGoghFields_EN-GB8594559434_320x240.jpg)](https://www.bing.com/th?id=OHR.VanGoghFields_EN-GB8594559434_UHD.jpg) |
-| 2026-07-10 | A valley of ruins and legends | Llanthony Priory, Black Mountains area, Monmouthshire, Wales (© Chris Griffiths/Moment/Getty Images) | [![A valley of ruins and legends](https://www.bing.com/th?id=OHR.LlanthonyPriory2026_EN-GB5365093988_320x240.jpg)](https://www.bing.com/th?id=OHR.LlanthonyPriory2026_EN-GB5365093988_UHD.jpg) |
+| 2026-08-23 | Meet Katmai's fishing giants | Brown bear fishing in river, Katmai National Park, Alaska, United States (© Pal Hermansen/Nature Picture Library) | [![Meet Katmai's fishing giants](https://www.bing.com/th?id=OHR.KatmaiBear_EN-GB1247114173_320x240.jpg)](https://www.bing.com/th?id=OHR.KatmaiBear_EN-GB1247114173_UHD.jpg) |
+| 2026-01-01 | New year, Scottish style | National Monument of Scotland, Edinburgh (© Serge_Bertasius/iStock/Getty Images) | [![New year, Scottish style](https://www.bing.com/th?id=OHR.Hogmanay2025_EN-GB7784153227_320x240.jpg)](https://www.bing.com/th?id=OHR.Hogmanay2025_EN-GB7784153227_UHD.jpg) |
+| 2026-04-08 | The Emerald City | Seattle, Washington, United States (© Jim Patterson/Tandem Stills + Motion) | [![The Emerald City](https://www.bing.com/th?id=OHR.SeattleSunrise_EN-GB6918080333_320x240.jpg)](https://www.bing.com/th?id=OHR.SeattleSunrise_EN-GB6918080333_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-15 | Stepping inside the living canvas | The Carrières des Lumières exhibit of Vincent van Gogh, Les Baux-de-Provence, France (© Patrick Aventurier/Getty Images) | [![Stepping inside the living canvas](https://www.bing.com/th?id=OHR.VanGoghFields_EN-IN6304322280_320x240.jpg)](https://www.bing.com/th?id=OHR.VanGoghFields_EN-IN6304322280_UHD.jpg) |
-| 2026-03-04 | Crocuses in the spotlight | Purple crocus flowers, Seven Rila Lakes, Bulgaria (© Maya Karkalicheva/Getty Images) | [![Crocuses in the spotlight](https://www.bing.com/th?id=OHR.RilaCrocuses_EN-IN4128659959_320x240.jpg)](https://www.bing.com/th?id=OHR.RilaCrocuses_EN-IN4128659959_UHD.jpg) |
-| 2026-03-12 | Wings in rehearsal | Juvenile sunbittern displaying at nest, Ecuador (© Andy Rouse/naturepl.com) | [![Wings in rehearsal](https://www.bing.com/th?id=OHR.SunbitternEcuador_EN-IN2617583803_320x240.jpg)](https://www.bing.com/th?id=OHR.SunbitternEcuador_EN-IN2617583803_UHD.jpg) |
+| 2026-04-17 | Bat signal: ON | Grey-headed flying fox carrying her pup, Yarra Bend Park, Australia (© Doug Gimesy/Nature Picture Library) | [![Bat signal: ON](https://www.bing.com/th?id=OHR.FlyingFoxMom_EN-IN8520360814_320x240.jpg)](https://www.bing.com/th?id=OHR.FlyingFoxMom_EN-IN8520360814_UHD.jpg) |
+| 2026-07-12 | Where the forest swallows sound | Katahdin Woods and Waters National Monument, Maine, United States (© Cavan Images/Offset/Shutterstock) | [![Where the forest swallows sound](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-IN8091413320_320x240.jpg)](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-IN8091413320_UHD.jpg) |
+| 2026-03-06 | Waves cast in concrete | The Wave residential building, Vejle, Denmark (© Frank Bach/Alamy) | [![Waves cast in concrete](https://www.bing.com/th?id=OHR.WaveDenmark_EN-IN9929501446_320x240.jpg)](https://www.bing.com/th?id=OHR.WaveDenmark_EN-IN9929501446_UHD.jpg) |
 
 ## 🗽 [英語（アメリカ合衆国）](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-06-29 | Looking sharp | Saguaro cacti near Windgate Pass, McDowell Range, Arizona, USA (© Eric Mischke/Getty Images) | [![Looking sharp](https://www.bing.com/th?id=OHR.SaguaroSun_EN-US8982109543_320x240.jpg)](https://www.bing.com/th?id=OHR.SaguaroSun_EN-US8982109543_UHD.jpg) |
-| 2026-08-24 | Meet Katmai's fishing giants | Brown bear fishing in river, Katmai National Park, Alaska (© Pal Hermansen/Nature Picture Library) | [![Meet Katmai's fishing giants](https://www.bing.com/th?id=OHR.KatmaiBear_EN-US2844742219_320x240.jpg)](https://www.bing.com/th?id=OHR.KatmaiBear_EN-US2844742219_UHD.jpg) |
-| 2026-05-04 | Savanna afterglow | Leopard sleeping in a tree in savanna, Masai Mara National Reserve, Kenya (© Klein & Hubert/Nature Picture Library) | [![Savanna afterglow](https://www.bing.com/th?id=OHR.MasaiLeopard_EN-US0388943780_320x240.jpg)](https://www.bing.com/th?id=OHR.MasaiLeopard_EN-US0388943780_UHD.jpg) |
+| 2026-03-14 | A quiet masterpiece in stone | Vaults of the Church of Notre Dame de Bon-Port, Les Sables-d'Olonne, France (© Helmut Meyer zur Capellen/Alamy) | [![A quiet masterpiece in stone](https://www.bing.com/th?id=OHR.VendeeVaults_EN-US7120114878_320x240.jpg)](https://www.bing.com/th?id=OHR.VendeeVaults_EN-US7120114878_UHD.jpg) |
+| 2026-06-30 | Born on fire, held by water | Bora Bora and its lagoon, South Pacific, French Polynesia (© Frederick Millett/Shutterstock) | [![Born on fire, held by water](https://www.bing.com/th?id=OHR.BoraBoraLagoon_EN-US1491116478_320x240.jpg)](https://www.bing.com/th?id=OHR.BoraBoraLagoon_EN-US1491116478_UHD.jpg) |
+| 2026-08-25 | Crossing into history | Brooklyn Bridge, New York City (© shayes17/Getty Images) | [![Crossing into history](https://www.bing.com/th?id=OHR.BKBridge_EN-US2923468858_320x240.jpg)](https://www.bing.com/th?id=OHR.BKBridge_EN-US2923468858_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-05-27 | Aussi attendrissante qu’essentielle | Loutre de mer, Baie de Kachemak, Homer, Alaska, États-Unis (© roclwyr/Getty Images) | [![Aussi attendrissante qu’essentielle](https://www.bing.com/th?id=OHR.OtterDay_FR-FR4235881841_320x240.jpg)](https://www.bing.com/th?id=OHR.OtterDay_FR-FR4235881841_UHD.jpg) |
-| 2026-06-26 | On se la coule douce | La Tamise, Londres, Angleterre (© Daniel Lange/Getty Images) | [![On se la coule douce](https://www.bing.com/th?id=OHR.ThamesSummer_FR-FR5709336854_320x240.jpg)](https://www.bing.com/th?id=OHR.ThamesSummer_FR-FR5709336854_UHD.jpg) |
-| 2026-08-17 | Nage droit devant toi ! | Trois faux poissons-clowns dans une anémone de mer, Île de Cabilao, Bohol, Philippines (© Franco Banfi/Nature Picture Library) | [![Nage droit devant toi !](https://www.bing.com/th?id=OHR.CabilaoClowns_FR-FR3714615654_320x240.jpg)](https://www.bing.com/th?id=OHR.CabilaoClowns_FR-FR3714615654_UHD.jpg) |
+| 2026-05-04 | Que la Force soit avec vous ! | Ksar Ouled Soltane, Tataouine, Tunisie (© Dark_Eni/Getty Images Plus) | [![Que la Force soit avec vous !](https://www.bing.com/th?id=OHR.KsarOuledSoltane_FR-FR8093866685_320x240.jpg)](https://www.bing.com/th?id=OHR.KsarOuledSoltane_FR-FR8093866685_UHD.jpg) |
+| 2026-05-28 | Quand architecture et discipline ne font qu’une | Forteresse de Hwaseong, Suwon, Corée du Sud (© aomam/Getty Images) | [![Quand architecture et discipline ne font qu’une](https://www.bing.com/th?id=OHR.HwaesongFortress_FR-FR4479337112_320x240.jpg)](https://www.bing.com/th?id=OHR.HwaesongFortress_FR-FR4479337112_UHD.jpg) |
+| 2026-06-27 | Perdre pied | Bois flotté sur la plage de Beaufort, Hunting Island, Caroline du Sud, États-Unis (© Frances/Adobe Stock) | [![Perdre pied](https://www.bing.com/th?id=OHR.BoneyardBeach_FR-FR6517949092_320x240.jpg)](https://www.bing.com/th?id=OHR.BoneyardBeach_FR-FR6517949092_UHD.jpg) |
 
 ## ⭐ [イタリア語（イタリア）](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-09-16 | I nuovi esploratori dell'Artico | Cuccioli di orso polare che giocano a Svalbard, Norvegia (© Danny Green/Nature Picture Library) | [![I nuovi esploratori dell'Artico](https://www.bing.com/th?id=OHR.IcyCubs_IT-IT4666651798_320x240.jpg)](https://www.bing.com/th?id=OHR.IcyCubs_IT-IT4666651798_UHD.jpg) |
-| 2026-06-05 | Libero e selvaggio | Delta del fiume Rapadalen, parco nazionale di Sarek, Lapponia, Svezia (© Robert Haasmann/Getty Images) | [![Libero e selvaggio](https://www.bing.com/th?id=OHR.WedLapland_IT-IT1612866051_320x240.jpg)](https://www.bing.com/th?id=OHR.WedLapland_IT-IT1612866051_UHD.jpg) |
-| 2026-09-08 | Campi d'oro | Faggio in un campo di cereali, East Meon, Parco Nazionale dei South Downs, Hampshire, Inghilterra (© Guy Edwardes/Minden Pictures) | [![Campi d'oro](https://www.bing.com/th?id=OHR.BeechEngland_IT-IT3767842262_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_IT-IT3767842262_UHD.jpg) |
+| 2026-08-18 | Geometria di una città stellare | Veduta aerea di Palmanova, una città-fortezza in Friuli, Italia (© Riccardo Saponi/Getty Images) | [![Geometria di una città stellare](https://www.bing.com/th?id=OHR.Palmanova_IT-IT8638241680_320x240.jpg)](https://www.bing.com/th?id=OHR.Palmanova_IT-IT8638241680_UHD.jpg) |
+| 2026-09-17 | Un brindisi al raccolto | Mulino a vento e vigneti di Sorine, regione vinicola di Santenay, Côte de Beaune, Borgogna, Francia (© Marco Bottigelli/Getty Images) | [![Un brindisi al raccolto](https://www.bing.com/th?id=OHR.Santenay_IT-IT4764829953_320x240.jpg)](https://www.bing.com/th?id=OHR.Santenay_IT-IT4764829953_UHD.jpg) |
+| 2026-06-06 | Passo dopo passo | Natchez Trace Parkway, Tupelo, Mississippi, USA (© The best photo is earned/Getty Images Plus) | [![Passo dopo passo](https://www.bing.com/th?id=OHR.HikingNatchez_IT-IT7003362282_320x240.jpg)](https://www.bing.com/th?id=OHR.HikingNatchez_IT-IT7003362282_UHD.jpg) |
 
 ## 🌸 [日本語（日本）](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-03-23 | 今日は世界気象デー | ベンケイチュウ, 米国 アリゾナ州 (© Jack Dykinga/Nature Picture Library) | [![今日は世界気象デー](https://www.bing.com/th?id=OHR.SonoranStorm_JA-JP6793978883_320x240.jpg)](https://www.bing.com/th?id=OHR.SonoranStorm_JA-JP6793978883_UHD.jpg) |
-| 2026-04-07 | 今日は国際ビーバーデー | ビーバー, ドイツ (© Andyworks/Getty Images) | [![今日は国際ビーバーデー](https://www.bing.com/th?id=OHR.BeaverPortrait_JA-JP3724788571_320x240.jpg)](https://www.bing.com/th?id=OHR.BeaverPortrait_JA-JP3724788571_UHD.jpg) |
-| 2026-09-27 | 今日は横浜ベイブリッジ開通日 | 横浜ベイブリッジ, 神奈川県 横浜市 (© Yuga Kurita/Getty Images) | [![今日は横浜ベイブリッジ開通日](https://www.bing.com/th?id=OHR.YokohamaBayBridge_JA-JP8812921625_320x240.jpg)](https://www.bing.com/th?id=OHR.YokohamaBayBridge_JA-JP8812921625_UHD.jpg) |
+| 2026-09-10 | 赤茶色の屋根が映えるアンダルシアの街 | オルベラ, スペイン (© Marco Bottigelli/Getty Images) | [![赤茶色の屋根が映えるアンダルシアの街](https://www.bing.com/th?id=OHR.Olvera_JA-JP5093791420_320x240.jpg)](https://www.bing.com/th?id=OHR.Olvera_JA-JP5093791420_UHD.jpg) |
+| 2026-03-25 | 今日はマナティー感謝の日 | マナティー, 米国 フロリダ州 (© Gregory Sweeney/Getty Images) | [![今日はマナティー感謝の日](https://www.bing.com/th?id=OHR.ManateeSpring_JA-JP3825784405_320x240.jpg)](https://www.bing.com/th?id=OHR.ManateeSpring_JA-JP3825784405_UHD.jpg) |
+| 2026-04-09 | 森の中に流れ落ちる滝 | スグド・イル・エイル滝, ウェールズ (© Guy Edwardes/Nature Picture Library) | [![森の中に流れ落ちる滝](https://www.bing.com/th?id=OHR.WalesWaterfall_JA-JP5848698751_320x240.jpg)](https://www.bing.com/th?id=OHR.WalesWaterfall_JA-JP5848698751_UHD.jpg) |
 
 ## 🐉 [簡体字中国語（中国）](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-02-10 | 海妖歌唱之处 | 埃斯韦德拉岛和埃斯韦德拉内尔岛，伊维萨岛，西班牙 (© L. Apolli/Getty Images) | [![海妖歌唱之处](https://www.bing.com/th?id=OHR.IbizaIslets_ZH-CN4580106286_320x240.jpg)](https://www.bing.com/th?id=OHR.IbizaIslets_ZH-CN4580106286_UHD.jpg) |
-| 2026-08-01 | 基拉韦厄火山的威力 | 大批熔岩流涌入大洋，大岛，夏威夷州，美国 (© Ken McCurdy/Getty Images) | [![基拉韦厄火山的威力](https://www.bing.com/th?id=OHR.HawaiiLava_ZH-CN3257621771_320x240.jpg)](https://www.bing.com/th?id=OHR.HawaiiLava_ZH-CN3257621771_UHD.jpg) |
-| 2026-01-11 | 从抗拒到绽放 | 舍夫沙万的蓝色墙壁, 摩洛哥 (© AnetteAndersen/Getty Images) | [![从抗拒到绽放](https://www.bing.com/th?id=OHR.BlueMorocco_ZH-CN3296596109_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueMorocco_ZH-CN3296596109_UHD.jpg) |
+| 2026-09-29 | 冰川孕育之河 | 卡西洛夫河冰川融水滋养的湛蓝河水，阿拉斯加州，美国 (© jared lloyd/Getty Images) | [![冰川孕育之河](https://www.bing.com/th?id=OHR.KasilofRiver_ZH-CN2394091052_320x240.jpg)](https://www.bing.com/th?id=OHR.KasilofRiver_ZH-CN2394091052_UHD.jpg) |
+| 2026-02-12 | 聚焦进化 | 蓝脚鲣鸟，加拉帕戈斯群岛, 厄瓜多尔 (© Karine Aigner/TANDEM Stills + Motion) | [![聚焦进化](https://www.bing.com/th?id=OHR.DarwinBooby_ZH-CN4925779873_320x240.jpg)](https://www.bing.com/th?id=OHR.DarwinBooby_ZH-CN4925779873_UHD.jpg) |
+| 2026-08-03 | 色彩鲜艳的船只，历久弥新的传统 | 马尔萨什洛克港口五彩斑斓的渔船，马耳他 (© Klubovy/Getty Images) | [![色彩鲜艳的船只，历久弥新的传统](https://www.bing.com/th?id=OHR.BoatsMalta_ZH-CN4708255775_320x240.jpg)](https://www.bing.com/th?id=OHR.BoatsMalta_ZH-CN4708255775_UHD.jpg) |
 
