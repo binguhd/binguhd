@@ -1,9 +1,11 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-02 20:02:34 UTC
+> Dernière mise à jour: 2026-12-03 23:43:31 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-04 | Un sprinter naturel | Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![Un sprinter naturel](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_320x240.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg) |
+| 2026-12-03 | Les racines de l’Histoire | Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures) | [![Les racines de l’Histoire](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_320x240.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg) |
 | 2026-12-02 | L'aube sur La Valette | Cité historique de la Valette, Malte (© RudyBalasko/Getty Images) | [![L'aube sur La Valette](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_320x240.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg) |
 | 2026-12-01 | Le royaume des empereurs | Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library) | [![Le royaume des empereurs](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg) |
 | 2026-11-30 | Géologie en mouvement | Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images) | [![Géologie en mouvement](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg) |
