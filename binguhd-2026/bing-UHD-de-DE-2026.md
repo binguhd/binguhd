@@ -1,9 +1,11 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-02 19:59:52 UTC
+> Zuletzt aktualisiert: 2026-12-03 23:40:46 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-04 | Schnell wie der Blitz | Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library) | [![Schnell wie der Blitz](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_320x240.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg) |
+| 2026-12-03 | In der Geschichte verwurzelt | Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures) | [![In der Geschichte verwurzelt](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_320x240.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg) |
 | 2026-12-02 | Morgendämmerung über Valletta | Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images) | [![Morgendämmerung über Valletta](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_320x240.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg) |
 | 2026-12-01 | Kaiserliches Reich | Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library) | [![Kaiserliches Reich](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg) |
 | 2026-11-30 | Landschaft in Bewegung | Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images) | [![Landschaft in Bewegung](https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg) |
