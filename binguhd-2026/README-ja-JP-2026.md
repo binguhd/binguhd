@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-04 02:04:46 UTC
+> 最終更新：2026-12-04 12:57:15 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -16,17 +16,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-27 | Between land and sea, life begins | Sunrise on a red mangrove in the Pig Keys, Honduras (© Mac Stone/Tandem Stills + Motion) | [![Between land and sea, life begins](https://www.bing.com/th?id=OHR.RedMangroveSunrise_EN-CA8849634199_320x240.jpg)](https://www.bing.com/th?id=OHR.RedMangroveSunrise_EN-CA8849634199_UHD.jpg) |
-| 2026-09-30 | Born of glaciers | The blue, glacier-fed waters of the Kasilof River, Alaska, United States (© jared lloyd/Getty Images) | [![Born of glaciers](https://www.bing.com/th?id=OHR.KasilofRiver_EN-CA0207893749_320x240.jpg)](https://www.bing.com/th?id=OHR.KasilofRiver_EN-CA0207893749_UHD.jpg) |
-| 2026-09-07 | A reservoir of reflections | Lake Fyans, Grampians National Park, Victoria, Australia (© tracielouise/Getty Images) | [![A reservoir of reflections](https://www.bing.com/th?id=OHR.LakeFyans_EN-CA4654575679_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeFyans_EN-CA4654575679_UHD.jpg) |
+| 2026-07-28 | Chicago, look up! | Tiffany Dome, Chicago Cultural Centre, Illinois, United States (© Felix Lipov/Shutterstock) | [![Chicago, look up!](https://www.bing.com/th?id=OHR.ChicagoTiffany_EN-CA9232454244_320x240.jpg)](https://www.bing.com/th?id=OHR.ChicagoTiffany_EN-CA9232454244_UHD.jpg) |
+| 2026-10-01 | A face you don't forget | Male bearded reedling, Norfolk, England (© Andrew Sproule/Shutterstock) | [![A face you don't forget](https://www.bing.com/th?id=OHR.BeardReedling_EN-CA1270469815_320x240.jpg)](https://www.bing.com/th?id=OHR.BeardReedling_EN-CA1270469815_UHD.jpg) |
+| 2026-09-08 | Where history flows along the canal | Old Town Hall, Bamberg, Germany (© SCStock/Getty Images) | [![Where history flows along the canal](https://www.bing.com/th?id=OHR.BambergTownhall_EN-CA5322517448_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_EN-CA5322517448_UHD.jpg) |
 
 ## 🌹 [英語（イギリス）](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-15 | Stepping inside the living canvas | The Carrières des Lumières exhibit of Vincent van Gogh, Les Baux-de-Provence, France (© Patrick Aventurier/Getty Images) | [![Stepping inside the living canvas](https://www.bing.com/th?id=OHR.VanGoghFields_EN-GB8594559434_320x240.jpg)](https://www.bing.com/th?id=OHR.VanGoghFields_EN-GB8594559434_UHD.jpg) |
-| 2026-08-24 | Crossing into history | Brooklyn Bridge, New York City, United States (© shayes17/Getty Images) | [![Crossing into history](https://www.bing.com/th?id=OHR.BKBridge_EN-GB1324235273_320x240.jpg)](https://www.bing.com/th?id=OHR.BKBridge_EN-GB1324235273_UHD.jpg) |
-| 2026-01-02 | Stretch into the New Year | Arctic fox sleeping (© Chansak Joe/Getty Images) | [![Stretch into the New Year](https://www.bing.com/th?id=OHR.NewYearFox_EN-GB6138913529_320x240.jpg)](https://www.bing.com/th?id=OHR.NewYearFox_EN-GB6138913529_UHD.jpg) |
+| 2026-04-16 | Petal parade | Skagit Valley Tulip Fields, Washington, United States (© Alan Majchrowicz/Getty Images) | [![Petal parade](https://www.bing.com/th?id=OHR.SkagitTulips_EN-GB8838173363_320x240.jpg)](https://www.bing.com/th?id=OHR.SkagitTulips_EN-GB8838173363_UHD.jpg) |
+| 2026-08-25 | Reading between the waves | Aerial view of surfers, Santa Catarina, Brazil (© Wonderful Nature/Shutterstock) | [![Reading between the waves](https://www.bing.com/th?id=OHR.SantaCatarina_EN-GB1458336075_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatarina_EN-GB1458336075_UHD.jpg) |
+| 2026-01-03 | The soul of Venice | Aerial view of Venice, Italy (© Clement Leonard/Getty Images) | [![The soul of Venice](https://www.bing.com/th?id=OHR.VeniceView_EN-GB4183487465_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceView_EN-GB4183487465_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2026.md)
 
@@ -40,9 +40,9 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-18 | Bat signal: ON | Grey-headed flying fox carrying her pup, Yarra Bend Park, Australia (© Doug Gimesy/Nature Picture Library) | [![Bat signal: ON](https://www.bing.com/th?id=OHR.FlyingFoxMom_EN-US0502464388_320x240.jpg)](https://www.bing.com/th?id=OHR.FlyingFoxMom_EN-US0502464388_UHD.jpg) |
-| 2026-03-07 | Waves cast in concrete | The Wave residential building, Vejle, Denmark (© Frank Bach/Alamy) | [![Waves cast in concrete](https://www.bing.com/th?id=OHR.WaveDenmark_EN-US6550970747_320x240.jpg)](https://www.bing.com/th?id=OHR.WaveDenmark_EN-US6550970747_UHD.jpg) |
-| 2026-03-15 | An ancient angle on Pi | Lanyon Quoit, a Neolithic dolmen in Cornwall, England (© Helen Hotson/Alamy) | [![An ancient angle on Pi](https://www.bing.com/th?id=OHR.CornwallDolmen_EN-US7192709883_320x240.jpg)](https://www.bing.com/th?id=OHR.CornwallDolmen_EN-US7192709883_UHD.jpg) |
+| 2026-04-19 | The silence of unfinished giants | Moai statue quarry, Rano Raraku, Easter Island, Chile (© Gavin Hellier/Alamy) | [![The silence of unfinished giants](https://www.bing.com/th?id=OHR.MaoiStatues_EN-US0752877903_320x240.jpg)](https://www.bing.com/th?id=OHR.MaoiStatues_EN-US0752877903_UHD.jpg) |
+| 2026-03-08 | A legendary sunrise | Sunrise on the Brocken, Harz National Park, Germany (© imageBROKER/AVTG/Getty Images) | [![A legendary sunrise](https://www.bing.com/th?id=OHR.BrockenSunrise_EN-US8849518575_320x240.jpg)](https://www.bing.com/th?id=OHR.BrockenSunrise_EN-US8849518575_UHD.jpg) |
+| 2026-03-16 | Passing through, making waves | Pacific Rim National Park Reserve, Vancouver Island, Canada (© EmilyNorton/Getty Images) | [![Passing through, making waves](https://www.bing.com/th?id=OHR.PacificRimNP_EN-US7242831009_320x240.jpg)](https://www.bing.com/th?id=OHR.PacificRimNP_EN-US7242831009_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2026.md)
 

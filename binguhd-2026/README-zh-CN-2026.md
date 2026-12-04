@@ -1,6 +1,6 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-04 02:04:46 UTC
+> 最后更新：2026-12-04 12:57:15 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -16,17 +16,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-08-13 | Giants worth protecting | A group of elephants, Amboseli National Park, Kenya (© Ibrahim Suha Derbent/Getty Images) | [![Giants worth protecting](https://www.bing.com/th?id=OHR.ElephantDay_EN-CA5228508211_320x240.jpg)](https://www.bing.com/th?id=OHR.ElephantDay_EN-CA5228508211_UHD.jpg) |
-| 2026-04-15 | Reefside roommates | Common clownfish in a sea anemone, Raja Ampat Islands, Indonesia (© Magnus Lundgren/Nature Picture Library) | [![Reefside roommates](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-CA5297847752_320x240.jpg)](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-CA5297847752_UHD.jpg) |
-| 2026-04-30 | History anchored in stone | Belém Tower on the bank of the Tagus River, Lisbon, Portugal (© f9photos/Getty Images) | [![History anchored in stone](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-CA6523750356_320x240.jpg)](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-CA6523750356_UHD.jpg) |
+| 2026-08-14 | Make a wish | Perseid meteors over Teide Observatory, Tenerife, Spain (© Westend61/Getty Images) | [![Make a wish](https://www.bing.com/th?id=OHR.PerseidasTenerife_EN-CA5389279972_320x240.jpg)](https://www.bing.com/th?id=OHR.PerseidasTenerife_EN-CA5389279972_UHD.jpg) |
+| 2026-04-16 | Stepping inside the living canvas | The Carrières des Lumières exhibit of Vincent van Gogh, Les Baux-de-Provence, France (© Patrick Aventurier/Getty Images) | [![Stepping inside the living canvas](https://www.bing.com/th?id=OHR.VanGoghFields_EN-CA4117156978_320x240.jpg)](https://www.bing.com/th?id=OHR.VanGoghFields_EN-CA4117156978_UHD.jpg) |
+| 2026-05-01 | Tulips run the show | Grape hyacinths and tulips, Keukenhof Gardens, Lisse, Netherlands (© Martin Ruegner/Getty Images) | [![Tulips run the show](https://www.bing.com/th?id=OHR.DutchTulips_EN-CA7547956552_320x240.jpg)](https://www.bing.com/th?id=OHR.DutchTulips_EN-CA7547956552_UHD.jpg) |
 
 ## 🌹 [英语（英国）](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-18 | Through the heart of the pass | Winnats Pass, Peak District National Park, England (© Daniel_Kay/Getty Images) | [![Through the heart of the pass](https://www.bing.com/th?id=OHR.WinnatsPassPeak_EN-GB8850951451_320x240.jpg)](https://www.bing.com/th?id=OHR.WinnatsPassPeak_EN-GB8850951451_UHD.jpg) |
-| 2026-09-26 | The stories written across the land | Cedar Mesa and Muley Point near Bears Ears National Monument, Utah, United States (© Jeff Clay/Tandem Stills + Motion) | [![The stories written across the land](https://www.bing.com/th?id=OHR.BearsEars_EN-GB9519047413_320x240.jpg)](https://www.bing.com/th?id=OHR.BearsEars_EN-GB9519047413_UHD.jpg) |
-| 2026-02-27 | One grand view | Grand Canyon and the Colorado River, Arizona, United States (© Matt Anderson Photography/Getty Images) | [![One grand view](https://www.bing.com/th?id=OHR.GrandSunset_EN-GB4172876731_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandSunset_EN-GB4172876731_UHD.jpg) |
+| 2026-09-19 | The Alpine sound of Oktoberfest | Alphorn players, Bavaria, Germany (© U. J. Alexander/Shutterstock) | [![The Alpine sound of Oktoberfest](https://www.bing.com/th?id=OHR.AlphornBavaria_EN-GB8912057279_320x240.jpg)](https://www.bing.com/th?id=OHR.AlphornBavaria_EN-GB8912057279_UHD.jpg) |
+| 2026-09-27 | Night garden of the deep | Decorator crab on a sea pen, Komodo National Park, Indonesia (© Alex Mustard/Nature Picture Library) | [![Night garden of the deep](https://www.bing.com/th?id=OHR.DecoCrab_EN-GB9651352105_320x240.jpg)](https://www.bing.com/th?id=OHR.DecoCrab_EN-GB9651352105_UHD.jpg) |
+| 2026-02-28 | Life on thinning ice | Polar bear cub, Arctic National Wildlife Refuge, Alaska, United States (© Steven Kazlowski/naturepl.com) | [![Life on thinning ice](https://www.bing.com/th?id=OHR.ArcitcCub_EN-GB4371536451_320x240.jpg)](https://www.bing.com/th?id=OHR.ArcitcCub_EN-GB4371536451_UHD.jpg) |
 
 ## 🦁 [英语（印度）](bing-UHD-en-IN-2026.md)
 
@@ -40,9 +40,9 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-25 | The pulse beneath the pond | Water lilies at Grand Cenote, Tulum, Mexico (© Christian Vizl/Tandem Stills + Motion) | [![The pulse beneath the pond](https://www.bing.com/th?id=OHR.TulumLilies_EN-US2766347819_320x240.jpg)](https://www.bing.com/th?id=OHR.TulumLilies_EN-US2766347819_UHD.jpg) |
-| 2026-09-12 | A legacy of heroism | The Flight 93 National Memorial Visitor Center near Shanksville, Pennsylvania (© Maurice Savage/Alamy) | [![A legacy of heroism](https://www.bing.com/th?id=OHR.Flight93_EN-US5966783443_320x240.jpg)](https://www.bing.com/th?id=OHR.Flight93_EN-US5966783443_UHD.jpg) |
-| 2026-04-13 | The first step off Earth | City lights streak below, taken from the International Space Station (© NASA) | [![The first step off Earth](https://www.bing.com/th?id=OHR.SpaceTrails_EN-US8009082939_320x240.jpg)](https://www.bing.com/th?id=OHR.SpaceTrails_EN-US8009082939_UHD.jpg) |
+| 2026-02-26 | Ice, lit from within | Ice cave in the Mendenhall Glacier, Alaska (© Designpics/Adobe Stock) | [![Ice, lit from within](https://www.bing.com/th?id=OHR.MendenhallCave_EN-US2807496139_320x240.jpg)](https://www.bing.com/th?id=OHR.MendenhallCave_EN-US2807496139_UHD.jpg) |
+| 2026-09-13 | Masters of the surf and shore | California sea lions hunting a sardine bait ball, offshore Mexico, Pacific Ocean (© Henley Spiers/Nature Picture Library) | [![Masters of the surf and shore](https://www.bing.com/th?id=OHR.SardineBait_EN-US4802395270_320x240.jpg)](https://www.bing.com/th?id=OHR.SardineBait_EN-US4802395270_UHD.jpg) |
+| 2026-04-14 | After the lights go down | Milky Way over Anza-Borrego Desert State Park, California (© Kevin Key/Slworking)/Getty Images) | [![After the lights go down](https://www.bing.com/th?id=OHR.BorregoStars_EN-US8252825773_320x240.jpg)](https://www.bing.com/th?id=OHR.BorregoStars_EN-US8252825773_UHD.jpg) |
 
 ## 🐓 [法语（法国）](bing-UHD-fr-FR-2026.md)
 

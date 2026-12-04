@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated：2026-12-04 02:04:46 UTC
+> Last updated：2026-12-04 12:57:15 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -16,17 +16,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-07 | A reservoir of reflections | Lake Fyans, Grampians National Park, Victoria, Australia (© tracielouise/Getty Images) | [![A reservoir of reflections](https://www.bing.com/th?id=OHR.LakeFyans_EN-CA4654575679_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeFyans_EN-CA4654575679_UHD.jpg) |
-| 2026-04-26 | Breaking the penguin rules | Galápagos penguins swimming, Galápagos Islands, Ecuador (© Henley Spiers/Nature Picture Library) | [![Breaking the penguin rules](https://www.bing.com/th?id=OHR.GalapagosPenguins_EN-CA5860211884_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosPenguins_EN-CA5860211884_UHD.jpg) |
-| 2026-01-26 | Tradition burns bright | Burns National Heritage Park, Ayr, Ayrshire, Scotland (© Alister Firth/Alamy) | [![Tradition burns bright](https://www.bing.com/th?id=OHR.BurnsPark_EN-CA7320854650_320x240.jpg)](https://www.bing.com/th?id=OHR.BurnsPark_EN-CA7320854650_UHD.jpg) |
+| 2026-09-08 | Where history flows along the canal | Old Town Hall, Bamberg, Germany (© SCStock/Getty Images) | [![Where history flows along the canal](https://www.bing.com/th?id=OHR.BambergTownhall_EN-CA5322517448_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_EN-CA5322517448_UHD.jpg) |
+| 2026-04-27 | Bloom boom | Pink apple blossoms, Avila Beach, California, United States (© Mimi Ditchie Photography/Getty Images) | [![Bloom boom](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-CA6292160620_320x240.jpg)](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-CA6292160620_UHD.jpg) |
+| 2026-01-27 | Bavaria's gem | Neuschwanstein Castle, Bavaria, Germany (© www.fredconcha.com @ All Rights Reserved/Getty Images) | [![Bavaria's gem](https://www.bing.com/th?id=OHR.NeuschwansteinWinter_EN-CA1052818090_320x240.jpg)](https://www.bing.com/th?id=OHR.NeuschwansteinWinter_EN-CA1052818090_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-11-27 | Where rainbows fall | Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images) | [![Where rainbows fall](https://www.bing.com/th?id=OHR.RFHilo_EN-GB7287228600_320x240.jpg)](https://www.bing.com/th?id=OHR.RFHilo_EN-GB7287228600_UHD.jpg) |
-| 2026-02-12 | The valley of contrasts | Salt flats in Badwater Basin, Death Valley National Park, California, USA (© Jim Patterson/TANDEM Stills + Motion) | [![The valley of contrasts](https://www.bing.com/th?id=OHR.BadwaterFlats_EN-GB7497288557_320x240.jpg)](https://www.bing.com/th?id=OHR.BadwaterFlats_EN-GB7497288557_UHD.jpg) |
-| 2026-07-12 | A wilder side of Maine | Katahdin Woods and Waters National Monument, Maine, United States (© Cavan Images/Offset/Shutterstock) | [![A wilder side of Maine](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-GB4389807993_320x240.jpg)](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-GB4389807993_UHD.jpg) |
+| 2026-11-28 | Ribbons of grey and gold | Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden) | [![Ribbons of grey and gold](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_320x240.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_UHD.jpg) |
+| 2026-02-13 | Evolution in focus | Blue-footed booby, Galápagos Islands, Ecuador (© Karine Aigner/TANDEM Stills + Motion) | [![Evolution in focus](https://www.bing.com/th?id=OHR.DarwinBooby_EN-GB7767254645_320x240.jpg)](https://www.bing.com/th?id=OHR.DarwinBooby_EN-GB7767254645_UHD.jpg) |
+| 2026-07-13 | Born to rock | Antelope Canyon on the Navajo Nation, east of Page, Arizona, United States (© Mark Skalny/Getty Images) | [![Born to rock](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_320x240.jpg)](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
@@ -40,9 +40,9 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-25 | Ash meets splash | Aerial view of black lava beach, El Golfo, Lanzarote, Canary Islands, Spain (© Westend61/Adobe Stock) | [![Ash meets splash](https://www.bing.com/th?id=OHR.ElGolfo_EN-US9261454857_320x240.jpg)](https://www.bing.com/th?id=OHR.ElGolfo_EN-US9261454857_UHD.jpg) |
-| 2026-02-09 | From quiet nights to adventurous days | Corfu at night, Greece (© whitewizzard/Getty Images) | [![From quiet nights to adventurous days](https://www.bing.com/th?id=OHR.CorfuGreece_EN-US4606019833_320x240.jpg)](https://www.bing.com/th?id=OHR.CorfuGreece_EN-US4606019833_UHD.jpg) |
-| 2026-11-18 | Step into the great outdoors | Trail of the Cedars, Glacier National Park, Montana (© DBushue Photography/Getty Images) | [![Step into the great outdoors](https://www.bing.com/th?id=OHR.TrailCedars_EN-US2240500417_320x240.jpg)](https://www.bing.com/th?id=OHR.TrailCedars_EN-US2240500417_UHD.jpg) |
+| 2026-09-26 | When the moon joins the party | Chinese lanterns for Mid-Autumn Festival celebration (© LeeYiuTung/Getty Images) | [![When the moon joins the party](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_320x240.jpg)](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_UHD.jpg) |
+| 2026-02-10 | Patterns in motion | Amur leopard cat, Russia (© Valeriy Maleev/naturepl.com) | [![Patterns in motion](https://www.bing.com/th?id=OHR.LeopardCat_EN-US4669057608_320x240.jpg)](https://www.bing.com/th?id=OHR.LeopardCat_EN-US4669057608_UHD.jpg) |
+| 2026-11-19 | Hunting from dusk till dawn | Pair of barn owls (© Zahoor Salmi/Getty Images) | [![Hunting from dusk till dawn](https://www.bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 

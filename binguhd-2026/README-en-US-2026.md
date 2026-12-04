@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated：2026-12-04 02:04:46 UTC
+> Last updated：2026-12-04 12:57:15 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -16,17 +16,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-06 | Stuck in a grid | Salt evaporation ponds on the island of Gozo, Malta (© Marius Roman/Getty Images) | [![Stuck in a grid](https://www.bing.com/th?id=OHR.MaltaSalt_EN-CA7894640375_320x240.jpg)](https://www.bing.com/th?id=OHR.MaltaSalt_EN-CA7894640375_UHD.jpg) |
-| 2026-02-08 | Salt, sky and the stillness between | Salar de Uyuni salt flats in Bolivia (© Abstract Aerial Art/Getty Images) | [![Salt, sky and the stillness between](https://www.bing.com/th?id=OHR.SalarUyuni_EN-CA9166148917_320x240.jpg)](https://www.bing.com/th?id=OHR.SalarUyuni_EN-CA9166148917_UHD.jpg) |
-| 2026-02-03 | A shadow's promise | Alpine marmots, Hohe Tauern National Park, Austria (© Raimund Linke/Getty Images) | [![A shadow's promise](https://www.bing.com/th?id=OHR.AlpineMarmots_EN-CA4426727478_320x240.jpg)](https://www.bing.com/th?id=OHR.AlpineMarmots_EN-CA4426727478_UHD.jpg) |
+| 2026-02-07 | Ra Gusela—peak of the Olympic season | Ra Gusela peak at Giau Pass, near Cortina d'Ampezzo, Italy (© Tomasz Podolski/Getty Images) | [![Ra Gusela—peak of the Olympic season](https://www.bing.com/th?id=OHR.GiauPass_EN-CA8083583270_320x240.jpg)](https://www.bing.com/th?id=OHR.GiauPass_EN-CA8083583270_UHD.jpg) |
+| 2026-02-09 | From quiet nights to adventurous days | Corfu at night, Greece (© whitewizzard/Getty Images) | [![From quiet nights to adventurous days](https://www.bing.com/th?id=OHR.CorfuGreece_EN-CA8765263319_320x240.jpg)](https://www.bing.com/th?id=OHR.CorfuGreece_EN-CA8765263319_UHD.jpg) |
+| 2026-02-04 | Tahoe serving views | Emerald Bay and Fannette Island, Lake Tahoe, California, United States (© Bill Stevenson/Cavan Images) | [![Tahoe serving views](https://www.bing.com/th?id=OHR.FanetteIsland_EN-CA7084329765_320x240.jpg)](https://www.bing.com/th?id=OHR.FanetteIsland_EN-CA7084329765_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-23 | The mother of hills | The hill of Mam Tor, Derbyshire, England (© john finney photography/Getty Images) | [![The mother of hills](https://www.bing.com/th?id=OHR.MamTorSunrise_EN-GB1525919580_320x240.jpg)](https://www.bing.com/th?id=OHR.MamTorSunrise_EN-GB1525919580_UHD.jpg) |
-| 2026-03-10 | A perfectly timed nap | Grey seal sleeping on the beach, Orkney Islands, Scotland (© Andrew Mason/Minden Pictures) | [![A perfectly timed nap](https://www.bing.com/th?id=OHR.NappingSeal_EN-GB6694764610_320x240.jpg)](https://www.bing.com/th?id=OHR.NappingSeal_EN-GB6694764610_UHD.jpg) |
-| 2026-03-07 | Waves cast in concrete | The Wave residential building, Vejle, Denmark (© Frank Bach/Alamy) | [![Waves cast in concrete](https://www.bing.com/th?id=OHR.WaveDenmark_EN-GB5644835999_320x240.jpg)](https://www.bing.com/th?id=OHR.WaveDenmark_EN-GB5644835999_UHD.jpg) |
+| 2026-02-24 | Snowfield monarch | Great white egret, Upper Bavaria, Germany (© Konrad Wothe/naturepl.com) | [![Snowfield monarch](https://www.bing.com/th?id=OHR.BavariaEgret_EN-GB1955700244_320x240.jpg)](https://www.bing.com/th?id=OHR.BavariaEgret_EN-GB1955700244_UHD.jpg) |
+| 2026-03-11 | Fire under frost | Geothermal blue pool Bláhver at Hveravellir, Iceland (© Juan Maria Coy Vergara/Getty Images) | [![Fire under frost](https://www.bing.com/th?id=OHR.SpringIceland_EN-GB6911172002_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringIceland_EN-GB6911172002_UHD.jpg) |
+| 2026-03-08 | Peak-a-boo! | The Brocken, Harz National Park, Germany (© imageBROKER/AVTG/Getty Images) | [![Peak-a-boo!](https://www.bing.com/th?id=OHR.BrockenSunrise_EN-GB9355519414_320x240.jpg)](https://www.bing.com/th?id=OHR.BrockenSunrise_EN-GB9355519414_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
@@ -40,9 +40,9 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-08 | Salt, sky, and the stillness between | Salar de Uyuni salt flats in Bolivia (© Abstract Aerial Art/Getty Images) | [![Salt, sky, and the stillness between](https://www.bing.com/th?id=OHR.SalarUyuni_EN-US1639129259_320x240.jpg)](https://www.bing.com/th?id=OHR.SalarUyuni_EN-US1639129259_UHD.jpg) |
-| 2026-03-08 | A legendary sunrise | Sunrise on the Brocken, Harz National Park, Germany (© imageBROKER/AVTG/Getty Images) | [![A legendary sunrise](https://www.bing.com/th?id=OHR.BrockenSunrise_EN-US8849518575_320x240.jpg)](https://www.bing.com/th?id=OHR.BrockenSunrise_EN-US8849518575_UHD.jpg) |
-| 2026-09-30 | Born of glaciers | The blue, glacier-fed waters of the Kasilof River, Alaska, USA (© jared lloyd/Getty Images) | [![Born of glaciers](https://www.bing.com/th?id=OHR.KasilofRiver_EN-US0047556055_320x240.jpg)](https://www.bing.com/th?id=OHR.KasilofRiver_EN-US0047556055_UHD.jpg) |
+| 2026-02-09 | From quiet nights to adventurous days | Corfu at night, Greece (© whitewizzard/Getty Images) | [![From quiet nights to adventurous days](https://www.bing.com/th?id=OHR.CorfuGreece_EN-US4606019833_320x240.jpg)](https://www.bing.com/th?id=OHR.CorfuGreece_EN-US4606019833_UHD.jpg) |
+| 2026-03-09 | The art of saving daylight | Astronomical clock at Town Hall of the City of Ulm, Germany (© Tomekbudujedomek/Getty Images) | [![The art of saving daylight](https://www.bing.com/th?id=OHR.UlmClock_EN-US6692804943_320x240.jpg)](https://www.bing.com/th?id=OHR.UlmClock_EN-US6692804943_UHD.jpg) |
+| 2026-10-01 | A face you don't forget | Male bearded reedling, Norfolk, England (© Andrew Sproule/Shutterstock) | [![A face you don't forget](https://www.bing.com/th?id=OHR.BeardReedling_EN-US0124350202_320x240.jpg)](https://www.bing.com/th?id=OHR.BeardReedling_EN-US0124350202_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 

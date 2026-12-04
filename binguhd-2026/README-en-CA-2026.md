@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-04 02:04:46 UTC
+> Last updated：2026-12-04 12:57:15 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -16,17 +16,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-10 | Patterns in motion | Amur leopard cat, Russia (© Valeriy Maleev/naturepl.com) | [![Patterns in motion](https://www.bing.com/th?id=OHR.LeopardCat_EN-CA5823948981_320x240.jpg)](https://www.bing.com/th?id=OHR.LeopardCat_EN-CA5823948981_UHD.jpg) |
-| 2026-01-17 | Eye see you | Leopard at Etosha National Park, Namibia (© Norbert Achtelik/Cavan Images) | [![Eye see you](https://www.bing.com/th?id=OHR.EtoshaLeopard_EN-CA3801341894_320x240.jpg)](https://www.bing.com/th?id=OHR.EtoshaLeopard_EN-CA3801341894_UHD.jpg) |
-| 2026-03-14 | A quiet masterpiece in stone | Vaults of the Church of Notre Dame de Bon-Port, Les Sables-d'Olonne, France (© Helmut Meyer zur Capellen/Alamy) | [![A quiet masterpiece in stone](https://www.bing.com/th?id=OHR.VendeeVaults_EN-CA6633656389_320x240.jpg)](https://www.bing.com/th?id=OHR.VendeeVaults_EN-CA6633656389_UHD.jpg) |
+| 2026-02-11 | Where the Sirens sing | Islets of Es Vedrà and Es Vedranell, Ibiza, Spain (© L. Apolli/Getty Images) | [![Where the Sirens sing](https://www.bing.com/th?id=OHR.IbizaIslets_EN-CA9725218583_320x240.jpg)](https://www.bing.com/th?id=OHR.IbizaIslets_EN-CA9725218583_UHD.jpg) |
+| 2026-01-18 | The dome of Piazza del Plebiscito | Basilica of San Francesco di Paola, Naples, Italy (© javarman3/Getty Images) | [![The dome of Piazza del Plebiscito](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-CA4228859638_320x240.jpg)](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-CA4228859638_UHD.jpg) |
+| 2026-03-15 | An ancient angle on Pi | Lanyon Quoit, a Neolithic dolmen in Cornwall, England (© Helen Hotson/Alamy) | [![An ancient angle on Pi](https://www.bing.com/th?id=OHR.CornwallDolmen_EN-CA7041540991_320x240.jpg)](https://www.bing.com/th?id=OHR.CornwallDolmen_EN-CA7041540991_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-20 | The tower that won Paris over | Eiffel Tower at sunset, Paris, France (© Alexander Spatari/Getty Images) | [![The tower that won Paris over](https://www.bing.com/th?id=OHR.ParisSunset_EN-GB8990968501_320x240.jpg)](https://www.bing.com/th?id=OHR.ParisSunset_EN-GB8990968501_UHD.jpg) |
-| 2026-06-30 | Where shadows stretch tall | Giraffes in the Masai Mara National Reserve, Kenya (© danm/Getty Images) | [![Where shadows stretch tall](https://www.bing.com/th?id=OHR.MasaiGiraffe_EN-GB8702520320_320x240.jpg)](https://www.bing.com/th?id=OHR.MasaiGiraffe_EN-GB8702520320_UHD.jpg) |
-| 2026-04-13 | After the lights go down | Milky Way over Anza-Borrego Desert State Park, California, United States (© Kevin Key/Slworking)/Getty Images) | [![After the lights go down](https://www.bing.com/th?id=OHR.BorregoStars_EN-GB8139506405_320x240.jpg)](https://www.bing.com/th?id=OHR.BorregoStars_EN-GB8139506405_UHD.jpg) |
+| 2026-09-21 | Life between fur and sea | Sea otter grooming fur, Monterey Bay, California, United States (© Suzi Eszterhas/Minden Pictures) | [![Life between fur and sea](https://www.bing.com/th?id=OHR.GroomingOtter_EN-GB9079842121_320x240.jpg)](https://www.bing.com/th?id=OHR.GroomingOtter_EN-GB9079842121_UHD.jpg) |
+| 2026-07-01 | This is your detour | Kaysersberg, Alsace, France (© Federica Gentile/Getty Images) | [![This is your detour](https://www.bing.com/th?id=OHR.KaysersbergVillage_EN-GB9678795742_320x240.jpg)](https://www.bing.com/th?id=OHR.KaysersbergVillage_EN-GB9678795742_UHD.jpg) |
+| 2026-04-14 | Reefside roommates | Common clownfish in a sea anemone, Raja Ampat Islands, Indonesia (© Magnus Lundgren/Nature Picture Library) | [![Reefside roommates](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-GB8330340192_320x240.jpg)](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-GB8330340192_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
@@ -40,9 +40,9 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-11-27 | Turkey twins | Two wild tom turkeys (© davidsdodd/Getty Images) | [![Turkey twins](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_320x240.jpg)](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg) |
-| 2026-04-06 | Hello, Easter Sunday | Colorful handmade wooden Easter eggs, Vilnius, Lithuania (© maximkabb/Getty Images) | [![Hello, Easter Sunday](https://www.bing.com/th?id=OHR.LithuaniaEggs_EN-US5074250791_320x240.jpg)](https://www.bing.com/th?id=OHR.LithuaniaEggs_EN-US5074250791_UHD.jpg) |
-| 2026-01-20 | Standing where hope rose | Washington Monument seen from Lincoln Memorial, Washington, DC (© RickSause/Getty Images) | [![Standing where hope rose](https://www.bing.com/th?id=OHR.MLKSunrise_EN-US0641684404_320x240.jpg)](https://www.bing.com/th?id=OHR.MLKSunrise_EN-US0641684404_UHD.jpg) |
+| 2026-11-28 | Ribbons of gray and gold | Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden) | [![Ribbons of gray and gold](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_320x240.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg) |
+| 2026-04-07 | Where power resides | Hirosaki Castle with cherry blossoms, Hirosaki, Japan (© Glenn Waters/Getty Images) | [![Where power resides](https://www.bing.com/th?id=OHR.CastleBlossoms_EN-US6202844131_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleBlossoms_EN-US6202844131_UHD.jpg) |
+| 2026-01-21 | Life on the edge of the ice | Gentoo penguin, Petermann Island, Antarctica (© Paul Souders/DanitaDelimont.com/Alamy) | [![Life on the edge of the ice](https://www.bing.com/th?id=OHR.IciclePenguin_EN-US0727591285_320x240.jpg)](https://www.bing.com/th?id=OHR.IciclePenguin_EN-US0727591285_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 

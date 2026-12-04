@@ -1,6 +1,6 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-04 02:04:46 UTC
+> Dernière mise à jour：2026-12-04 12:57:15 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -16,17 +16,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-03-21 | The quiet bloom of change | Snowdrops in spring (© klagyivik/Getty Images) | [![The quiet bloom of change](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-CA7724863293_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-CA7724863293_UHD.jpg) |
-| 2026-05-17 | Rock bottom? Not here | Smith Rock State Park, Oregon, United States (© Alex Ratson/Getty Images) | [![Rock bottom? Not here](https://www.bing.com/th?id=OHR.SmithRockPark_EN-CA4269417858_320x240.jpg)](https://www.bing.com/th?id=OHR.SmithRockPark_EN-CA4269417858_UHD.jpg) |
-| 2026-05-03 | The magic of Jasper | Small lake and marsh in Jasper National Park in Alberta (© Don White/Getty Images) | [![The magic of Jasper](https://www.bing.com/th?id=OHR.GreenJasper_EN-CA5522153954_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenJasper_EN-CA5522153954_UHD.jpg) |
+| 2026-03-22 | Where roots run wild | Letea Forest, Danube Delta, Romania (© Wild Wonders of Europe/Widstrand/Nature Picture Library) | [![Where roots run wild](https://www.bing.com/th?id=OHR.LeteaForest_EN-CA8565877542_320x240.jpg)](https://www.bing.com/th?id=OHR.LeteaForest_EN-CA8565877542_UHD.jpg) |
+| 2026-05-18 | Quiet peak, loud view | Hawksbill Mountain in Shenandoah National Park, Virginia, United States (© John Baggaley/Getty Images) | [![Quiet peak, loud view](https://www.bing.com/th?id=OHR.ShenandoahSunset_EN-CA4630917998_320x240.jpg)](https://www.bing.com/th?id=OHR.ShenandoahSunset_EN-CA4630917998_UHD.jpg) |
+| 2026-05-04 | Savannah afterglow | Leopard sleeping in a tree in the savannah, Masai Mara National Reserve, Kenya (© Klein & Hubert/Nature Picture Library) | [![Savannah afterglow](https://www.bing.com/th?id=OHR.MasaiLeopard_EN-CA1789008589_320x240.jpg)](https://www.bing.com/th?id=OHR.MasaiLeopard_EN-CA1789008589_UHD.jpg) |
 
 ## 🌹 [Anglais (Royaume-Uni)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-06-29 | Born on fire, held by water | Bora Bora and its lagoon, South Pacific, French Polynesia (© Frederick Millett/Shutterstock) | [![Born on fire, held by water](https://www.bing.com/th?id=OHR.BoraBoraLagoon_EN-GB1950063282_320x240.jpg)](https://www.bing.com/th?id=OHR.BoraBoraLagoon_EN-GB1950063282_UHD.jpg) |
-| 2026-09-29 | Born of glaciers | The blue, glacier-fed waters of the Kasilof River, Alaska, United States (© jared lloyd/Getty Images) | [![Born of glaciers](https://www.bing.com/th?id=OHR.KasilofRiver_EN-GB9796874794_320x240.jpg)](https://www.bing.com/th?id=OHR.KasilofRiver_EN-GB9796874794_UHD.jpg) |
-| 2026-02-05 | A Swiss escape | Andermatt village in the Alps, Switzerland (© Xantana/Getty Images) | [![A Swiss escape](https://www.bing.com/th?id=OHR.AndermattSwiss_EN-GB4496349406_320x240.jpg)](https://www.bing.com/th?id=OHR.AndermattSwiss_EN-GB4496349406_UHD.jpg) |
+| 2026-06-30 | Where shadows stretch tall | Giraffes in the Masai Mara National Reserve, Kenya (© danm/Getty Images) | [![Where shadows stretch tall](https://www.bing.com/th?id=OHR.MasaiGiraffe_EN-GB8702520320_320x240.jpg)](https://www.bing.com/th?id=OHR.MasaiGiraffe_EN-GB8702520320_UHD.jpg) |
+| 2026-09-30 | A face you don't forget | Male bearded reedling, Norfolk, England (© Andrew Sproule/Shutterstock) | [![A face you don't forget](https://www.bing.com/th?id=OHR.BeardReedling_EN-GB9865111388_320x240.jpg)](https://www.bing.com/th?id=OHR.BeardReedling_EN-GB9865111388_UHD.jpg) |
+| 2026-02-06 | Stuck in a grid | Salt evaporation ponds on the island of Gozo, Malta (© Marius Roman/Getty Images) | [![Stuck in a grid](https://www.bing.com/th?id=OHR.MaltaSalt_EN-GB4895639801_320x240.jpg)](https://www.bing.com/th?id=OHR.MaltaSalt_EN-GB4895639801_UHD.jpg) |
 
 ## 🦁 [Anglais (Inde)](bing-UHD-en-IN-2026.md)
 
@@ -40,9 +40,9 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-10-03 | A river worth protecting | Chattooga River in the Appalachian Mountains, North Carolina (© mtilghma/Getty Images) | [![A river worth protecting](https://www.bing.com/th?id=OHR.ChattoogaRiver_EN-US5042787453_320x240.jpg)](https://www.bing.com/th?id=OHR.ChattoogaRiver_EN-US5042787453_UHD.jpg) |
-| 2026-06-28 | The trees that lost ground | Driftwood on Boneyard Beach, Hunting Island, South Carolina (© Frances/Adobe Stock) | [![The trees that lost ground](https://www.bing.com/th?id=OHR.BoneyardBeach_EN-US8247496696_320x240.jpg)](https://www.bing.com/th?id=OHR.BoneyardBeach_EN-US8247496696_UHD.jpg) |
-| 2026-05-08 | Desert, drawn wide | Kofa National Wildlife Refuge, Arizona (© Denis Tangney Jr/Getty Images) | [![Desert, drawn wide](https://www.bing.com/th?id=OHR.Kofa_EN-US0655690866_320x240.jpg)](https://www.bing.com/th?id=OHR.Kofa_EN-US0655690866_UHD.jpg) |
+| 2026-10-04 | Catch, eat, repeat | Brown bear in Silver Salmon Creek, Lake Clark National Park and Preserve, Alaska (© Danny Green/Nature Picture Library) | [![Catch, eat, repeat](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-US5133524829_320x240.jpg)](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-US5133524829_UHD.jpg) |
+| 2026-06-29 | Looking sharp | Saguaro cacti near Windgate Pass, McDowell Range, Arizona, USA (© Eric Mischke/Getty Images) | [![Looking sharp](https://www.bing.com/th?id=OHR.SaguaroSun_EN-US8982109543_320x240.jpg)](https://www.bing.com/th?id=OHR.SaguaroSun_EN-US8982109543_UHD.jpg) |
+| 2026-05-09 | More than a hee-haw | Sardinian donkey mare and foal, France (© Klein & Hubert/Nature Picture Library) | [![More than a hee-haw](https://www.bing.com/th?id=OHR.SardinianDonkey_EN-US0705945312_320x240.jpg)](https://www.bing.com/th?id=OHR.SardinianDonkey_EN-US0705945312_UHD.jpg) |
 
 ## 🐓 [Français (France)](bing-UHD-fr-FR-2026.md)
 
