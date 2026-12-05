@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated：2026-12-04 12:57:15 UTC
+> Last updated：2026-12-05 06:00:23 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-10-29 | Wo Nebel auf Jahrtausende trifft | Stehende Steine in Avebury, Wiltshire, England (© George W Johnson/Getty Images) | [![Wo Nebel auf Jahrtausende trifft](https://www.bing.com/th?id=OHR.AveburyStones_DE-DE3052154737_320x240.jpg)](https://www.bing.com/th?id=OHR.AveburyStones_DE-DE3052154737_UHD.jpg) |
-| 2026-07-17 | Karibik-Flair im Mittelmeer | Liegestühle am Sandstrand von Vai, Kreta, Griechenland (© borchee/Getty Images) | [![Karibik-Flair im Mittelmeer](https://www.bing.com/th?id=OHR.VaiUmbrellas_DE-DE2887576952_320x240.jpg)](https://www.bing.com/th?id=OHR.VaiUmbrellas_DE-DE2887576952_UHD.jpg) |
-| 2026-08-13 | Leuchtender Himmel | Perseiden-Meteore über dem Teide-Observatorium auf Teneriffa, Spanien (© Westend61/Getty Images) | [![Leuchtender Himmel](https://www.bing.com/th?id=OHR.PerseidasTenerife_DE-DE8459328996_320x240.jpg)](https://www.bing.com/th?id=OHR.PerseidasTenerife_DE-DE8459328996_UHD.jpg) |
+| 2026-01-01 | Neues Jahr, neue Chancen | Frostbedeckte Bäume entlang des Flusses Loisach, Kochelsee, Bayern (© Malorny/Getty Images) | [![Neues Jahr, neue Chancen](https://www.bing.com/th?id=OHR.LoisachWinter_DE-DE1878852056_320x240.jpg)](https://www.bing.com/th?id=OHR.LoisachWinter_DE-DE1878852056_UHD.jpg) |
+| 2026-10-30 | Zeit für Höhenflüge | Kanadakraniche, Bosque del Apache National Wildlife Refuge, New Mexico, USA (© Terry St.Louis/Getty Images) | [![Zeit für Höhenflüge](https://www.bing.com/th?id=OHR.AutumnCranes_DE-DE0229834342_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnCranes_DE-DE0229834342_UHD.jpg) |
+| 2026-07-18 | Die perfekte Illusion | Rakotzbrücke in Kromlau, Sachsen (© Mike Mareen/Getty Images) | [![Die perfekte Illusion](https://www.bing.com/th?id=OHR.DevilsBridge_DE-DE6987454445_320x240.jpg)](https://www.bing.com/th?id=OHR.DevilsBridge_DE-DE6987454445_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-08 | Where history flows along the canal | Old Town Hall, Bamberg, Germany (© SCStock/Getty Images) | [![Where history flows along the canal](https://www.bing.com/th?id=OHR.BambergTownhall_EN-CA5322517448_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_EN-CA5322517448_UHD.jpg) |
-| 2026-04-27 | Bloom boom | Pink apple blossoms, Avila Beach, California, United States (© Mimi Ditchie Photography/Getty Images) | [![Bloom boom](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-CA6292160620_320x240.jpg)](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-CA6292160620_UHD.jpg) |
-| 2026-01-27 | Bavaria's gem | Neuschwanstein Castle, Bavaria, Germany (© www.fredconcha.com @ All Rights Reserved/Getty Images) | [![Bavaria's gem](https://www.bing.com/th?id=OHR.NeuschwansteinWinter_EN-CA1052818090_320x240.jpg)](https://www.bing.com/th?id=OHR.NeuschwansteinWinter_EN-CA1052818090_UHD.jpg) |
+| 2026-08-15 | Built for paws, not people | Aerial view of a wildlife crossing near Zakrzów, Poland (© bbsferrari/Getty Images) | [![Built for paws, not people](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_EN-CA5559253434_320x240.jpg)](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_EN-CA5559253434_UHD.jpg) |
+| 2026-09-09 | Fields of gold | Beech tree in a cereal field, East Meon, South Downs National Park, Hampshire, England (© Guy Edwardes/Minden Pictures) | [![Fields of gold](https://www.bing.com/th?id=OHR.BeechEngland_EN-CA5827828853_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_EN-CA5827828853_UHD.jpg) |
+| 2026-04-28 | Glass with class | The glass dome of Galleria Vittorio Emanuele II, Milan, Italy (© PhillipMinnis/Getty Images) | [![Glass with class](https://www.bing.com/th?id=OHR.MilanGalleria_EN-CA9394952547_320x240.jpg)](https://www.bing.com/th?id=OHR.MilanGalleria_EN-CA9394952547_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-11-28 | Ribbons of grey and gold | Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden) | [![Ribbons of grey and gold](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_320x240.jpg)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_UHD.jpg) |
-| 2026-02-13 | Evolution in focus | Blue-footed booby, Galápagos Islands, Ecuador (© Karine Aigner/TANDEM Stills + Motion) | [![Evolution in focus](https://www.bing.com/th?id=OHR.DarwinBooby_EN-GB7767254645_320x240.jpg)](https://www.bing.com/th?id=OHR.DarwinBooby_EN-GB7767254645_UHD.jpg) |
-| 2026-07-13 | Born to rock | Antelope Canyon on the Navajo Nation, east of Page, Arizona, United States (© Mark Skalny/Getty Images) | [![Born to rock](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_320x240.jpg)](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_UHD.jpg) |
+| 2026-01-26 | Tradition burns bright | Northumberland, England (© Design Pics/John Short/Getty Images) | [![Tradition burns bright](https://www.bing.com/th?id=OHR.Northumberland2025_EN-GB5155433831_320x240.jpg)](https://www.bing.com/th?id=OHR.Northumberland2025_EN-GB5155433831_UHD.jpg) |
+| 2026-11-29 | Bridges through time | Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images) | [![Bridges through time](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_UHD.jpg) |
+| 2026-02-14 | Built to bring closer | Third Thai-Lao Friendship Bridge connecting Laos and Thailand (© chaiyut samsuk/Getty Images) | [![Built to bring closer](https://www.bing.com/th?id=OHR.FriendshipBridge_EN-GB8080277679_320x240.jpg)](https://www.bing.com/th?id=OHR.FriendshipBridge_EN-GB8080277679_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-08-25 | Protecting America's treasures | Redwood National and State Parks, California, United States (© HadelProductions/Getty Images) | [![Protecting America's treasures](https://www.bing.com/th?id=OHR.RedwoodPark_EN-IN9796195264_320x240.jpg)](https://www.bing.com/th?id=OHR.RedwoodPark_EN-IN9796195264_UHD.jpg) |
-| 2026-05-12 | Flap, dive, survive | Atlantic puffins, Wales (© FLPA/Alamy) | [![Flap, dive, survive](https://www.bing.com/th?id=OHR.Fratercula_EN-IN6270767271_320x240.jpg)](https://www.bing.com/th?id=OHR.Fratercula_EN-IN6270767271_UHD.jpg) |
-| 2026-02-09 | Patterns in motion | Amur leopard cat, Russia (© Valeriy Maleev/naturepl.com) | [![Patterns in motion](https://www.bing.com/th?id=OHR.LeopardCat_EN-IN8978692496_320x240.jpg)](https://www.bing.com/th?id=OHR.LeopardCat_EN-IN8978692496_UHD.jpg) |
+| 2026-07-14 | Fin-tastic truths | Lemon shark pup in mangrove forest, Eleuthera, Bahamas (© Shane Gross/Nature Picture Library) | [![Fin-tastic truths](https://www.bing.com/th?id=OHR.LemonShark_EN-IN7069732478_320x240.jpg)](https://www.bing.com/th?id=OHR.LemonShark_EN-IN7069732478_UHD.jpg) |
+| 2026-08-26 | A sky alive with colour | Auroras over Kirkjufell, Iceland (© Cavan Images/Alamy) | [![A sky alive with colour](https://www.bing.com/th?id=OHR.AurorasIceland_EN-IN9916681236_320x240.jpg)](https://www.bing.com/th?id=OHR.AurorasIceland_EN-IN9916681236_UHD.jpg) |
+| 2026-05-13 | Rock on, Milky Way! | Arch and Milky Way, Alabama Hills, Sierra Nevada, California, United States (© Tim Fitzharris/Minden Pictures) | [![Rock on, Milky Way!](https://www.bing.com/th?id=OHR.AlabamaHills_EN-IN6543590373_320x240.jpg)](https://www.bing.com/th?id=OHR.AlabamaHills_EN-IN6543590373_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-26 | When the moon joins the party | Chinese lanterns for Mid-Autumn Festival celebration (© LeeYiuTung/Getty Images) | [![When the moon joins the party](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_320x240.jpg)](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_UHD.jpg) |
 | 2026-02-10 | Patterns in motion | Amur leopard cat, Russia (© Valeriy Maleev/naturepl.com) | [![Patterns in motion](https://www.bing.com/th?id=OHR.LeopardCat_EN-US4669057608_320x240.jpg)](https://www.bing.com/th?id=OHR.LeopardCat_EN-US4669057608_UHD.jpg) |
+| 2026-09-26 | When the moon joins the party | Chinese lanterns for Mid-Autumn Festival celebration (© LeeYiuTung/Getty Images) | [![When the moon joins the party](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_320x240.jpg)](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_UHD.jpg) |
 | 2026-11-19 | Hunting from dusk till dawn | Pair of barn owls (© Zahoor Salmi/Getty Images) | [![Hunting from dusk till dawn](https://www.bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-08-04 | Quelle chouette journée | Jeune chouette des terriers de Floride, Cape Coral, Floride, États-Unis (© mlorenzphotography/Getty Images) | [![Quelle chouette journée](https://www.bing.com/th?id=OHR.AdorableOwlet_FR-FR9479841561_320x240.jpg)](https://www.bing.com/th?id=OHR.AdorableOwlet_FR-FR9479841561_UHD.jpg) |
-| 2026-01-08 | La danse des étourneaux | Nuée d’étourneaux au-dessus des ruines de la jetée ouest de Brighton, Angleterre (© Philip Reeve/Photodisc/Getty Images) | [![La danse des étourneaux](https://www.bing.com/th?id=OHR.StarlingBrighton2025_FR-FR5924794368_320x240.jpg)](https://www.bing.com/th?id=OHR.StarlingBrighton2025_FR-FR5924794368_UHD.jpg) |
-| 2026-04-04 | Les leks, arènes de séduction | Tétras lyres mâles lors d’une parade nuptiale, Estonie (© Sven Zacek/Nature Picture Library) | [![Les leks, arènes de séduction](https://www.bing.com/th?id=OHR.GrouseGuff_FR-FR1806901977_320x240.jpg)](https://www.bing.com/th?id=OHR.GrouseGuff_FR-FR1806901977_UHD.jpg) |
+| 2026-08-05 | Les portes d'un royaume caché | Porte décorée du Palais Royal de Fès, Maroc (© cgst26/Shutterstock) | [![Les portes d'un royaume caché](https://www.bing.com/th?id=OHR.FezMorocco_FR-FR8577168535_320x240.jpg)](https://www.bing.com/th?id=OHR.FezMorocco_FR-FR8577168535_UHD.jpg) |
+| 2026-01-09 | Un détour par l’Île de Beauté | Coucher de soleil à Bonifacio, Corse, France (© Wirestock/Getty Images) | [![Un détour par l’Île de Beauté](https://www.bing.com/th?id=OHR.CorsicaDay_FR-FR4522810421_320x240.jpg)](https://www.bing.com/th?id=OHR.CorsicaDay_FR-FR4522810421_UHD.jpg) |
+| 2026-04-05 | Le murmure de la rivière | Pont d’Arc, Ardèche (© Gael Fontaine/Getty Images) | [![Le murmure de la rivière](https://www.bing.com/th?id=OHR.PontArdeche_FR-FR1915151137_320x240.jpg)](https://www.bing.com/th?id=OHR.PontArdeche_FR-FR1915151137_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-01-07 | Arco del Tempo | Arco Turret, North Window, Arches National Park, Utah, USA (© Jim Patterson/TANDEM Stills + Motion) | [![Arco del Tempo](https://www.bing.com/th?id=OHR.OldRockArch_IT-IT3144069771_320x240.jpg)](https://www.bing.com/th?id=OHR.OldRockArch_IT-IT3144069771_UHD.jpg) |
-| 2026-11-07 | Il ritorno del gigante | Un bisonte nelle praterie del Parco Nazionale Theodore Roosevelt, North Dakota, USA (© Tandem Stock/Adobe Stock) | [![Il ritorno del gigante](https://www.bing.com/th?id=OHR.DakotaBison_IT-IT5607960276_320x240.jpg)](https://www.bing.com/th?id=OHR.DakotaBison_IT-IT5607960276_UHD.jpg) |
-| 2026-11-20 | A banchetto tra i fiordi | Megattera (Megaptera novaeangliae) in immersione, Kvaløya, Troms, Norvegia settentrionale (© Espen Bergersen/Minden Pictures) | [![A banchetto tra i fiordi](https://www.bing.com/th?id=OHR.Megaptera_IT-IT1232088954_320x240.jpg)](https://www.bing.com/th?id=OHR.Megaptera_IT-IT1232088954_UHD.jpg) |
+| 2026-01-08 | Natura e Cultura | Storni sopra le rovine del West Pier di Brighton, Inghilterra (© Philip Reeve/Photodisc/Getty Images) | [![Natura e Cultura](https://www.bing.com/th?id=OHR.StarlingBrighton2025_IT-IT4386633806_320x240.jpg)](https://www.bing.com/th?id=OHR.StarlingBrighton2025_IT-IT4386633806_UHD.jpg) |
+| 2026-11-08 | Una festa che illumina | Lanterne per il Diwali, Mumbai, Maharashtra, India (© Dinodia Photo/Getty Images) | [![Una festa che illumina](https://www.bing.com/th?id=OHR.DiwaliLamps_IT-IT6072370244_320x240.jpg)](https://www.bing.com/th?id=OHR.DiwaliLamps_IT-IT6072370244_UHD.jpg) |
+| 2026-11-21 | Un sogno color terracotta | Nizza, Provenza-Alpi-Costa Azzurra, Francia (© Siripong Kaewla-iad/Getty Images) | [![Un sogno color terracotta](https://www.bing.com/th?id=OHR.RedNice_IT-IT2041247927_320x240.jpg)](https://www.bing.com/th?id=OHR.RedNice_IT-IT2041247927_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-10-24 | 図書館の天窓から差し込む自然光 | 王立ポルトガル図書館, ブラジル (© Antonio Salaverry/Shutterstock) | [![図書館の天窓から差し込む自然光](https://www.bing.com/th?id=OHR.PortugueseLibrary_JA-JP3230226750_320x240.jpg)](https://www.bing.com/th?id=OHR.PortugueseLibrary_JA-JP3230226750_UHD.jpg) |
-| 2026-06-18 | 上空から望む古代遺跡の構造美 | サクサイワマン, ペルー (© Creative-Family/Getty Images Plus) | [![上空から望む古代遺跡の構造美](https://www.bing.com/th?id=OHR.Saqsaywaman_JA-JP0282514779_320x240.jpg)](https://www.bing.com/th?id=OHR.Saqsaywaman_JA-JP0282514779_UHD.jpg) |
-| 2026-07-31 | 深緑の森を貫く木道 | バージニア・クリーパー・トレイル, 米国 バージニア州 (© Eifel Kreutz/Getty Images) | [![深緑の森を貫く木道](https://www.bing.com/th?id=OHR.VirginiaTrail_JA-JP5506669178_320x240.jpg)](https://www.bing.com/th?id=OHR.VirginiaTrail_JA-JP5506669178_UHD.jpg) |
+| 2026-10-25 | 冬の大地を進むオオカミたち | ハイイロオオカミ, 米国 ワイオミング州 (© John Morrison/Getty Images) | [![冬の大地を進むオオカミたち](https://www.bing.com/th?id=OHR.YellowstoneWolves_JA-JP3378091323_320x240.jpg)](https://www.bing.com/th?id=OHR.YellowstoneWolves_JA-JP3378091323_UHD.jpg) |
+| 2026-06-19 | 装飾美が際立つ歴史的街並み | グラン＝プラス, ベルギー (© Vladislav Zolotov/Getty Images Plus) | [![装飾美が際立つ歴史的街並み](https://www.bing.com/th?id=OHR.GrandPlace_JA-JP0571812680_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandPlace_JA-JP0571812680_UHD.jpg) |
+| 2026-08-01 | 今日から弘前ねぷたまつり | 変わり種の金魚ねぷた, 青森県 弘前市 (© David Parker/Alamy) | [![今日から弘前ねぷたまつり](https://www.bing.com/th?id=OHR.HirosakiNeputa2026_JA-JP5726503053_320x240.jpg)](https://www.bing.com/th?id=OHR.HirosakiNeputa2026_JA-JP5726503053_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-07-08 | 远古火山的回响 | 阿蒂特兰湖的日出，危地马拉 (© shayes17/Getty Images) | [![远古火山的回响](https://www.bing.com/th?id=OHR.LakeAtitlan_ZH-CN1920221893_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeAtitlan_ZH-CN1920221893_UHD.jpg) |
-| 2026-08-04 | 呼呼，太棒了！ | 佛罗里达穴鸮幼鸟，开普科拉尔，佛罗里达州，美国 (© mlorenzphotography/Getty Images) | [![呼呼，太棒了！](https://www.bing.com/th?id=OHR.AdorableOwlet_ZH-CN6929234033_320x240.jpg)](https://www.bing.com/th?id=OHR.AdorableOwlet_ZH-CN6929234033_UHD.jpg) |
-| 2026-10-07 | 迷惑不解？沿着小径走 | 覆满苔藓的岩石，英国格洛斯特郡谜林，迪恩森林，格洛斯特郡，英格兰 (© Fulcanelli_AOS/Getty Images) | [![迷惑不解？沿着小径走](https://www.bing.com/th?id=OHR.ForestofDean_ZH-CN2654753621_320x240.jpg)](https://www.bing.com/th?id=OHR.ForestofDean_ZH-CN2654753621_UHD.jpg) |
+| 2026-07-09 | 步步传承 | 在沙巴的水稻田，老街，越南 (© Anujak Jaimook/Getty Images) | [![步步传承](https://www.bing.com/th?id=OHR.SapaVietnam_ZH-CN2178893672_320x240.jpg)](https://www.bing.com/th?id=OHR.SapaVietnam_ZH-CN2178893672_UHD.jpg) |
+| 2026-08-05 | 秘境之门，匠心传世 | 非斯皇宫装饰华丽的大门，摩洛哥 (© cgst26/Shutterstock) | [![秘境之门，匠心传世](https://www.bing.com/th?id=OHR.FezMorocco_ZH-CN7662339428_320x240.jpg)](https://www.bing.com/th?id=OHR.FezMorocco_ZH-CN7662339428_UHD.jpg) |
+| 2026-10-08 | 现在你“海”能看见我…… | 印度洋马约特岛，一只呈防御姿态的章鱼 (© Gabriel Barathieu/Minden Pictures) | [![现在你“海”能看见我……](https://www.bing.com/th?id=OHR.MayotteOctopus_ZH-CN2837659998_320x240.jpg)](https://www.bing.com/th?id=OHR.MayotteOctopus_ZH-CN2837659998_UHD.jpg) |
 
