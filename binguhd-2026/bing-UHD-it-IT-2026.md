@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-05 05:59:05 UTC
+> Ultimo aggiornamento: 2026-12-06 05:46:54 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-06 | Un panorama da fiaba | Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images) | [![Un panorama da fiaba](https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg) |
 | 2026-12-05 | Dove l’acqua incontra la vita | Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images) | [![Dove l’acqua incontra la vita](https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_320x240.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_UHD.jpg) |
 | 2026-12-04 | Macchie indelebili nella savana | Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![Macchie indelebili nella savana](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_320x240.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg) |
 | 2026-12-03 | Radici nel passato | Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures) | [![Radici nel passato](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_320x240.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg) |
