@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-06 08:58:42 UTC
+> 最終更新：2026-12-07 06:10:42 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-08-07 | Schiffe durch die Geschichte führen | Leuchtturm Lime Kiln auf San Juan Island, Washington, USA (© Edmund Lowe Photography/Shutterstock) | [![Schiffe durch die Geschichte führen](https://www.bing.com/th?id=OHR.LimeKiln_DE-DE5407156308_320x240.jpg)](https://www.bing.com/th?id=OHR.LimeKiln_DE-DE5407156308_UHD.jpg) |
-| 2026-10-04 | Der Ruf des Universums | Artemis-I-Mondrakete am Startkomplex 39B, Kennedy Space Center, Florida, USA, 15. Juni 2022 (© EVA MARIE UZCATEGUI/Getty Images) | [![Der Ruf des Universums](https://www.bing.com/th?id=OHR.ArtemisRocket_DE-DE4474155042_320x240.jpg)](https://www.bing.com/th?id=OHR.ArtemisRocket_DE-DE4474155042_UHD.jpg) |
-| 2026-09-28 | Geschichte mit Aussicht | Sattais-Katcheri-Halle im Fort Amber bei Jaipur, Rajasthan, Indien (© R.M. Nunes/Getty Images) | [![Geschichte mit Aussicht](https://www.bing.com/th?id=OHR.AmberHall_DE-DE3888408627_320x240.jpg)](https://www.bing.com/th?id=OHR.AmberHall_DE-DE3888408627_UHD.jpg) |
+| 2026-08-08 | Feuerzauber über dem Rhein | Rhein in Flammen vor Schloss Stolzenfels bei Koblenz, Rheinland-Pfalz (© Jule_Berlin/Shutterstock) | [![Feuerzauber über dem Rhein](https://www.bing.com/th?id=OHR.RhineFlames_DE-DE7527393403_320x240.jpg)](https://www.bing.com/th?id=OHR.RhineFlames_DE-DE7527393403_UHD.jpg) |
+| 2026-10-05 | Lehren der Natur | Adeliepinguine, Antarktis (© Otto Plantema/Minden Pictures) | [![Lehren der Natur](https://www.bing.com/th?id=OHR.AdelieTeacher_DE-DE4553591722_320x240.jpg)](https://www.bing.com/th?id=OHR.AdelieTeacher_DE-DE4553591722_UHD.jpg) |
+| 2026-09-29 | Aus Gletschern entstanden | Das blaue, von Gletschern gespeiste Wasser des Kasilof River in Alaska, USA (© jared lloyd/Getty Images) | [![Aus Gletschern entstanden](https://www.bing.com/th?id=OHR.KasilofRiver_DE-DE4065933153_320x240.jpg)](https://www.bing.com/th?id=OHR.KasilofRiver_DE-DE4065933153_UHD.jpg) |
 
 ## 🍁 [英語（カナダ）](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-30 | A comeback with claws | A family of Bengal tigers at Ranthambore National Park, Rajasthan, India (© Archna Singh/Shutterstock) | [![A comeback with claws](https://www.bing.com/th?id=OHR.TigerFamily_EN-CA0136574316_320x240.jpg)](https://www.bing.com/th?id=OHR.TigerFamily_EN-CA0136574316_UHD.jpg) |
-| 2026-10-03 | A river worth protecting | Chattooga River in the Appalachian Mountains, North Carolina, United States (© mtilghma/Getty Images) | [![A river worth protecting](https://www.bing.com/th?id=OHR.ChattoogaRiver_EN-CA5808971566_320x240.jpg)](https://www.bing.com/th?id=OHR.ChattoogaRiver_EN-CA5808971566_UHD.jpg) |
-| 2026-09-10 | Life on India's west coast | Gabit Keni Beach near Ankola, Karnataka, India (© Amith Nag Photography/Getty Images) | [![Life on India's west coast](https://www.bing.com/th?id=OHR.GabitKeni_EN-CA6326584239_320x240.jpg)](https://www.bing.com/th?id=OHR.GabitKeni_EN-CA6326584239_UHD.jpg) |
+| 2026-07-31 | A landscape of living heritage | Monument Valley, Navajo Nation, Arizona, United States (© Westend61/Adobe Stock) | [![A landscape of living heritage](https://www.bing.com/th?id=OHR.NavajoNation_EN-CA0609244482_320x240.jpg)](https://www.bing.com/th?id=OHR.NavajoNation_EN-CA0609244482_UHD.jpg) |
+| 2026-10-04 | The midnight art marathon | Toronto City Hall illuminated at night (© EB Adventure Photography/Shutterstock) | [![The midnight art marathon](https://www.bing.com/th?id=OHR.NuitBToro_EN-CA6592121527_320x240.jpg)](https://www.bing.com/th?id=OHR.NuitBToro_EN-CA6592121527_UHD.jpg) |
+| 2026-09-11 | Plot twist pending | The Roy Thomson Hall, Toronto, Ontario (© eskystudio/Shutterstock) | [![Plot twist pending](https://www.bing.com/th?id=OHR.TIFFRoy_EN-CA6717935809_320x240.jpg)](https://www.bing.com/th?id=OHR.TIFFRoy_EN-CA6717935809_UHD.jpg) |
 
 ## 🌹 [英語（イギリス）](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-18 | The silence of unfinished giants | Moai statue quarry, Rano Raraku, Easter Island, Chile (© Gavin Hellier/Alamy) | [![The silence of unfinished giants](https://www.bing.com/th?id=OHR.MaoiStatues_EN-GB2286908744_320x240.jpg)](https://www.bing.com/th?id=OHR.MaoiStatues_EN-GB2286908744_UHD.jpg) |
-| 2026-08-27 | Water, wildlife and wonder | Lesser flamingo flock, Lake Magadi, Kenya (© Denis-Huot/Nature Picture Library) | [![Water, wildlife and wonder](https://www.bing.com/th?id=OHR.LakeMagadi_EN-GB1628809720_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeMagadi_EN-GB1628809720_UHD.jpg) |
-| 2026-01-05 | A royal view | Kings Mountain, Chugach Mountains, Alaska, United States (© Chris Moore - Exploring Light Photography/TANDEM Stills + Motion) | [![A royal view](https://www.bing.com/th?id=OHR.KingMountain_EN-GB6606181740_320x240.jpg)](https://www.bing.com/th?id=OHR.KingMountain_EN-GB6606181740_UHD.jpg) |
+| 2026-04-19 | A cottage full of stories | Anne Hathaway's cottage and garden, Stratford-upon-Avon, England (© David Steele/Shutterstock) | [![A cottage full of stories](https://www.bing.com/th?id=OHR.HathawayCottage_EN-GB5798947669_320x240.jpg)](https://www.bing.com/th?id=OHR.HathawayCottage_EN-GB5798947669_UHD.jpg) |
+| 2026-08-28 | Where tides shape a legend | Mont-Saint-Michel during high tide, Manche, Normandy, France (© Clement LEONARD/Getty Images) | [![Where tides shape a legend](https://www.bing.com/th?id=OHR.MichelSunset_EN-GB1738815139_320x240.jpg)](https://www.bing.com/th?id=OHR.MichelSunset_EN-GB1738815139_UHD.jpg) |
+| 2026-01-06 | Herd on high alert | A herd of impalas, Londolozi Game Reserve, South Africa (© Mint Images/Getty Images) | [![Herd on high alert](https://www.bing.com/th?id=OHR.ImpalaRooibok_EN-GB6756876287_320x240.jpg)](https://www.bing.com/th?id=OHR.ImpalaRooibok_EN-GB6756876287_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-12 | The first step off Earth | City lights streak below, taken from the International Space Station (© NASA) | [![The first step off Earth](https://www.bing.com/th?id=OHR.SpaceTrails_EN-IN2633640541_320x240.jpg)](https://www.bing.com/th?id=OHR.SpaceTrails_EN-IN2633640541_UHD.jpg) |
-| 2026-04-20 | The adventure doesn't end at sundown | Canyonlands National Park, Moab, Utah, United States (© Jason Hatfield/Tandem Stills + Motion) | [![The adventure doesn't end at sundown](https://www.bing.com/th?id=OHR.SunsetKiva_EN-IN0473512523_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetKiva_EN-IN0473512523_UHD.jpg) |
-| 2026-07-15 | The reward after the climb | Marie Lake, John Muir Wilderness near Bishop, California, United States (© Steve Dunleavy/Getty Images) | [![The reward after the climb](https://www.bing.com/th?id=OHR.MarieLake_EN-IN7488025421_320x240.jpg)](https://www.bing.com/th?id=OHR.MarieLake_EN-IN7488025421_UHD.jpg) |
+| 2026-04-13 | After the lights go down | Milky Way over Anza-Borrego Desert State Park, California, United States (© Kevin Key/Slworking)/Getty Images) | [![After the lights go down](https://www.bing.com/th?id=OHR.BorregoStars_EN-IN2846815950_320x240.jpg)](https://www.bing.com/th?id=OHR.BorregoStars_EN-IN2846815950_UHD.jpg) |
+| 2026-04-21 | Spring's prickly patrol | European hedgehog, France (© Klein & Hubert/Nature Picture Library) | [![Spring's prickly patrol](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-IN0774143305_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-IN0774143305_UHD.jpg) |
+| 2026-07-16 | The wheels of tradition | The Stone Chariot, Hampi, Karnataka (© Alan_Lagadu/iStock/Getty Images) | [![The wheels of tradition](https://www.bing.com/th?id=OHR.RathYatra2026_EN-IN7824400350_320x240.jpg)](https://www.bing.com/th?id=OHR.RathYatra2026_EN-IN7824400350_UHD.jpg) |
 
 ## 🗽 [英語（アメリカ合衆国）](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-20 | Stories start here | Books in the children's section of The New York Public Library, New York (© Ken Welsh/Alamy) | [![Stories start here](https://www.bing.com/th?id=OHR.LibraryWeek_EN-US0888768835_320x240.jpg)](https://www.bing.com/th?id=OHR.LibraryWeek_EN-US0888768835_UHD.jpg) |
-| 2026-03-09 | The art of saving daylight | Astronomical clock at Town Hall of the City of Ulm, Germany (© Tomekbudujedomek/Getty Images) | [![The art of saving daylight](https://www.bing.com/th?id=OHR.UlmClock_EN-US6692804943_320x240.jpg)](https://www.bing.com/th?id=OHR.UlmClock_EN-US6692804943_UHD.jpg) |
-| 2026-03-17 | Into the Pandaverse | Giant panda eating bamboo, China (© Entwicklungsknecht/Getty Images) | [![Into the Pandaverse](https://www.bing.com/th?id=OHR.PandaForest_EN-US7436757535_320x240.jpg)](https://www.bing.com/th?id=OHR.PandaForest_EN-US7436757535_UHD.jpg) |
+| 2026-04-21 | The adventure doesn't end at sundown | Sunset in Canyonlands National Park, Moab, Utah (© Jason Hatfield/Tandem Stills + Motion) | [![The adventure doesn't end at sundown](https://www.bing.com/th?id=OHR.SunsetKiva_EN-US1031978429_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetKiva_EN-US1031978429_UHD.jpg) |
+| 2026-03-10 | A perfectly timed nap | Gray seal sleeping on the beach, Orkney Islands, Scotland (© Andrew Mason/Minden Pictures) | [![A perfectly timed nap](https://www.bing.com/th?id=OHR.NappingSeal_EN-US6764325041_320x240.jpg)](https://www.bing.com/th?id=OHR.NappingSeal_EN-US6764325041_UHD.jpg) |
+| 2026-03-18 | Ireland's spiritual crossroads | Grianan of Aileach ring fort, Donegal, Ireland (© aluxum/Getty Images) | [![Ireland's spiritual crossroads](https://www.bing.com/th?id=OHR.DonegalFort_EN-US7529893132_320x240.jpg)](https://www.bing.com/th?id=OHR.DonegalFort_EN-US7529893132_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-07-03 | La féerie des lucioles | Lucioles scintillant au-dessus d'un ruisseau, Okayama, Japon (© tdub303/Getty Images) | [![La féerie des lucioles](https://www.bing.com/th?id=OHR.FirefliesJapan_FR-FR8593158782_320x240.jpg)](https://www.bing.com/th?id=OHR.FirefliesJapan_FR-FR8593158782_UHD.jpg) |
-| 2026-08-28 | Bercé par la marée | Le Mont-Saint-Michel à marée haute, Manche, Normandie (© Clement LEONARD/Getty Images) | [![Bercé par la marée](https://www.bing.com/th?id=OHR.MichelSunset_FR-FR8060193680_320x240.jpg)](https://www.bing.com/th?id=OHR.MichelSunset_FR-FR8060193680_UHD.jpg) |
-| 2026-01-01 | Étirez-vous doucement dans la nouvelle année | Un renard polaire endormi (© Chansak Joe/Getty Images) | [![Étirez-vous doucement dans la nouvelle année](https://www.bing.com/th?id=OHR.NewYearFox_FR-FR1449445493_320x240.jpg)](https://www.bing.com/th?id=OHR.NewYearFox_FR-FR1449445493_UHD.jpg) |
+| 2026-07-04 | Faire un Tour au village | Kaysersberg, Alsace (© Federica Gentile/Getty Images) | [![Faire un Tour au village](https://www.bing.com/th?id=OHR.KaysersbergVillage_FR-FR8479653154_320x240.jpg)](https://www.bing.com/th?id=OHR.KaysersbergVillage_FR-FR8479653154_UHD.jpg) |
+| 2026-08-29 | L’art de lire entre les vagues | Vue aérienne de surfeurs, Santa Catarina, Brésil (© Wonderful Nature/Shutterstock) | [![L’art de lire entre les vagues](https://www.bing.com/th?id=OHR.SantaCatarina_FR-FR8615743181_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatarina_FR-FR8615743181_UHD.jpg) |
+| 2026-01-02 | L’âme de Venise | Vue aérienne de Venise, Italie (© Clement Leonard/Getty Images) | [![L’âme de Venise](https://www.bing.com/th?id=OHR.VeniceView_FR-FR1991720752_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceView_FR-FR1991720752_UHD.jpg) |
 
 ## ⭐ [イタリア語（イタリア）](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-05-08 | Passione, pedali e paesaggi | Giro d’Italia (© LUK BENIES/Stringer/Getty Images) | [![Passione, pedali e paesaggi](https://www.bing.com/th?id=OHR.GiroItaliaBici_IT-IT3447077105_320x240.jpg)](https://www.bing.com/th?id=OHR.GiroItaliaBici_IT-IT3447077105_UHD.jpg) |
-| 2026-06-01 | Contro vento, onde e tempo | Castello di Dunseverick, contea di Antrim, Irlanda del Nord (© Krzysztof Rogalski/Getty Images) | [![Contro vento, onde e tempo](https://www.bing.com/th?id=OHR.DunseverickCastle2026_IT-IT6990234859_320x240.jpg)](https://www.bing.com/th?id=OHR.DunseverickCastle2026_IT-IT6990234859_UHD.jpg) |
-| 2026-07-01 | Canada, scolpito dall'Atlantico | Parco provinciale di Dungeon, Terranova e Labrador, Canada (© Kaitlyn McLachlan/Getty Images) | [![Canada, scolpito dall'Atlantico](https://www.bing.com/th?id=OHR.DungeonPark_IT-IT0964634478_320x240.jpg)](https://www.bing.com/th?id=OHR.DungeonPark_IT-IT0964634478_UHD.jpg) |
+| 2026-05-09 | Conoscete l'architetto? | Cascata di Skradinski Buk, parco nazionale della Krka, Croazia (© Amazing Aerial Agency/Adobe Stock) | [![Conoscete l'architetto?](https://www.bing.com/th?id=OHR.SkradinskiBuk_IT-IT9815336437_320x240.jpg)](https://www.bing.com/th?id=OHR.SkradinskiBuk_IT-IT9815336437_UHD.jpg) |
+| 2026-06-02 | Viva la Repubblica | Colonna Traiana, Roma, Lazio (© Domingo Leiva/Moment/Getty Images) | [![Viva la Repubblica](https://www.bing.com/th?id=OHR.ItaliaRepubblica_IT-IT5373102949_320x240.jpg)](https://www.bing.com/th?id=OHR.ItaliaRepubblica_IT-IT5373102949_UHD.jpg) |
+| 2026-07-02 | Una corsa fra contrade | Palio di Siena, Italia (© Dave Benett/Getty Images) | [![Una corsa fra contrade](https://www.bing.com/th?id=OHR.SienaPalioToscana_IT-IT6720555051_320x240.jpg)](https://www.bing.com/th?id=OHR.SienaPalioToscana_IT-IT6720555051_UHD.jpg) |
 
 ## 🌸 [日本語（日本）](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-08-22 | 花と蝶の紫色のハーモニー | イカルスヒメシジミ, イングランド (© Ross Hoddinott/Nature Picture Library) | [![花と蝶の紫色のハーモニー](https://www.bing.com/th?id=OHR.CommonBlue_JA-JP8682246058_320x240.jpg)](https://www.bing.com/th?id=OHR.CommonBlue_JA-JP8682246058_UHD.jpg) |
-| 2026-09-21 | 今週はラッコ啓蒙週間 | ラッコ, 米国 カリフォルニア州 (© Suzi Eszterhas/Minden Pictures) | [![今週はラッコ啓蒙週間](https://www.bing.com/th?id=OHR.GroomingOtter_JA-JP7012183872_320x240.jpg)](https://www.bing.com/th?id=OHR.GroomingOtter_JA-JP7012183872_UHD.jpg) |
-| 2026-06-10 | 大地に走る一筋の青 | フナウサウポットル, アイスランド (© Juan Maria Coy Vergara/Getty Images) | [![大地に走る一筋の青](https://www.bing.com/th?id=OHR.Hnausapollur_JA-JP1632213498_320x240.jpg)](https://www.bing.com/th?id=OHR.Hnausapollur_JA-JP1632213498_UHD.jpg) |
+| 2026-08-23 | 今日は処暑 | 夏の森を潤す清流, 静岡県 (© Keiji Komatsu/AFLO/Getty Images) | [![今日は処暑](https://www.bing.com/th?id=OHR.ShizuokaSummer2026_JA-JP8848642076_320x240.jpg)](https://www.bing.com/th?id=OHR.ShizuokaSummer2026_JA-JP8848642076_UHD.jpg) |
+| 2026-09-22 | 黄金色に染まる秋の森 | アスペンの森, 米国 ユタ州 (© Danita Delimont/Shutterstock) | [![黄金色に染まる秋の森](https://www.bing.com/th?id=OHR.FallAspens_JA-JP7201900997_320x240.jpg)](https://www.bing.com/th?id=OHR.FallAspens_JA-JP7201900997_UHD.jpg) |
+| 2026-06-11 | 初夏の渓流に舞う光 | 蛍の光がきらめく森, 日本 (© tdub303/Getty Images) | [![初夏の渓流に舞う光](https://www.bing.com/th?id=OHR.FireflySeason2026_JA-JP9350920903_320x240.jpg)](https://www.bing.com/th?id=OHR.FireflySeason2026_JA-JP9350920903_UHD.jpg) |
 
 ## 🐉 [簡体字中国語（中国）](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-09-13 | 高处的珊瑚礁 | 米苏里纳群峰，多洛米蒂山脉，威尼托大区，意大利 (© Vithun Khamsong/Getty Images) | [![高处的珊瑚礁](https://www.bing.com/th?id=OHR.MisurinaPeak_ZH-CN3877105161_320x240.jpg)](https://www.bing.com/th?id=OHR.MisurinaPeak_ZH-CN3877105161_UHD.jpg) |
-| 2026-03-28 | 未驯服的精神 | 非洲水牛, 恩戈罗恩戈罗火山口, 坦桑尼亚 (© jesuss8/500px/Getty Images) | [![未驯服的精神](https://www.bing.com/th?id=OHR.CapeBuffalo_ZH-CN5591123662_320x240.jpg)](https://www.bing.com/th?id=OHR.CapeBuffalo_ZH-CN5591123662_UHD.jpg) |
-| 2026-04-12 | 离开地球的第一步 | 城市灯光在下方划过, 拍摄于国际空间站 (© NASA) | [![离开地球的第一步](https://www.bing.com/th?id=OHR.SpaceTrails_ZH-CN8377463217_320x240.jpg)](https://www.bing.com/th?id=OHR.SpaceTrails_ZH-CN8377463217_UHD.jpg) |
+| 2026-09-14 | 坚韧在此扎根 | 地肤田，中国 (© lingqi xie/Getty Images) | [![坚韧在此扎根](https://www.bing.com/th?id=OHR.KochiaChina_ZH-CN4719995421_320x240.jpg)](https://www.bing.com/th?id=OHR.KochiaChina_ZH-CN4719995421_UHD.jpg) |
+| 2026-03-29 | 海边的宁静 | 佩吉角灯塔, 大西洋海岸, 新斯科舍省, 加拿大 (© Prashanth Bala/Shutterstock) | [![海边的宁静](https://www.bing.com/th?id=OHR.PeggysLighthouse_ZH-CN5730463973_320x240.jpg)](https://www.bing.com/th?id=OHR.PeggysLighthouse_ZH-CN5730463973_UHD.jpg) |
+| 2026-04-13 | 当灯光熄灭之后 | 安扎-博雷戈沙漠州立公园上空的银河, 加利福尼亚州, 美国 (© Kevin Key/Slworking)/Getty Images) | [![当灯光熄灭之后](https://www.bing.com/th?id=OHR.BorregoStars_ZH-CN8915519147_320x240.jpg)](https://www.bing.com/th?id=OHR.BorregoStars_ZH-CN8915519147_UHD.jpg) |
 
