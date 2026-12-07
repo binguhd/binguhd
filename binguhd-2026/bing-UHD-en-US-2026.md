@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-12-06 05:45:48 UTC
+> Last updated: 2026-12-07 06:08:01 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-07 | Storybook panorama | Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) | [![Storybook panorama](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) |
 | 2026-12-06 | Life along the water's edge | Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images) | [![Life along the water's edge](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_320x240.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) |
 | 2026-12-05 | A lasting spot in the wild | Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![A lasting spot in the wild](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_320x240.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg) |
 | 2026-12-04 | Rooted in history | Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures) | [![Rooted in history](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_320x240.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) |
