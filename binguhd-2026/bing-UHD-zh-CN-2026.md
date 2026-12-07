@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新: 2026-12-06 05:47:55 UTC
+> 最后更新: 2026-12-07 06:10:15 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-07 | 冬日的静谧雪境 | 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock) | [![冬日的静谧雪境](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_320x240.jpg)](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg) |
 | 2026-12-06 | 童话般的全景 | 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images) | [![童话般的全景](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg) |
 | 2026-12-05 | 水岸边的生命 | 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images) | [![水岸边的生命](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_320x240.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg) |
 | 2026-12-04 | 让野外的斑点身影长存 | 雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library) | [![让野外的斑点身影长存](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_320x240.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg) |
