@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated: 2026-12-07 06:07:33 UTC
+> Last updated: 2026-12-08 09:46:41 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-08 | Dance of the Northern Lights | Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images) | [![Dance of the Northern Lights](https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_EN-IN9575865841_UHD.jpg) |
 | 2026-12-07 | Beauty in Banff | Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images) | [![Beauty in Banff](https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_320x240.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg) |
 | 2026-12-06 | Storybook panorama | Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) | [![Storybook panorama](https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_EN-IN9151016317_UHD.jpg) |
 | 2026-12-05 | Life along the water's edge | Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images) | [![Life along the water's edge](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_320x240.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg) |
