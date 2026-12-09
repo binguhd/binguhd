@@ -1,6 +1,6 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2024
 
-> Dernière mise à jour：2026-12-08 11:55:46 UTC
+> Dernière mise à jour：2026-12-09 09:37:16 UTC
 
 [de-DE](README-de-DE-2024.md) | [en-CA](README-en-CA-2024.md) | [en-GB](README-en-GB-2024.md) | [en-IN](README-en-IN-2024.md) | [en-US](README-en-US-2024.md) | [fr-FR](README-fr-FR-2024.md) | [it-IT](README-it-IT-2024.md) | [ja-JP](README-ja-JP-2024.md) | [zh-CN](README-zh-CN-2024.md)
 
@@ -8,41 +8,41 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2024-06-30 | Mythische Steingeschöpfe | Steinmetzarbeiten in einem Tempel in Ubud, Bali, Indonesien (© R. Schönebaum/plainpicture) | [![Mythische Steingeschöpfe](https://www.bing.com/th?id=OHR.UbudBali_DE-DE9291119795_320x240.jpg)](https://www.bing.com/th?id=OHR.UbudBali_DE-DE9291119795_UHD.jpg) |
 | 2024-01-25 | Ein Portal zur Vergangenheit | Ruinen der St. Dwynwen's Church, Ynys Llanddwyn, Wales, Vereinigtes Königreich (© Photos by R A Kearton/Getty Images) | [![Ein Portal zur Vergangenheit](https://www.bing.com/th?id=OHR.DwynwensDay_DE-DE3164731658_320x240.jpg)](https://www.bing.com/th?id=OHR.DwynwensDay_DE-DE3164731658_UHD.jpg) |
 | 2024-08-13 | Adriatische Schönheit | Klippen des Naturparks Telašćica, Insel Dugi Otok, Kroatien (© Ilija Ascic/Shutterstock) | [![Adriatische Schönheit](https://www.bing.com/th?id=OHR.DugiOtokCroatia_DE-DE7505074249_320x240.jpg)](https://www.bing.com/th?id=OHR.DugiOtokCroatia_DE-DE7505074249_UHD.jpg) |
-| 2024-08-03 | Beeindruckende Brücken | Die drei natürlichen Brücken, Wulong Nationalpark, China (© Pav-Pro Photography Ltd/Shutterstock) | [![Beeindruckende Brücken](https://www.bing.com/th?id=OHR.WulongKarst_DE-DE9180126373_320x240.jpg)](https://www.bing.com/th?id=OHR.WulongKarst_DE-DE9180126373_UHD.jpg) |
 
 ## 🍁 [Anglais (Canada)](bing-UHD-en-CA-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2024-08-03 | Feathered friends | A family of Canadian geese swimming in a lake in Banff National Park, Alberta (© Chase Dekker Wild-Life Images/Moment/Getty Images) | [![Feathered friends](https://www.bing.com/th?id=OHR.GeesefamilyBanff_EN-CA8574111296_320x240.jpg)](https://www.bing.com/th?id=OHR.GeesefamilyBanff_EN-CA8574111296_UHD.jpg) |
 | 2024-12-14 | Advent at the basilica | Christmas market, St. Stephen's Basilica, Budapest, Hungary (© Calin Stan/Shutterstock) | [![Advent at the basilica](https://www.bing.com/th?id=OHR.ChristmasBudapest_EN-CA2975655898_320x240.jpg)](https://www.bing.com/th?id=OHR.ChristmasBudapest_EN-CA2975655898_UHD.jpg) |
 | 2024-01-05 | A mist-ical marvel | Golden Gate Bridge, San Francisco, California (© Jim Patterson/Tandem Stills + Motion) | [![A mist-ical marvel](https://www.bing.com/th?id=OHR.GoldenGateLight_EN-CA5633568958_320x240.jpg)](https://www.bing.com/th?id=OHR.GoldenGateLight_EN-CA5633568958_UHD.jpg) |
-| 2024-09-24 | Otter-ly amazing | Sea otter, Prince William Sound, Alaska, USA (© Gerald Corsi/Getty Images) | [![Otter-ly amazing](https://www.bing.com/th?id=OHR.IcebergOtter_EN-CA0060532970_320x240.jpg)](https://www.bing.com/th?id=OHR.IcebergOtter_EN-CA0060532970_UHD.jpg) |
 
 ## 🌹 [Anglais (Royaume-Uni)](bing-UHD-en-GB-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2024-09-23 | Otter-ly amazing | Sea otter, Prince William Sound, Alaska, USA (© Gerald Corsi/Getty Images) | [![Otter-ly amazing](https://www.bing.com/th?id=OHR.IcebergOtter_EN-GB1302406748_320x240.jpg)](https://www.bing.com/th?id=OHR.IcebergOtter_EN-GB1302406748_UHD.jpg) |
 | 2024-08-23 | Doorway to the past | Prasat Phanom Rung temple ruins, Buriram province, Thailand (© Banjongseal324/Getty Images) | [![Doorway to the past](https://www.bing.com/th?id=OHR.PrasatPhanom_EN-GB8973986476_320x240.jpg)](https://www.bing.com/th?id=OHR.PrasatPhanom_EN-GB8973986476_UHD.jpg) |
 | 2024-06-21 | Who's sharing a cuddly hello? | Reticulated giraffe mother greeting calf, Lewa Wildlife Conservancy, Kenya (© Sean Crane/Minden Pictures) | [![Who's sharing a cuddly hello?](https://www.bing.com/th?id=OHR.LewaGiraffe_EN-GB5426424156_320x240.jpg)](https://www.bing.com/th?id=OHR.LewaGiraffe_EN-GB5426424156_UHD.jpg) |
-| 2024-11-26 | Life in the wild | Maasai giraffes, Amboseli National Park, Kenya (© Art Wolfe/DanitaDelimont.com) | [![Life in the wild](https://www.bing.com/th?id=OHR.AmboseliGiraffes_EN-GB4842022174_320x240.jpg)](https://www.bing.com/th?id=OHR.AmboseliGiraffes_EN-GB4842022174_UHD.jpg) |
 
 ## 🦁 [Anglais (Inde)](bing-UHD-en-IN-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2024-11-26 | Sculpted vision of freedom | Dr. B.R. Ambedkar statue, Dharwad, Karnataka (© AnilD/Shutterstock) | [![Sculpted vision of freedom](https://www.bing.com/th?id=OHR.ConstitutionDay_EN-IN3100148262_320x240.jpg)](https://www.bing.com/th?id=OHR.ConstitutionDay_EN-IN3100148262_UHD.jpg) |
 | 2024-10-06 | Golden glimpses | Cottonwoods through an arch in Coyote Gulch, Glen Canyon Recreation Area, Utah, USA (© Stephen Matera/TANDEM Stills + Motion) | [![Golden glimpses](https://www.bing.com/th?id=OHR.CoyoteGulch_EN-IN7315826699_320x240.jpg)](https://www.bing.com/th?id=OHR.CoyoteGulch_EN-IN7315826699_UHD.jpg) |
 | 2024-09-27 | Above the floating city | Aerial view of the Grand Canal and the Basilica di Santa Maria della Salute, Venice, Italy (© Bachir Moukarzel/Amazing Aerial Agency) | [![Above the floating city](https://www.bing.com/th?id=OHR.VeniceAerial_EN-IN2638261499_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceAerial_EN-IN2638261499_UHD.jpg) |
-| 2024-02-20 | A park for the people | Kinder Scout at sunrise, Peak District National Park, England (© john finney photography/Getty Images) | [![A park for the people](https://www.bing.com/th?id=OHR.PeakDistrictNP_EN-IN1834158436_320x240.jpg)](https://www.bing.com/th?id=OHR.PeakDistrictNP_EN-IN1834158436_UHD.jpg) |
 
 ## 🗽 [Anglais (États-Unis)](bing-UHD-en-US-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2024-02-20 | A tribute at twilight | Lincoln Memorial, Washington, DC (© Steve Whiston/Fallen Log Photography/Getty Images) | [![A tribute at twilight](https://www.bing.com/th?id=OHR.LincolnSunset_EN-US8001542624_320x240.jpg)](https://www.bing.com/th?id=OHR.LincolnSunset_EN-US8001542624_UHD.jpg) |
 | 2024-10-18 | Astronauts, grab your skis! | Frost-covered dunes on the surface of Mars (© NASA/JPL-Caltech/UArizona) | [![Astronauts, grab your skis!](https://www.bing.com/th?id=OHR.MarsDunes_EN-US3465209450_320x240.jpg)](https://www.bing.com/th?id=OHR.MarsDunes_EN-US3465209450_UHD.jpg) |
 | 2024-02-24 | Where eagles dance | Haghartsin Monastery, Dilijan National Park, Armenia (© Alexey Kharitonov/Shutterstock) | [![Where eagles dance](https://www.bing.com/th?id=OHR.HaghartsinMonastery_EN-US2523109486_320x240.jpg)](https://www.bing.com/th?id=OHR.HaghartsinMonastery_EN-US2523109486_UHD.jpg) |
-| 2024-01-06 | Chisels and chills | International Ice and Snow Sculpture Festival, Harbin, China (© WANG ZHAO/AFP/Getty Images) | [![Chisels and chills](https://www.bing.com/th?id=OHR.HarbinFestival_EN-US7952970209_320x240.jpg)](https://www.bing.com/th?id=OHR.HarbinFestival_EN-US7952970209_UHD.jpg) |
 
 ## 🐓 [Français (France)](bing-UHD-fr-FR-2024.md)
 

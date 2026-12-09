@@ -1,6 +1,6 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-08 11:55:46 UTC
+> Zuletzt aktualisiert：2026-12-09 09:37:16 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-04-10 | Kleine Pfoten, große Ideen | Zwei junge Rotfüchse im Nationalpark Karula, Estland (© Sven Zacek/Nature Picture Library) | [![Kleine Pfoten, große Ideen](https://www.bing.com/th?id=OHR.FoxSiblings_DE-DE2992215006_320x240.jpg)](https://www.bing.com/th?id=OHR.FoxSiblings_DE-DE2992215006_UHD.jpg) |
-| 2026-04-19 | Die Handschrift der Gezeiten | Praia do Espelho, Porto Seguro, Bahia, Brasilien (© Marcelo Nacinovic/Getty Images) | [![Die Handschrift der Gezeiten](https://www.bing.com/th?id=OHR.TranBA_DE-DE2926110774_320x240.jpg)](https://www.bing.com/th?id=OHR.TranBA_DE-DE2926110774_UHD.jpg) |
-| 2026-01-18 | Verborgene weiße Wüste | White-Sands-Nationalpark, New Mexico, USA (© Francesco Carucci/Getty Images) | [![Verborgene weiße Wüste](https://www.bing.com/th?id=OHR.WhiteSandsNM_DE-DE0810654725_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteSandsNM_DE-DE0810654725_UHD.jpg) |
+| 2026-04-11 | Wo Lava auf Meer trifft | Playa del Papagayo, Lanzarote, Kanarische Inseln, Spanien (© Gavin Hellier/Getty Images) | [![Wo Lava auf Meer trifft](https://www.bing.com/th?id=OHR.PlayaPapagayo_DE-DE0494036913_320x240.jpg)](https://www.bing.com/th?id=OHR.PlayaPapagayo_DE-DE0494036913_UHD.jpg) |
+| 2026-04-20 | Ein Rathaus mit Geschichte | Rathaus St. Johann, Saarbrücken, Saarland (© frantic00/Getty Images) | [![Ein Rathaus mit Geschichte](https://www.bing.com/th?id=OHR.SaarbrueckenRathaus_DE-DE1197352085_320x240.jpg)](https://www.bing.com/th?id=OHR.SaarbrueckenRathaus_DE-DE1197352085_UHD.jpg) |
+| 2026-01-19 | Eisblasen im Winterlicht | Gefrorener Abraham Lake, Alberta, Kanada (© Luis F Arevalo/Getty Images) | [![Eisblasen im Winterlicht](https://www.bing.com/th?id=OHR.BubblesAbraham_DE-DE1244248308_320x240.jpg)](https://www.bing.com/th?id=OHR.BubblesAbraham_DE-DE1244248308_UHD.jpg) |
 
 ## 🍁 [Englisch (Kanada)](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-18 | The breadbasket of Canada | A prairie storm gathers over grain silos in Saskatchewan (© mysticenergy/Getty Images) | [![The breadbasket of Canada](https://www.bing.com/th?id=OHR.GrainSilosSK_EN-CA7421778186_320x240.jpg)](https://www.bing.com/th?id=OHR.GrainSilosSK_EN-CA7421778186_UHD.jpg) |
-| 2026-10-21 | Life in the slow lane | Brown-throated sloth, Puerto Viejo de Talamanca, Costa Rica (© Suzi Eszterhas/Minden Pictures) | [![Life in the slow lane](https://www.bing.com/th?id=OHR.BrownSloth_EN-CA8530499250_320x240.jpg)](https://www.bing.com/th?id=OHR.BrownSloth_EN-CA8530499250_UHD.jpg) |
-| 2026-11-11 | Licensed to chill | Aerial view of Rose Island, The Bahamas (© Abstract Aerial Art/Getty Images) | [![Licensed to chill](https://www.bing.com/th?id=OHR.RoseIsland_EN-CA5604124548_320x240.jpg)](https://www.bing.com/th?id=OHR.RoseIsland_EN-CA5604124548_UHD.jpg) |
+| 2026-07-19 | Going full circle | Devil's Bridge in Rhododendron Park Kromlau, Saxony, Germany (© Mike Mareen/Getty Images) | [![Going full circle](https://www.bing.com/th?id=OHR.DevilsBridge_EN-CA9488720591_320x240.jpg)](https://www.bing.com/th?id=OHR.DevilsBridge_EN-CA9488720591_UHD.jpg) |
+| 2026-10-22 | Winging it over the river | Nguyen Hoang Bridge over the Perfume River, Hue, Vietnam (© VU PHAM VAN/Getty Images) | [![Winging it over the river](https://www.bing.com/th?id=OHR.VietnamBridge_EN-CA8865714729_320x240.jpg)](https://www.bing.com/th?id=OHR.VietnamBridge_EN-CA8865714729_UHD.jpg) |
+| 2026-11-12 | A forest full of wonder | The Atlantic Forest, Brazil (© FG Trade/Getty Images) | [![A forest full of wonder](https://www.bing.com/th?id=OHR.Atlantica_EN-CA7496830701_320x240.jpg)](https://www.bing.com/th?id=OHR.Atlantica_EN-CA7496830701_UHD.jpg) |
 
 ## 🌹 [Englisch (Vereinigtes Königreich)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-10-16 | 'Peak' into Colorado | Mount Sneffels in the San Juan Mountains near Ridgway, Colorado, United States (© lightphoto/Getty Images) | [!['Peak' into Colorado](https://www.bing.com/th?id=OHR.SneffelsAutumn_EN-GB4713580034_320x240.jpg)](https://www.bing.com/th?id=OHR.SneffelsAutumn_EN-GB4713580034_UHD.jpg) |
-| 2026-02-02 | Walls of wonder | Colourful house in Olinda, Brazil (© Robert Pekar/Alamy) | [![Walls of wonder](https://www.bing.com/th?id=OHR.Olinda_EN-GB3341173663_320x240.jpg)](https://www.bing.com/th?id=OHR.Olinda_EN-GB3341173663_UHD.jpg) |
-| 2026-04-20 | The adventure doesn't end at sundown | Canyonlands National Park, Moab, Utah, United States (© Jason Hatfield/Tandem Stills + Motion) | [![The adventure doesn't end at sundown](https://www.bing.com/th?id=OHR.SunsetKiva_EN-GB3079917136_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetKiva_EN-GB3079917136_UHD.jpg) |
+| 2026-10-17 | The past, unearthed | Life-size replica of Chauvet cave art in Vallon-Pont-d'Arc, France (© Audrey Poree/Alamy) | [![The past, unearthed](https://www.bing.com/th?id=OHR.ChauvetPaintingsFrance_EN-GB4836767874_320x240.jpg)](https://www.bing.com/th?id=OHR.ChauvetPaintingsFrance_EN-GB4836767874_UHD.jpg) |
+| 2026-02-03 | A shadow's promise | Alpine marmots, Hohe Tauern National Park, Austria (© Raimund Linke/Getty Images) | [![A shadow's promise](https://www.bing.com/th?id=OHR.AlpineMarmots_EN-GB8463846788_320x240.jpg)](https://www.bing.com/th?id=OHR.AlpineMarmots_EN-GB8463846788_UHD.jpg) |
+| 2026-04-21 | Spring's prickly patrol | European hedgehog, France (© Klein & Hubert/Nature Picture Library) | [![Spring's prickly patrol](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-GB3383384255_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-GB3383384255_UHD.jpg) |
 
 ## 🦁 [Englisch (Indien)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-10-01 | Carved from two points of view | View into the sky from Nathmal Ki Haveli courtyard, Jaisalmer, Rajasthan (© Emad Aljumah/Moment/Getty Images) | [![Carved from two points of view](https://www.bing.com/th?id=OHR.NathmaljiHaveli2026_EN-IN9027003376_320x240.jpg)](https://www.bing.com/th?id=OHR.NathmaljiHaveli2026_EN-IN9027003376_UHD.jpg) |
-| 2026-09-03 | An act of wilderness | Coyote Buttes, Vermilion Cliffs National Monument, Arizona, United States (© James Hager/Getty Images) | [![An act of wilderness](https://www.bing.com/th?id=OHR.AZWilderness_EN-IN0610933686_320x240.jpg)](https://www.bing.com/th?id=OHR.AZWilderness_EN-IN0610933686_UHD.jpg) |
-| 2026-04-24 | The power of taking it slow | Forest hammock of slash pine and saw palmetto, Everglades National Park, Florida, United States (© Mary Liz Austin/Alamy) | [![The power of taking it slow](https://www.bing.com/th?id=OHR.SlashPine_EN-IN1738190990_320x240.jpg)](https://www.bing.com/th?id=OHR.SlashPine_EN-IN1738190990_UHD.jpg) |
+| 2026-10-02 | The man who made peace powerful | Mahatma Gandhi statue at the Sabarmati Ashram in Ahmedabad, Gujarat (© Kandarp Gupta/Alamy) | [![The man who made peace powerful](https://www.bing.com/th?id=OHR.GandhiJayanti2026_EN-IN7052712451_320x240.jpg)](https://www.bing.com/th?id=OHR.GandhiJayanti2026_EN-IN7052712451_UHD.jpg) |
+| 2026-09-04 | Red and white on the horizon | Westerheversand Lighthouse in Westerhever, Schleswig-Holstein, Germany (© bluejayphoto/Getty Images) | [![Red and white on the horizon](https://www.bing.com/th?id=OHR.Westerheversand_EN-IN6508979486_320x240.jpg)](https://www.bing.com/th?id=OHR.Westerheversand_EN-IN6508979486_UHD.jpg) |
+| 2026-04-25 | Breaking the penguin rules | Galápagos penguins swimming, Galápagos Islands, Ecuador (© Henley Spiers/Nature Picture Library) | [![Breaking the penguin rules](https://www.bing.com/th?id=OHR.GalapagosPenguins_EN-IN2047471212_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosPenguins_EN-IN2047471212_UHD.jpg) |
 
 ## 🗽 [Englisch (Vereinigte Staaten)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-13 | A wilder side of Maine | Katahdin Woods and Waters National Monument, Maine (© Cavan Images/Offset/Shutterstock) | [![A wilder side of Maine](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-US8982810797_320x240.jpg)](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-US8982810797_UHD.jpg) |
-| 2026-04-22 | Spring's prickly patrol | European hedgehog, France (© Klein & Hubert/Nature Picture Library) | [![Spring's prickly patrol](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-US1312133826_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-US1312133826_UHD.jpg) |
-| 2026-08-30 | Reading between the waves | Aerial view of surfers, Santa Catarina, Brazil (© Wonderful Nature/Shutterstock) | [![Reading between the waves](https://www.bing.com/th?id=OHR.SantaCatarina_EN-US3600536393_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatarina_EN-US3600536393_UHD.jpg) |
+| 2026-07-14 | Born to rock | Antelope Canyon on the Navajo Nation, east of Page, Arizona (© Mark Skalny/Getty Images) | [![Born to rock](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-US9496264383_320x240.jpg)](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-US9496264383_UHD.jpg) |
+| 2026-04-23 | The power of protest | Alam-Pedja Nature Reserve in Tartu County, Estonia (© Sven Zacek/Nature Picture Library) | [![The power of protest](https://www.bing.com/th?id=OHR.TartuEstonia_EN-US1627168155_320x240.jpg)](https://www.bing.com/th?id=OHR.TartuEstonia_EN-US1627168155_UHD.jpg) |
+| 2026-08-31 | The fish that outgrew its name | Whale shark and golden trevally, Cenderawasih Bay, West Papua, Indonesia (© Pete Oxford/Nature Picture Library) | [![The fish that outgrew its name](https://www.bing.com/th?id=OHR.YellowShark_EN-US3678567058_320x240.jpg)](https://www.bing.com/th?id=OHR.YellowShark_EN-US3678567058_UHD.jpg) |
 
 ## 🐓 [Französisch (Frankreich)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-08-08 | L’art de prendre le temps | Du linge qui sèche aux fenêtres d’une maison, Barjols, Var, Provence-Alpes-Côtes d'Azur (© mammuth/Getty Images) | [![L’art de prendre le temps](https://www.bing.com/th?id=OHR.ClothesBarjols_FR-FR4425384248_320x240.jpg)](https://www.bing.com/th?id=OHR.ClothesBarjols_FR-FR4425384248_UHD.jpg) |
-| 2026-07-17 | Quand l’évasion rime avec préservation | Chaises longues sur la plage de Vaï, Crète, Grèce (© borchee/Getty Images) | [![Quand l’évasion rime avec préservation](https://www.bing.com/th?id=OHR.VaiUmbrellas_FR-FR3414218342_320x240.jpg)](https://www.bing.com/th?id=OHR.VaiUmbrellas_FR-FR3414218342_UHD.jpg) |
-| 2026-07-29 | Un retour en force | Une famille de tigres du Bengale au parc national de Ranthambore, Rajasthan, Inde (© Archna Singh/Shutterstock) | [![Un retour en force](https://www.bing.com/th?id=OHR.TigerFamily_FR-FR7284476347_320x240.jpg)](https://www.bing.com/th?id=OHR.TigerFamily_FR-FR7284476347_UHD.jpg) |
+| 2026-08-09 | Quand architecture et identité vont de pair | Centre culturel Tjibaou, Nouvelle-Calédonie (© Fabien Astre/Alamy) | [![Quand architecture et identité vont de pair](https://www.bing.com/th?id=OHR.JMTjibaou_FR-FR6204350565_320x240.jpg)](https://www.bing.com/th?id=OHR.JMTjibaou_FR-FR6204350565_UHD.jpg) |
+| 2026-07-18 | La boucle du temps | Pont du Diable dans le parc aux rhododendrons de Kromlau, en Saxe, Allemagne (© Mike Mareen/Getty Images) | [![La boucle du temps](https://www.bing.com/th?id=OHR.DevilsBridge_FR-FR5259113427_320x240.jpg)](https://www.bing.com/th?id=OHR.DevilsBridge_FR-FR5259113427_UHD.jpg) |
+| 2026-07-30 | L’amitié, ça s’apprend | Jeunes chacals sauvages dans le Bushveld, Afrique du Sud (© Jeff R Clow/Getty Images) | [![L’amitié, ça s’apprend](https://www.bing.com/th?id=OHR.WildJackalFriends_FR-FR7398331328_320x240.jpg)](https://www.bing.com/th?id=OHR.WildJackalFriends_FR-FR7398331328_UHD.jpg) |
 
 ## ⭐ [Italienisch (Italien)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-06-24 | Impollinare il mondo | Farfalla che impollina un fiore giallo (© lzh/Getty Images) | [![Impollinare il mondo](https://www.bing.com/th?id=OHR.BFPollin_IT-IT1968773839_320x240.jpg)](https://www.bing.com/th?id=OHR.BFPollin_IT-IT1968773839_UHD.jpg) |
-| 2026-11-17 | Immergiti nella natura | Trail of the Cedars, Parco Nazionale dei Ghiacciai, Montana, USA (© DBushue Photography/Getty Images) | [![Immergiti nella natura](https://www.bing.com/th?id=OHR.TrailCedars_IT-IT4677653640_320x240.jpg)](https://www.bing.com/th?id=OHR.TrailCedars_IT-IT4677653640_UHD.jpg) |
-| 2026-05-06 | Muri d'acqua | Temporale sulle pianure, Bulgaria (© Revolu7ion93/Getty Images) | [![Muri d'acqua](https://www.bing.com/th?id=OHR.BulgariaPlains_IT-IT9195177220_320x240.jpg)](https://www.bing.com/th?id=OHR.BulgariaPlains_IT-IT9195177220_UHD.jpg) |
+| 2026-06-25 | Rinata dal fuoco | Edifici sulla Grand-Place a Bruxelles, Belgio (© Vladislav Zolotov/Getty Images Plus) | [![Rinata dal fuoco](https://www.bing.com/th?id=OHR.GrandPlace_IT-IT4483523148_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandPlace_IT-IT4483523148_UHD.jpg) |
+| 2026-01-01 | Già svegli? | Volpe artica che dorme (© Chansak Joe/Getty Images) | [![Già svegli?](https://www.bing.com/th?id=OHR.NewYearFox_IT-IT2197998427_320x240.jpg)](https://www.bing.com/th?id=OHR.NewYearFox_IT-IT2197998427_UHD.jpg) |
+| 2026-11-18 | A caccia dal tramonto all’alba | Una coppia di barbagianni (© Zahoor Salmi/Getty Images) | [![A caccia dal tramonto all’alba](https://www.bing.com/th?id=OHR.BarnOwlsUnite_IT-IT5941580476_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlsUnite_IT-IT5941580476_UHD.jpg) |
 
 ## 🌸 [Japanisch (Japan)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-02-24 | 自然の鏡に映る色とりどりの葉 | スイレン, メキシコ (© Christian Vizl/Tandem Stills + Motion) | [![自然の鏡に映る色とりどりの葉](https://www.bing.com/th?id=OHR.TulumLilies_JA-JP8645849779_320x240.jpg)](https://www.bing.com/th?id=OHR.TulumLilies_JA-JP8645849779_UHD.jpg) |
-| 2026-01-09 | 今日はミュアウッズ国定公園の指定記念日 | ミュアウッズ国定公園, 米国 カリフォルニア州 (© photo by canderson/Getty Images) | [![今日はミュアウッズ国定公園の指定記念日](https://www.bing.com/th?id=OHR.MuirWoodsMonument_JA-JP8497438583_320x240.jpg)](https://www.bing.com/th?id=OHR.MuirWoodsMonument_JA-JP8497438583_UHD.jpg) |
-| 2026-01-19 | 森にそびえる砂岩の奇岩群 | エクスターンシュタイネ岩塔群, ドイツ (© Michael Sroka/Getty Images) | [![森にそびえる砂岩の奇岩群](https://www.bing.com/th?id=OHR.ExternsteineSunset_JA-JP0787932101_320x240.jpg)](https://www.bing.com/th?id=OHR.ExternsteineSunset_JA-JP0787932101_UHD.jpg) |
+| 2026-05-07 | 夕陽を受けて輝く山々 | コファ国立野生生物保護区, 米国 アリゾナ州 (© Denis Tangney Jr/Getty Images) | [![夕陽を受けて輝く山々](https://www.bing.com/th?id=OHR.Kofa_JA-JP4672929305_320x240.jpg)](https://www.bing.com/th?id=OHR.Kofa_JA-JP4672929305_UHD.jpg) |
+| 2026-02-25 | 泡のような天井が広がるアイスケーブ | メンデンホール氷河の氷の洞窟, 米国 アラスカ州 (© Designpics/Adobe Stock) | [![泡のような天井が広がるアイスケーブ](https://www.bing.com/th?id=OHR.MendenhallCave_JA-JP8678792509_320x240.jpg)](https://www.bing.com/th?id=OHR.MendenhallCave_JA-JP8678792509_UHD.jpg) |
+| 2026-01-10 | 朝日で黄金色に染まった山頂 | マッターホルン, アルプス山脈 (© Andy Trowbridge/naturepl.com) | [![朝日で黄金色に染まった山頂](https://www.bing.com/th?id=OHR.MatterhornSunrise_JA-JP8773317185_320x240.jpg)](https://www.bing.com/th?id=OHR.MatterhornSunrise_JA-JP8773317185_UHD.jpg) |
 
 ## 🐉 [Vereinfachtes Chinesisch (China)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-11-11 | 奇妙纷呈的森林 | 大西洋森林，巴西 (© FG Trade/Getty Images) | [![奇妙纷呈的森林](https://www.bing.com/th?id=OHR.Atlantica_ZH-CN6593995386_320x240.jpg)](https://www.bing.com/th?id=OHR.Atlantica_ZH-CN6593995386_UHD.jpg) |
-| 2026-09-29 | 冰川孕育之河 | 卡西洛夫河冰川融水滋养的湛蓝河水，阿拉斯加州，美国 (© jared lloyd/Getty Images) | [![冰川孕育之河](https://www.bing.com/th?id=OHR.KasilofRiver_ZH-CN2394091052_320x240.jpg)](https://www.bing.com/th?id=OHR.KasilofRiver_ZH-CN2394091052_UHD.jpg) |
-| 2026-09-13 | 高处的珊瑚礁 | 米苏里纳群峰，多洛米蒂山脉，威尼托大区，意大利 (© Vithun Khamsong/Getty Images) | [![高处的珊瑚礁](https://www.bing.com/th?id=OHR.MisurinaPeak_ZH-CN3877105161_320x240.jpg)](https://www.bing.com/th?id=OHR.MisurinaPeak_ZH-CN3877105161_UHD.jpg) |
+| 2026-01-20 | 冬季里的呆萌小可爱 | 栖息在树枝上的北长尾山雀，大庆市，中国黑龙江省 (© Visual China Group/Getty Images) | [![冬季里的呆萌小可爱](https://www.bing.com/th?id=OHR.TheGreatColdY25_ZH-CN7239762815_320x240.jpg)](https://www.bing.com/th?id=OHR.TheGreatColdY25_ZH-CN7239762815_UHD.jpg) |
+| 2026-11-12 | 没有建筑师的建筑杰作 | 北窗，拱门国家公园，莫阿布，犹他州，美国 (© lightphoto/Getty Images) | [![没有建筑师的建筑杰作](https://www.bing.com/th?id=OHR.NorthWindow_ZH-CN6734579353_320x240.jpg)](https://www.bing.com/th?id=OHR.NorthWindow_ZH-CN6734579353_UHD.jpg) |
+| 2026-09-30 | 一张令人过目难忘的脸 | 雄性文须雀，诺福克郡，英格兰 (© Andrew Sproule/Shutterstock) | [![一张令人过目难忘的脸](https://www.bing.com/th?id=OHR.BeardReedling_ZH-CN2750632320_320x240.jpg)](https://www.bing.com/th?id=OHR.BeardReedling_ZH-CN2750632320_UHD.jpg) |
 
