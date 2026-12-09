@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-12-08 09:47:10 UTC
+> Last updated: 2026-12-09 09:34:51 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) |
 | 2026-12-09 | Dance of the Northern Lights | Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images) | [![Dance of the Northern Lights](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) |
 | 2026-12-08 | A day of infamy | American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock) | [![A day of infamy](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_320x240.jpg)](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) |
 | 2026-12-07 | Storybook panorama | Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) | [![Storybook panorama](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) |
