@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated: 2026-12-09 09:33:25 UTC
+> Last updated: 2026-12-10 12:55:14 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-11 | Breath of the wild | Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Breath of the wild](https://www.bing.com/th?id=OHR.CheshireDeer_EN-CA9994677172_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-CA9994677172_UHD.jpg) |
 | 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://www.bing.com/th?id=OHR.TempleApollo_EN-CA6572201079_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-CA6572201079_UHD.jpg) |
 | 2026-12-09 | Dance of the Northern Lights | Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images) | [![Dance of the Northern Lights](https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_EN-CA6249778300_UHD.jpg) |
 | 2026-12-08 | Beauty in Banff | Moraine Lake, Banff National Park (© sara_winter/Getty Images) | [![Beauty in Banff](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_320x240.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_UHD.jpg) |
