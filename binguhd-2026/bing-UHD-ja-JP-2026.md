@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新: 2026-12-10 12:58:11 UTC
+> 最終更新: 2026-12-11 13:39:50 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-11 | 大自然の巨人たち | チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images) | [![大自然の巨人たち](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg) |
 | 2026-12-10 | 森に漂う白い息 | 夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library) | [![森に漂う白い息](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg) |
 | 2026-12-09 | 黄金色に輝く古代遺跡 | アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images) | [![黄金色に輝く古代遺跡](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg) |
 | 2026-12-08 | 夜空に舞うオーロラ | オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images) | [![夜空に舞うオーロラ](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg) |
