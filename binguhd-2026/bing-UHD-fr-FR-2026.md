@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-10 12:57:14 UTC
+> Dernière mise à jour: 2026-12-11 13:38:51 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-11 | Célébration des géants | Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images) | [![Célébration des géants](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg) |
 | 2026-12-10 | Instant pour souffler | Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library) | [![Instant pour souffler](https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg) |
 | 2026-12-09 | Éclat doré de l’Histoire | Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![Éclat doré de l’Histoire](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg) |
 | 2026-12-08 | Danse des aurores boréales | Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images) | [![Danse des aurores boréales](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg) |
