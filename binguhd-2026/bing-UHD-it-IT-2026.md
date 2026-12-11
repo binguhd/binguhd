@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-10 12:57:42 UTC
+> Ultimo aggiornamento: 2026-12-11 13:39:21 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-11 | Giganti a rischio | Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Giganti a rischio](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg) |
 | 2026-12-10 | Il respiro della natura | Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library) | [![Il respiro della natura](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg) |
 | 2026-12-09 | La storia si tinge di oro | Tempio di Apollo a Side, Antalya, Turchia (© ozgurdonmaz/Getty Images) | [![La storia si tinge di oro](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg) |
 | 2026-12-08 | La magia dell’aurora boreale | Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images) | [![La magia dell’aurora boreale](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg) |
