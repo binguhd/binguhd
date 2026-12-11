@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-10 12:54:43 UTC
+> Zuletzt aktualisiert: 2026-12-11 13:36:22 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-11 | Giganten der Natur | Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images) | [![Giganten der Natur](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg) |
 | 2026-12-10 | Ein Hauch von Wildnis | Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Ein Hauch von Wildnis](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg) |
 | 2026-12-09 | Im Glanz der Geschichte | Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images) | [![Im Glanz der Geschichte](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg) |
 | 2026-12-08 | Tanz der Nordlichter | Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images) | [![Tanz der Nordlichter](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg) |
