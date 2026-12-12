@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-11 13:39:21 UTC
+> Ultimo aggiornamento: 2026-12-12 13:40:48 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-12 | La regina delle feste | Stella di Natale (© egiadone/Getty Images) | [![La regina delle feste](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg) |
 | 2026-12-11 | Giganti a rischio | Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Giganti a rischio](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg) |
 | 2026-12-10 | Il respiro della natura | Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library) | [![Il respiro della natura](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg) |
 | 2026-12-09 | La storia si tinge di oro | Tempio di Apollo a Side, Antalya, Turchia (© ozgurdonmaz/Getty Images) | [![La storia si tinge di oro](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg) |
