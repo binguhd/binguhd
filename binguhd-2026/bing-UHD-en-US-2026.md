@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-12-11 13:38:23 UTC
+> Last updated: 2026-12-12 13:39:51 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-13 | Hailing a holiday favorite | Poinsettia plant (© egiadone/Getty Images) | [![Hailing a holiday favorite](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg) |
 | 2026-12-12 | Celebrating nature's giants | Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Celebrating nature's giants](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) |
 | 2026-12-11 | Breath of the wild | Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Breath of the wild](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg) |
 | 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) |
