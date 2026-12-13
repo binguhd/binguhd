@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新: 2026-12-12 13:41:48 UTC
+> 最后更新: 2026-12-13 11:40:12 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-13 | 身形虽小，强健坚韧 | 夕阳下的冰岛马 (© Jude Limage/Getty Images) | [![身形虽小，强健坚韧](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg) |
 | 2026-12-12 | 礼赞节日宠儿 | 一品红植株 (© egiadone/Getty Images) | [![礼赞节日宠儿](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) |
 | 2026-12-11 | 礼赞大自然的巨人 | 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images) | [![礼赞大自然的巨人](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg) |
 | 2026-12-10 | 荒野的呼吸 | 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library) | [![荒野的呼吸](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg) |
