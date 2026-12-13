@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated: 2026-12-12 13:38:53 UTC
+> Last updated: 2026-12-13 11:37:18 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-14 | Small but sturdy | Icelandic horses at sunset (© Jude Limage/Getty Images) | [![Small but sturdy](https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_EN-GB6155029168_UHD.jpg) |
 | 2026-12-13 | Hailing a festive favourite | Poinsettia plant (© egiadone/Getty Images) | [![Hailing a festive favourite](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg) |
 | 2026-12-12 | Celebrating nature's giants | Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Celebrating nature's giants](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_UHD.jpg) |
 | 2026-12-11 | Breath of the wild | Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Breath of the wild](https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_UHD.jpg) |
