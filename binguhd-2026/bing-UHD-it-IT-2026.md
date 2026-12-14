@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-13 11:39:13 UTC
+> Ultimo aggiornamento: 2026-12-14 12:25:25 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-14 | Un istante da birdwatching | Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures) | [![Un istante da birdwatching](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg) |
 | 2026-12-13 | Piccoli ma instancabili | Cavalli islandesi al tramonto (© Jude Limage/Getty Images) | [![Piccoli ma instancabili](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg) |
 | 2026-12-12 | La regina delle feste | Stella di Natale (© egiadone/Getty Images) | [![La regina delle feste](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg) |
 | 2026-12-11 | Giganti a rischio | Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Giganti a rischio](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg) |
