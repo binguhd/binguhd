@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-13 11:38:47 UTC
+> Dernière mise à jour: 2026-12-14 12:24:53 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-14 | Avis aux ornithologues ! | Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures) | [![Avis aux ornithologues !](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg) |
 | 2026-12-13 | Petit mais robuste | Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images) | [![Petit mais robuste](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg) |
 | 2026-12-12 | L’incontournable des fêtes de fin d'année | Poinsettia, l’étoile de Noël (© egiadone/Getty Images) | [![L’incontournable des fêtes de fin d'année](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg) |
 | 2026-12-11 | Célébration des géants | Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images) | [![Célébration des géants](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg) |
