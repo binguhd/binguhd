@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新: 2026-12-13 11:39:42 UTC
+> 最終更新: 2026-12-14 12:25:54 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-14 | 冬の野鳥を探して | 吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures) | [![冬の野鳥を探して](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg) |
 | 2026-12-13 | 小さくてもたくましい | 夕暮れのアイスランドホース (© Jude Limage/Getty Images) | [![小さくてもたくましい](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg) |
 | 2026-12-12 | クリスマスの人気者 | ポインセチア (© egiadone/Getty Images) | [![クリスマスの人気者](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg) |
 | 2026-12-11 | 大自然の巨人たち | チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images) | [![大自然の巨人たち](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_320x240.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg) |
