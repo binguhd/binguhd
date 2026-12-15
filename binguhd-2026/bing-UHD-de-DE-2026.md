@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-14 12:22:11 UTC
+> Zuletzt aktualisiert: 2026-12-15 18:13:54 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-15 | Leuchten im Schwarzwald | Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images) | [![Leuchten im Schwarzwald](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg) |
 | 2026-12-14 | Gefiederter Besuch | Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures) | [![Gefiederter Besuch](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg) |
 | 2026-12-13 | Klein, aber oho! | Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images) | [![Klein, aber oho!](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg) |
 | 2026-12-12 | Klassiker der Weihnachtszeit | Weihnachtsstern (© egiadone/Getty Images) | [![Klassiker der Weihnachtszeit](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg) |
