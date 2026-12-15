@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated: 2026-12-14 12:23:48 UTC
+> Last updated: 2026-12-15 18:15:19 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-15 | Aglow in the Black Forest | Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images) | [![Aglow in the Black Forest](https://www.bing.com/th?id=OHR.BlackForest_EN-IN8872695919_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackForest_EN-IN8872695919_UHD.jpg) |
 | 2026-12-14 | Birdwatchers assemble! | Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures) | [![Birdwatchers assemble!](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-IN4344715345_UHD.jpg) |
 | 2026-12-13 | Small but sturdy | Icelandic horses at sunset (© Jude Limage/Getty Images) | [![Small but sturdy](https://www.bing.com/th?id=OHR.FourGait_EN-IN8318467270_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_EN-IN8318467270_UHD.jpg) |
 | 2026-12-12 | A splash of seasonal red | Poinsettia plant (© egiadone/Getty Images) | [![A splash of seasonal red](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_UHD.jpg) |
