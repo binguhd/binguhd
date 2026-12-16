@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-12-15 18:15:48 UTC
+> Last updated: 2026-12-16 10:59:32 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-17 | Snow and alpenglow | Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy) | [![Snow and alpenglow](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg) |
 | 2026-12-16 | Aglow in the Black Forest | Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images) | [![Aglow in the Black Forest](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg) |
 | 2026-12-15 | Birdwatchers assemble! | Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures) | [![Birdwatchers assemble!](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) |
 | 2026-12-14 | Small but sturdy | Icelandic horses at sunset (© Jude Limage/Getty Images) | [![Small but sturdy](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg) |
