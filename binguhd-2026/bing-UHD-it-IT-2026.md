@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-15 18:16:49 UTC
+> Ultimo aggiornamento: 2026-12-16 11:00:30 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-16 | I colori caldi della neve | Foresta di abeti rossi e montagne all'alba, Pokljuka, Slovenia (© 24K-Production/Alamy) | [![I colori caldi della neve](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg) |
 | 2026-12-15 | La Foresta Nera cambia colore | Mercatino di Natale nella Gola di Ravenna, Foresta Nera, Germania (© Arnulf Hettrich/Getty Images) | [![La Foresta Nera cambia colore](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg) |
 | 2026-12-14 | Un istante da birdwatching | Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures) | [![Un istante da birdwatching](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg) |
 | 2026-12-13 | Piccoli ma instancabili | Cavalli islandesi al tramonto (© Jude Limage/Getty Images) | [![Piccoli ma instancabili](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg) |
