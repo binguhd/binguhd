@@ -1,6 +1,6 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-15 20:26:45 UTC
+> 最后更新：2026-12-16 11:01:54 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,57 +8,57 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-06-19 | Meer, Licht und Weite | Leuchtturm „La Rocchetta“, Piombino, Italien (© StevanZZ/Getty Images) | [![Meer, Licht und Weite](https://www.bing.com/th?id=OHR.IsolaElba_DE-DE0710166341_320x240.jpg)](https://www.bing.com/th?id=OHR.IsolaElba_DE-DE0710166341_UHD.jpg) |
-| 2026-09-22 | Willkommen in Hobbiton | Hobbit-Haus am Filmset von Hobbiton, Matamata, Neuseeland (© djr-photography/Shutterstock) | [![Willkommen in Hobbiton](https://www.bing.com/th?id=OHR.TolkienWeek_DE-DE1744424672_320x240.jpg)](https://www.bing.com/th?id=OHR.TolkienWeek_DE-DE1744424672_UHD.jpg) |
-| 2026-04-06 | Beständig durch die Zeit | Burg Hirosaki mit Kirschblüten, Hirosaki, Japan (© Glenn Waters/Getty Images) | [![Beständig durch die Zeit](https://www.bing.com/th?id=OHR.CastleBlossoms_DE-DE0573709826_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleBlossoms_DE-DE0573709826_UHD.jpg) |
+| 2026-06-20 | Unter vollen Segeln | Windjammerparade zur Kieler Woche in Kiel, Schleswig-Holstein (© Snapshot freddy/Shutterstock) | [![Unter vollen Segeln](https://www.bing.com/th?id=OHR.KielSailing_DE-DE0980571166_320x240.jpg)](https://www.bing.com/th?id=OHR.KielSailing_DE-DE0980571166_UHD.jpg) |
+| 2026-09-23 | Die goldene Jahreszeit | Herbstliche Espen nahe dem Guardsman Pass, Utah, USA (© Danita Delimont/Shutterstock) | [![Die goldene Jahreszeit](https://www.bing.com/th?id=OHR.FallAspens_DE-DE1894805045_320x240.jpg)](https://www.bing.com/th?id=OHR.FallAspens_DE-DE1894805045_UHD.jpg) |
+| 2026-04-07 | Biberkraft am Werk | Biber, Deutschland (© Andyworks/Getty Images) | [![Biberkraft am Werk](https://www.bing.com/th?id=OHR.BeaverPortrait_DE-DE0531168900_320x240.jpg)](https://www.bing.com/th?id=OHR.BeaverPortrait_DE-DE0531168900_UHD.jpg) |
 
 ## 🍁 [英语（加拿大）](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-22 | Spring's prickly patrol | European hedgehog, France (© Klein & Hubert/Nature Picture Library) | [![Spring's prickly patrol](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-CA4215490891_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringHedgehog_EN-CA4215490891_UHD.jpg) |
-| 2026-10-12 | Where autumn turns the wheel | Glade Creek Grist Mill, Babcock State Park, West Virginia, USA (© dszc/Getty Images) | [![Where autumn turns the wheel](https://www.bing.com/th?id=OHR.BabcockSP_EN-CA1944147188_320x240.jpg)](https://www.bing.com/th?id=OHR.BabcockSP_EN-CA1944147188_UHD.jpg) |
-| 2026-02-25 | The pulse beneath the pond | Water lilies at Grand Cenote, Tulum, Mexico (© Christian Vizl/Tandem Stills + Motion) | [![The pulse beneath the pond](https://www.bing.com/th?id=OHR.TulumLilies_EN-CA7828911818_320x240.jpg)](https://www.bing.com/th?id=OHR.TulumLilies_EN-CA7828911818_UHD.jpg) |
+| 2026-04-23 | The power of protest | Alam-Pedja Nature Reserve in Tartu County, Estonia (© Sven Zacek/Nature Picture Library) | [![The power of protest](https://www.bing.com/th?id=OHR.TartuEstonia_EN-CA4441646278_320x240.jpg)](https://www.bing.com/th?id=OHR.TartuEstonia_EN-CA4441646278_UHD.jpg) |
+| 2026-10-13 | Hearts filled with gratitude | Baker Lake near East Bolton, Quebec (© SEBASTIEN ST-JEAN/Contributor/Getty Images) | [![Hearts filled with gratitude](https://www.bing.com/th?id=OHR.HeartLakeTG_EN-CA2157233427_320x240.jpg)](https://www.bing.com/th?id=OHR.HeartLakeTG_EN-CA2157233427_UHD.jpg) |
+| 2026-02-26 | Ice, lit from within | Ice cave in the Mendenhall Glacier, Alaska, United States (© Designpics/Adobe Stock) | [![Ice, lit from within](https://www.bing.com/th?id=OHR.MendenhallCave_EN-CA7769892105_320x240.jpg)](https://www.bing.com/th?id=OHR.MendenhallCave_EN-CA7769892105_UHD.jpg) |
 
 ## 🌹 [英语（英国）](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-08-15 | The great balancing act | Hoodoos in Ah‑Shi‑Sle‑Pah Wilderness in San Juan County, New Mexico, United States (© Westend61/Getty Images) | [![The great balancing act](https://www.bing.com/th?id=OHR.ValleyDreams_EN-GB5755022749_320x240.jpg)](https://www.bing.com/th?id=OHR.ValleyDreams_EN-GB5755022749_UHD.jpg) |
-| 2026-01-24 | Feasting through frost | Sheep grazing in snow, Iceland (© Christophe Lehenaff/Getty Images) | [![Feasting through frost](https://www.bing.com/th?id=OHR.IcelandSheep_EN-GB3300540353_320x240.jpg)](https://www.bing.com/th?id=OHR.IcelandSheep_EN-GB3300540353_UHD.jpg) |
-| 2026-08-24 | Crossing into history | Brooklyn Bridge, New York City, United States (© shayes17/Getty Images) | [![Crossing into history](https://www.bing.com/th?id=OHR.BKBridge_EN-GB1324235273_320x240.jpg)](https://www.bing.com/th?id=OHR.BKBridge_EN-GB1324235273_UHD.jpg) |
+| 2026-08-16 | Where swans started a legend | Ruins of Ross Errilly Friary, County Galway, Ireland (© Maria Janus/Shutterstock) | [![Where swans started a legend](https://www.bing.com/th?id=OHR.RossErrillyRuins_EN-GB5823104227_320x240.jpg)](https://www.bing.com/th?id=OHR.RossErrillyRuins_EN-GB5823104227_UHD.jpg) |
+| 2026-01-25 | A window seat to wildlife | Red kite in snow (© Carl Mckie/500px/Getty Images) | [![A window seat to wildlife](https://www.bing.com/th?id=OHR.BigGardenBirdwatch2026_EN-GB3790300139_320x240.jpg)](https://www.bing.com/th?id=OHR.BigGardenBirdwatch2026_EN-GB3790300139_UHD.jpg) |
+| 2026-08-25 | Reading between the waves | Aerial view of surfers, Santa Catarina, Brazil (© Wonderful Nature/Shutterstock) | [![Reading between the waves](https://www.bing.com/th?id=OHR.SantaCatarina_EN-GB1458336075_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatarina_EN-GB1458336075_UHD.jpg) |
 
 ## 🦁 [英语（印度）](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-26 | Bloom boom | Pink apple blossoms, Avila Beach, California, United States (© Mimi Ditchie Photography/Getty Images) | [![Bloom boom](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-IN2309236905_320x240.jpg)](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-IN2309236905_UHD.jpg) |
-| 2026-05-11 | Underwater architecture | Great Barrier Reef from above, Queensland, Australia (© Francesco Riccardo Iacomino/Getty Images) | [![Underwater architecture](https://www.bing.com/th?id=OHR.QueenslandReef_EN-IN6010161885_320x240.jpg)](https://www.bing.com/th?id=OHR.QueenslandReef_EN-IN6010161885_UHD.jpg) |
-| 2026-09-30 | A face you don't forget | Male bearded reedling, Norfolk, England (© Andrew Sproule/Shutterstock) | [![A face you don't forget](https://www.bing.com/th?id=OHR.BeardReedling_EN-IN8949803206_320x240.jpg)](https://www.bing.com/th?id=OHR.BeardReedling_EN-IN8949803206_UHD.jpg) |
+| 2026-04-27 | Glass with class | The glass dome of Galleria Vittorio Emanuele II, Milan, Italy (© PhillipMinnis/Getty Images) | [![Glass with class](https://www.bing.com/th?id=OHR.MilanGalleria_EN-IN2538393019_320x240.jpg)](https://www.bing.com/th?id=OHR.MilanGalleria_EN-IN2538393019_UHD.jpg) |
+| 2026-05-12 | Flap, dive, survive | Atlantic puffins, Wales (© FLPA/Alamy) | [![Flap, dive, survive](https://www.bing.com/th?id=OHR.Fratercula_EN-IN6270767271_320x240.jpg)](https://www.bing.com/th?id=OHR.Fratercula_EN-IN6270767271_UHD.jpg) |
+| 2026-10-01 | Carved from two points of view | View into the sky from Nathmal Ki Haveli courtyard, Jaisalmer, Rajasthan (© Emad Aljumah/Moment/Getty Images) | [![Carved from two points of view](https://www.bing.com/th?id=OHR.NathmaljiHaveli2026_EN-IN9027003376_320x240.jpg)](https://www.bing.com/th?id=OHR.NathmaljiHaveli2026_EN-IN9027003376_UHD.jpg) |
 
 ## 🗽 [英语（美国）](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-10-09 | Now you 'sea' me... | Octopus in defensive posture, Mayotte, Indian Ocean (© Gabriel Barathieu/Minden Pictures) | [![Now you 'sea' me...](https://www.bing.com/th?id=OHR.MayotteOctopus_EN-US5694987016_320x240.jpg)](https://www.bing.com/th?id=OHR.MayotteOctopus_EN-US5694987016_UHD.jpg) |
-| 2026-03-13 | Wings in rehearsal | Juvenile sunbittern displaying at nest, Ecuador (© Andy Rouse/naturepl.com) | [![Wings in rehearsal](https://www.bing.com/th?id=OHR.SunbitternEcuador_EN-US7059069378_320x240.jpg)](https://www.bing.com/th?id=OHR.SunbitternEcuador_EN-US7059069378_UHD.jpg) |
-| 2026-03-22 | Where roots run wild | Letea Forest, Danube Delta, Romania (© Wild Wonders of Europe/Widstrand/Nature Picture Library) | [![Where roots run wild](https://www.bing.com/th?id=OHR.LeteaForest_EN-US5404369914_320x240.jpg)](https://www.bing.com/th?id=OHR.LeteaForest_EN-US5404369914_UHD.jpg) |
+| 2026-10-10 | Corsica's rocky outposts | View of the Sanguinaires Islands from Corsica, France (© Francesco Riccardo Iacomino/Getty Images) | [![Corsica's rocky outposts](https://www.bing.com/th?id=OHR.IlesSanguinaires_EN-US5801644173_320x240.jpg)](https://www.bing.com/th?id=OHR.IlesSanguinaires_EN-US5801644173_UHD.jpg) |
+| 2026-03-14 | A quiet masterpiece in stone | Vaults of the Church of Notre Dame de Bon-Port, Les Sables-d'Olonne, France (© Helmut Meyer zur Capellen/Alamy) | [![A quiet masterpiece in stone](https://www.bing.com/th?id=OHR.VendeeVaults_EN-US7120114878_320x240.jpg)](https://www.bing.com/th?id=OHR.VendeeVaults_EN-US7120114878_UHD.jpg) |
+| 2026-03-23 | When water draws the line | Lake Tanganyika, Africa (© BEST-BACKGROUNDS/NASA/Shutterstock) | [![When water draws the line](https://www.bing.com/th?id=OHR.TanganyikaWater_EN-US5685685365_320x240.jpg)](https://www.bing.com/th?id=OHR.TanganyikaWater_EN-US5685685365_UHD.jpg) |
 
 ## 🐓 [法语（法国）](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-08-19 | Un chemin entre les vagues | Whytecliff Park, West Vancouver, Colombie-Britannique, Canada (© Aolin Chen/Getty Images) | [![Un chemin entre les vagues](https://www.bing.com/th?id=OHR.WhyteCliffP_FR-FR1858775924_320x240.jpg)](https://www.bing.com/th?id=OHR.WhyteCliffP_FR-FR1858775924_UHD.jpg) |
-| 2026-01-21 | Une touche de caramel dans la neige | Écureuil roux d’Eurasie (© Galina Jacyna/Getty Images) | [![Une touche de caramel dans la neige](https://www.bing.com/th?id=OHR.BerrySquirrel_FR-FR1330095052_320x240.jpg)](https://www.bing.com/th?id=OHR.BerrySquirrel_FR-FR1330095052_UHD.jpg) |
-| 2026-03-08 | Un plongeur habile | Jeune cormoran (© GiovanniCaruso/GettyImages) | [![Un plongeur habile](https://www.bing.com/th?id=OHR.BirdCormorant_FR-FR1361604516_320x240.jpg)](https://www.bing.com/th?id=OHR.BirdCormorant_FR-FR1361604516_UHD.jpg) |
+| 2026-08-20 | Les voix du canal | Une orque à la surface du canal de Lynn, près des montagnes Chilkat, Alaska, États-Unis (© John Hyde/Alamy) | [![Les voix du canal](https://www.bing.com/th?id=OHR.LynnCanalOrca_FR-FR3710534707_320x240.jpg)](https://www.bing.com/th?id=OHR.LynnCanalOrca_FR-FR3710534707_UHD.jpg) |
+| 2026-01-22 | Bohème et thermale | Karlovy Vary, Bohême, Tchéquie (© Henryk Sadura/Getty Images) | [![Bohème et thermale](https://www.bing.com/th?id=OHR.KarlovyVary_FR-FR4051423733_320x240.jpg)](https://www.bing.com/th?id=OHR.KarlovyVary_FR-FR4051423733_UHD.jpg) |
+| 2026-03-09 | Une petite sieste et ça repart ! | Phoque gris endormi sur la plage, Îles Orcades, Écosse (© Andrew Mason/Minden Pictures) | [![Une petite sieste et ça repart !](https://www.bing.com/th?id=OHR.NappingSeal_FR-FR1712539976_320x240.jpg)](https://www.bing.com/th?id=OHR.NappingSeal_FR-FR1712539976_UHD.jpg) |
 
 ## ⭐ [意大利语（意大利）](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-09-23 | I colori della stagione | Chiesa in Val di Funes, Trentino-Alto Adige, Dolomiti, Italia (© DieterMeyrl/Getty Images) | [![I colori della stagione](https://www.bing.com/th?id=OHR.AutumnTrentino_IT-IT8118999546_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnTrentino_IT-IT8118999546_UHD.jpg) |
+| 2026-09-24 | Cenere incontra splash | Vista aerea della spiaggia di lava nera, El Golfo, Lanzarote, Isole Canarie, Spagna (© Westend61/Adobe Stock) | [![Cenere incontra splash](https://www.bing.com/th?id=OHR.ElGolfo_IT-IT8270823745_320x240.jpg)](https://www.bing.com/th?id=OHR.ElGolfo_IT-IT8270823745_UHD.jpg) |
+| 2026-04-25 | Vite al limite | Pinguini, Isole Galápagos, Ecuador (© Henley Spiers/Nature Picture Library) | [![Vite al limite](https://www.bing.com/th?id=OHR.GalapagosPenguins_IT-IT3075883886_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosPenguins_IT-IT3075883886_UHD.jpg) |
 | 2026-04-24 | Naturalismo mitologico | Pini nel parco nazionale delle Everglades, Florida, USA (© Mary Liz Austin/Alamy) | [![Naturalismo mitologico](https://www.bing.com/th?id=OHR.SlashPine_IT-IT3134964767_320x240.jpg)](https://www.bing.com/th?id=OHR.SlashPine_IT-IT3134964767_UHD.jpg) |
-| 2026-04-23 | Un cottage, mille storie | Cottage di Anne Hathaway, Stratford-upon-Avon, Inghilterra (© David Steele/Shutterstock) | [![Un cottage, mille storie](https://www.bing.com/th?id=OHR.HathawayCottage_IT-IT3206612879_320x240.jpg)](https://www.bing.com/th?id=OHR.HathawayCottage_IT-IT3206612879_UHD.jpg) |
 
 ## 🌸 [日语（日本）](bing-UHD-ja-JP-2026.md)
 

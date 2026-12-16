@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-12-15 20:26:45 UTC
+> Last updated：2026-12-16 11:01:54 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,57 +8,57 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-08-15 | Im goldenen Licht der Ostsee | Sonnenaufgang an der Seebrücke Sellin, Rügen, Mecklenburg-Vorpommern (© bluejayphoto/Getty Images) | [![Im goldenen Licht der Ostsee](https://www.bing.com/th?id=OHR.SellinSunrise_DE-DE6501539287_320x240.jpg)](https://www.bing.com/th?id=OHR.SellinSunrise_DE-DE6501539287_UHD.jpg) |
-| 2026-10-18 | 75 und voller Leben | Dolbadarn Castle, Llanberis, Eryri-Nationalpark (Snowdonia), Wales (© joe daniel price/Getty Images) | [![75 und voller Leben](https://www.bing.com/th?id=OHR.DolbadarnWales_DE-DE0565954250_320x240.jpg)](https://www.bing.com/th?id=OHR.DolbadarnWales_DE-DE0565954250_UHD.jpg) |
-| 2026-07-11 | Wo die Bretagne auf die Gezeiten trifft | Hafen von Saint-Goustan, Auray, Bretagne, Frankreich (© Rolf E. Staerk/Shutterstock) | [![Wo die Bretagne auf die Gezeiten trifft](https://www.bing.com/th?id=OHR.AurayBrittany_DE-DE3196003934_320x240.jpg)](https://www.bing.com/th?id=OHR.AurayBrittany_DE-DE3196003934_UHD.jpg) |
+| 2026-08-16 | Wo eine Legende mit Schwänen begann | Ruinen des Klosters Ross Errilly, Grafschaft Galway, Irland (© Maria Janus/Shutterstock) | [![Wo eine Legende mit Schwänen begann](https://www.bing.com/th?id=OHR.RossErrillyRuins_DE-DE7983217751_320x240.jpg)](https://www.bing.com/th?id=OHR.RossErrillyRuins_DE-DE7983217751_UHD.jpg) |
+| 2026-10-19 | Die Straße, die übers Wasser führt | Canal Grande in Venedig, Italien (© Juan Romero/Cavan Images) | [![Die Straße, die übers Wasser führt](https://www.bing.com/th?id=OHR.VeniceSunrise_DE-DE1204445748_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceSunrise_DE-DE1204445748_UHD.jpg) |
+| 2026-07-12 | Maine von seiner wilden Seite | Katahdin Woods and Waters National Monument in Maine, USA (© Cavan Images/Offset/Shutterstock) | [![Maine von seiner wilden Seite](https://www.bing.com/th?id=OHR.KatahdinWWNM_DE-DE4221964213_320x240.jpg)](https://www.bing.com/th?id=OHR.KatahdinWWNM_DE-DE4221964213_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-20 | Wings at rest | Barn swallows of different subspecies resting together (© Oscar Dominguez/Tandem Stills + Motion) | [![Wings at rest](https://www.bing.com/th?id=OHR.HirundoRustica_EN-CA9613012856_320x240.jpg)](https://www.bing.com/th?id=OHR.HirundoRustica_EN-CA9613012856_UHD.jpg) |
-| 2026-03-20 | Spike your curiosity | Short-beaked echidna, Adelaide Hills, Australia (© Etienne Littlefair/naturepl.com) | [![Spike your curiosity](https://www.bing.com/th?id=OHR.EchidnaAustralia_EN-CA1280925480_320x240.jpg)](https://www.bing.com/th?id=OHR.EchidnaAustralia_EN-CA1280925480_UHD.jpg) |
-| 2026-04-30 | History anchored in stone | Belém Tower on the bank of the Tagus River, Lisbon, Portugal (© f9photos/Getty Images) | [![History anchored in stone](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-CA6523750356_320x240.jpg)](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-CA6523750356_UHD.jpg) |
+| 2026-07-21 | The lunar perspective | Moon and Earth captured by the Artemis II crew (© NASA) | [![The lunar perspective](https://www.bing.com/th?id=OHR.Artemis_EN-CA9898142366_320x240.jpg)](https://www.bing.com/th?id=OHR.Artemis_EN-CA9898142366_UHD.jpg) |
+| 2026-03-21 | The quiet bloom of change | Snowdrops in spring (© klagyivik/Getty Images) | [![The quiet bloom of change](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-CA7724863293_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-CA7724863293_UHD.jpg) |
+| 2026-05-01 | Tulips run the show | Grape hyacinths and tulips, Keukenhof Gardens, Lisse, Netherlands (© Martin Ruegner/Getty Images) | [![Tulips run the show](https://www.bing.com/th?id=OHR.DutchTulips_EN-CA7547956552_320x240.jpg)](https://www.bing.com/th?id=OHR.DutchTulips_EN-CA7547956552_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-28 | Spectacles in the wild | Spectacled bear resting in tree, Ecuador (© Andy Rouse/Nature Picture Library) | [![Spectacles in the wild](https://www.bing.com/th?id=OHR.AndeanBear_EN-GB6464683386_320x240.jpg)](https://www.bing.com/th?id=OHR.AndeanBear_EN-GB6464683386_UHD.jpg) |
-| 2026-03-21 | The quiet bloom of change | Snowdrops in spring (© klagyivik/Getty Images) | [![The quiet bloom of change](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-GB6031515717_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-GB6031515717_UHD.jpg) |
-| 2026-09-07 | Where history flows along the canal | Old Town Hall, Bamberg, Germany (© SCStock/Getty Images) | [![Where history flows along the canal](https://www.bing.com/th?id=OHR.BambergTownhall_EN-GB6012686407_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_EN-GB6012686407_UHD.jpg) |
+| 2026-04-29 | History anchored in stone | Belém Tower on the bank of the Tagus River, Lisbon, Portugal (© f9photos/Getty Images) | [![History anchored in stone](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-GB6963805322_320x240.jpg)](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-GB6963805322_UHD.jpg) |
+| 2026-03-22 | Where roots run wild | Letea Forest, Danube Delta, Romania (© Wild Wonders of Europe/Widstrand/Nature Picture Library) | [![Where roots run wild](https://www.bing.com/th?id=OHR.LeteaForest_EN-GB4037759034_320x240.jpg)](https://www.bing.com/th?id=OHR.LeteaForest_EN-GB4037759034_UHD.jpg) |
+| 2026-09-08 | Fields of gold | Beech tree in a cereal field, East Meon, South Downs National Park, Hampshire, England (© Guy Edwardes/Minden Pictures) | [![Fields of gold](https://www.bing.com/th?id=OHR.BeechEngland_EN-GB6264734535_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_EN-GB6264734535_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-01-15 | Tiny village, big views | The fishing village of Reine, Norway (© Roberto Moiola/Cavan Images/SuperStock) | [![Tiny village, big views](https://www.bing.com/th?id=OHR.ReineSunrise_EN-IN9555405750_320x240.jpg)](https://www.bing.com/th?id=OHR.ReineSunrise_EN-IN9555405750_UHD.jpg) |
-| 2026-01-04 | A royal view | Kings Mountain, Chugach Mountains, Alaska, United States (© Chris Moore - Exploring Light Photography/TANDEM Stills + Motion) | [![A royal view](https://www.bing.com/th?id=OHR.KingMountain_EN-IN1538941339_320x240.jpg)](https://www.bing.com/th?id=OHR.KingMountain_EN-IN1538941339_UHD.jpg) |
-| 2026-09-08 | Fields of gold | Beech tree in a cereal field, East Meon, South Downs National Park, Hampshire, England (© Guy Edwardes/Minden Pictures) | [![Fields of gold](https://www.bing.com/th?id=OHR.BeechEngland_EN-IN6965523030_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_EN-IN6965523030_UHD.jpg) |
+| 2026-01-16 | Eye see you | Leopard at Etosha National Park, Namibia (© Norbert Achtelik/Cavan Images) | [![Eye see you](https://www.bing.com/th?id=OHR.EtoshaLeopard_EN-IN9874770632_320x240.jpg)](https://www.bing.com/th?id=OHR.EtoshaLeopard_EN-IN9874770632_UHD.jpg) |
+| 2026-01-05 | Herd on high alert | A herd of impalas, Londolozi Game Reserve, South Africa (© Mint Images/Getty Images) | [![Herd on high alert](https://www.bing.com/th?id=OHR.ImpalaRooibok_EN-IN2071803879_320x240.jpg)](https://www.bing.com/th?id=OHR.ImpalaRooibok_EN-IN2071803879_UHD.jpg) |
+| 2026-09-09 | Life on India's west coast | Gabit Keni Beach near Ankola, Karnataka (© Amith Nag Photography/Getty Images) | [![Life on India's west coast](https://www.bing.com/th?id=OHR.GabitKeni_EN-IN7043546490_320x240.jpg)](https://www.bing.com/th?id=OHR.GabitKeni_EN-IN7043546490_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-11 | The land of moving shorelines | Aerial view of land and ocean, Victoria, Australia (© Nearmap/Getty Images) | [![The land of moving shorelines](https://www.bing.com/th?id=OHR.VictoriaBeach_EN-US7607379912_320x240.jpg)](https://www.bing.com/th?id=OHR.VictoriaBeach_EN-US7607379912_UHD.jpg) |
-| 2026-03-15 | An ancient angle on Pi | Lanyon Quoit, a Neolithic dolmen in Cornwall, England (© Helen Hotson/Alamy) | [![An ancient angle on Pi](https://www.bing.com/th?id=OHR.CornwallDolmen_EN-US7192709883_320x240.jpg)](https://www.bing.com/th?id=OHR.CornwallDolmen_EN-US7192709883_UHD.jpg) |
-| 2026-11-05 | Paddling a painted forest | People rowing among colorful bald cypress, Xuancheng, Anhui, China (© Jackal Pan/Getty Images) | [![Paddling a painted forest](https://www.bing.com/th?id=OHR.AutumnChina_EN-US0467722422_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnChina_EN-US0467722422_UHD.jpg) |
+| 2026-07-12 | Where Brittany meets the tide | Port de Saint-Goustan, Auray, Brittany, France (© Rolf E. Staerk/Shutterstock) | [![Where Brittany meets the tide](https://www.bing.com/th?id=OHR.AurayBrittany_EN-US7890619884_320x240.jpg)](https://www.bing.com/th?id=OHR.AurayBrittany_EN-US7890619884_UHD.jpg) |
+| 2026-03-16 | Passing through, making waves | Pacific Rim National Park Reserve, Vancouver Island, Canada (© EmilyNorton/Getty Images) | [![Passing through, making waves](https://www.bing.com/th?id=OHR.PacificRimNP_EN-US7242831009_320x240.jpg)](https://www.bing.com/th?id=OHR.PacificRimNP_EN-US7242831009_UHD.jpg) |
+| 2026-11-06 | One step closer to the summit | Wooden stile at a stone wall, Black Crag, Lake District, England (© Alex Treadway/Getty Images) | [![One step closer to the summit](https://www.bing.com/th?id=OHR.StileCrossing_EN-US9052435517_320x240.jpg)](https://www.bing.com/th?id=OHR.StileCrossing_EN-US9052435517_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-10-21 | Vol au-dessus de la rivière | Le pont Nguyen Hoang sur la rivière des Parfums, Hué, Vietnam (© VU PHAM VAN/Getty Images) | [![Vol au-dessus de la rivière](https://www.bing.com/th?id=OHR.VietnamBridge_FR-FR7991423921_320x240.jpg)](https://www.bing.com/th?id=OHR.VietnamBridge_FR-FR7991423921_UHD.jpg) |
-| 2026-08-09 | Quand architecture et identité vont de pair | Centre culturel Tjibaou, Nouvelle-Calédonie (© Fabien Astre/Alamy) | [![Quand architecture et identité vont de pair](https://www.bing.com/th?id=OHR.JMTjibaou_FR-FR6204350565_320x240.jpg)](https://www.bing.com/th?id=OHR.JMTjibaou_FR-FR6204350565_UHD.jpg) |
-| 2026-10-26 | Le son de l’automne | Une cascade en Automne près de Sitovo, Oblast de Plovdiv, Bulgarie (© Nadya85/Getty Images) | [![Le son de l’automne](https://www.bing.com/th?id=OHR.SitovoWaterfall_FR-FR3730397148_320x240.jpg)](https://www.bing.com/th?id=OHR.SitovoWaterfall_FR-FR3730397148_UHD.jpg) |
+| 2026-10-22 | Eaux paisibles, teintes flamboyantes | Le parc national de Naejangsan en automne, Corée du Sud (© Twenty47studio/Getty Images) | [![Eaux paisibles, teintes flamboyantes](https://www.bing.com/th?id=OHR.NaejangsanNP_FR-FR8219456677_320x240.jpg)](https://www.bing.com/th?id=OHR.NaejangsanNP_FR-FR8219456677_UHD.jpg) |
+| 2026-08-10 | Un point de rencontre aride | Parc national Joshua Tree, Californie, États-Unis (© JJ Landscapes/Getty Images) | [![Un point de rencontre aride](https://www.bing.com/th?id=OHR.SandPath_FR-FR7702357138_320x240.jpg)](https://www.bing.com/th?id=OHR.SandPath_FR-FR7702357138_UHD.jpg) |
+| 2026-10-27 | Le reflet doré de la nature | Un bosquet de cyprès des étangs aux couleurs automnales, Géorgie, États-Unis (© Chris Moore/Getty Images) | [![Le reflet doré de la nature](https://www.bing.com/th?id=OHR.PondCypress_FR-FR3578297716_320x240.jpg)](https://www.bing.com/th?id=OHR.PondCypress_FR-FR3578297716_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-11-05 | Un passo alla volta | Una scaletta appoggiata ad un muro di pietra, Black Crag, Lake District, Inghilterra (© Alex Treadway/Getty Images) | [![Un passo alla volta](https://www.bing.com/th?id=OHR.StileCrossing_IT-IT7249235484_320x240.jpg)](https://www.bing.com/th?id=OHR.StileCrossing_IT-IT7249235484_UHD.jpg) |
-| 2026-08-03 | Un porto di colori | Barche colorate nel porto di Marsaxlokk, Malta (© Klubovy/Getty Images) | [![Un porto di colori](https://www.bing.com/th?id=OHR.BoatsMalta_IT-IT9782215973_320x240.jpg)](https://www.bing.com/th?id=OHR.BoatsMalta_IT-IT9782215973_UHD.jpg) |
-| 2026-08-13 | Esprimere un desiderio! | Meteore delle Perseidi sopra l'Osservatorio del Teide, Tenerife, Spagna (© Westend61/Getty Images) | [![Esprimere un desiderio!](https://www.bing.com/th?id=OHR.PerseidasTenerife_IT-IT4575150144_320x240.jpg)](https://www.bing.com/th?id=OHR.PerseidasTenerife_IT-IT4575150144_UHD.jpg) |
+| 2026-11-06 | Un tunnel verde nel cuore di Maui | Foresta di Bambù, Pīpīwai Trail, Haleakalā National Park, Maui, Hawaii, USA (© MNStudio/Getty Images) | [![Un tunnel verde nel cuore di Maui](https://www.bing.com/th?id=OHR.PipiwaiTrail_IT-IT5147973458_320x240.jpg)](https://www.bing.com/th?id=OHR.PipiwaiTrail_IT-IT5147973458_UHD.jpg) |
+| 2026-08-04 | Una rotazione di 270° | La civetta delle tane, Cape Coral, Florida, USA (© mlorenzphotography/Getty Images) | [![Una rotazione di 270°](https://www.bing.com/th?id=OHR.AdorableOwlet_IT-IT9869422851_320x240.jpg)](https://www.bing.com/th?id=OHR.AdorableOwlet_IT-IT9869422851_UHD.jpg) |
+| 2026-08-14 | Progettato per gli animali | Veduta aerea di un passaggio faunistico vicino a Zakrzów, Polonia (© bbsferrari/Getty Images) | [![Progettato per gli animali](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_IT-IT3470939727_320x240.jpg)](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_IT-IT3470939727_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 

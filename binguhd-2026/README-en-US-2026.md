@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated：2026-12-15 20:26:45 UTC
+> Last updated：2026-12-16 11:01:54 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,57 +8,57 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-02-25 | Wenn das Eis leuchtet | Eishöhle im Mendenhall‑Gletscher, Alaska, USA (© Designpics/Adobe Stock) | [![Wenn das Eis leuchtet](https://www.bing.com/th?id=OHR.MendenhallCave_DE-DE4105330129_320x240.jpg)](https://www.bing.com/th?id=OHR.MendenhallCave_DE-DE4105330129_UHD.jpg) |
-| 2026-06-26 | Die Stadt im Fluss der Zeit | Themse, London, England (© Daniel Lange/Getty Images) | [![Die Stadt im Fluss der Zeit](https://www.bing.com/th?id=OHR.ThamesSummer_DE-DE5848189110_320x240.jpg)](https://www.bing.com/th?id=OHR.ThamesSummer_DE-DE5848189110_UHD.jpg) |
-| 2026-04-02 | Muster des Frühlings | Wildblumenblüte, Central Valley, Kalifornien, USA (© Jeff Lewis/Tandem Stills + Motion) | [![Muster des Frühlings](https://www.bing.com/th?id=OHR.WildflowerValley_DE-DE5324757091_320x240.jpg)](https://www.bing.com/th?id=OHR.WildflowerValley_DE-DE5324757091_UHD.jpg) |
+| 2026-02-26 | Wo der Tag erwacht | Sonnenaufgang auf dem Brocken, Nationalpark Harz, Sachsen‑Anhalt (© imageBROKER/AVTG/Getty Images) | [![Wo der Tag erwacht](https://www.bing.com/th?id=OHR.BrockenSunrise_DE-DE4032299807_320x240.jpg)](https://www.bing.com/th?id=OHR.BrockenSunrise_DE-DE4032299807_UHD.jpg) |
+| 2026-06-27 | Rot‑weiß am Horizont | Leuchtturm Westerheversand, Nordsee, Schleswig-Holstein (© bluejayphoto/Getty Images) | [![Rot‑weiß am Horizont](https://www.bing.com/th?id=OHR.Westerheversand_DE-DE9270031466_320x240.jpg)](https://www.bing.com/th?id=OHR.Westerheversand_DE-DE9270031466_UHD.jpg) |
+| 2026-04-03 | Eine Brücke mit Charakter | Armbrug‑Brücke, Amsterdam, Niederlande (© Alexander Spatari/Getty Images) | [![Eine Brücke mit Charakter](https://www.bing.com/th?id=OHR.ArmbrugBridge_DE-DE4018943683_320x240.jpg)](https://www.bing.com/th?id=OHR.ArmbrugBridge_DE-DE4018943683_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-10-09 | Now you 'sea' me... | Octopus in defensive posture, Mayotte, Indian Ocean (© Gabriel Barathieu/Minden Pictures) | [![Now you 'sea' me...](https://www.bing.com/th?id=OHR.MayotteOctopus_EN-CA1051460797_320x240.jpg)](https://www.bing.com/th?id=OHR.MayotteOctopus_EN-CA1051460797_UHD.jpg) |
-| 2026-02-13 | Evolution in focus | Blue-footed booby, Galápagos Islands, Ecuador (© Karine Aigner/TANDEM Stills + Motion) | [![Evolution in focus](https://www.bing.com/th?id=OHR.DarwinBooby_EN-CA8905313156_320x240.jpg)](https://www.bing.com/th?id=OHR.DarwinBooby_EN-CA8905313156_UHD.jpg) |
-| 2026-07-06 | Sea of purple | Lavender rows, Plateau de Valensole, Provence, France (© Robert Harding/Shutterstock) | [![Sea of purple](https://www.bing.com/th?id=OHR.LavenderRows_EN-CA8245005019_320x240.jpg)](https://www.bing.com/th?id=OHR.LavenderRows_EN-CA8245005019_UHD.jpg) |
+| 2026-10-10 | Corsica's rocky outposts | View of the Sanguinaires Islands from Corsica, France (© Francesco Riccardo Iacomino/Getty Images) | [![Corsica's rocky outposts](https://www.bing.com/th?id=OHR.IlesSanguinaires_EN-CA1335462039_320x240.jpg)](https://www.bing.com/th?id=OHR.IlesSanguinaires_EN-CA1335462039_UHD.jpg) |
+| 2026-02-14 | Built to bring closer | Third Thai-Lao Friendship Bridge connecting Laos and Thailand (© chaiyut samsuk/Getty Images) | [![Built to bring closer](https://www.bing.com/th?id=OHR.FriendshipBridge_EN-CA9180302051_320x240.jpg)](https://www.bing.com/th?id=OHR.FriendshipBridge_EN-CA9180302051_UHD.jpg) |
+| 2026-07-07 | A city written in centuries | Syracuse at sunset, Sicily, Italy (© Balate Dorin/Getty Images) | [![A city written in centuries](https://www.bing.com/th?id=OHR.SyracuseItaly_EN-CA4724586582_320x240.jpg)](https://www.bing.com/th?id=OHR.SyracuseItaly_EN-CA4724586582_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-16 | Songs beneath the waves | Humpback whales, Monterey Bay, California, United States (© Kiliii Fish/Cavan Images) | [![Songs beneath the waves](https://www.bing.com/th?id=OHR.MontereyHumpbacks_EN-GB9754437276_320x240.jpg)](https://www.bing.com/th?id=OHR.MontereyHumpbacks_EN-GB9754437276_UHD.jpg) |
-| 2026-02-18 | Fifteen days of light | Red lanterns celebrating Chinese New Year (© Gins Wang/Getty Images) | [![Fifteen days of light](https://www.bing.com/th?id=OHR.NewYearLantern_EN-GB0911837862_320x240.jpg)](https://www.bing.com/th?id=OHR.NewYearLantern_EN-GB0911837862_UHD.jpg) |
-| 2026-02-13 | Evolution in focus | Blue-footed booby, Galápagos Islands, Ecuador (© Karine Aigner/TANDEM Stills + Motion) | [![Evolution in focus](https://www.bing.com/th?id=OHR.DarwinBooby_EN-GB7767254645_320x240.jpg)](https://www.bing.com/th?id=OHR.DarwinBooby_EN-GB7767254645_UHD.jpg) |
+| 2026-02-17 | York goes Norse (again) | York, England (© CHUNYIP WONG/iStock/Getty Images) | [![York goes Norse (again)](https://www.bing.com/th?id=OHR.JorvikVikingFestival2026_EN-GB0705464256_320x240.jpg)](https://www.bing.com/th?id=OHR.JorvikVikingFestival2026_EN-GB0705464256_UHD.jpg) |
+| 2026-02-19 | Born to stay wild | Przewalski's horses (© Nemyrivskyi Viacheslav/Getty Images) | [![Born to stay wild](https://www.bing.com/th?id=OHR.PrzewalskisHorse_EN-GB1150597463_320x240.jpg)](https://www.bing.com/th?id=OHR.PrzewalskisHorse_EN-GB1150597463_UHD.jpg) |
+| 2026-02-14 | Built to bring closer | Third Thai-Lao Friendship Bridge connecting Laos and Thailand (© chaiyut samsuk/Getty Images) | [![Built to bring closer](https://www.bing.com/th?id=OHR.FriendshipBridge_EN-GB8080277679_320x240.jpg)](https://www.bing.com/th?id=OHR.FriendshipBridge_EN-GB8080277679_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-03-08 | Geometry of glory | Akbar's tomb, Agra, Uttar Pradesh (© zeelichsheng/Shutterstock) | [![Geometry of glory](https://www.bing.com/th?id=OHR.AkbarAgra_EN-IN0901638109_320x240.jpg)](https://www.bing.com/th?id=OHR.AkbarAgra_EN-IN0901638109_UHD.jpg) |
-| 2026-03-23 | Guided by the weather | Lightning storm over saguaro cacti, Sonoran Desert, Arizona, United States (© Jack Dykinga/Nature Picture Library) | [![Guided by the weather](https://www.bing.com/th?id=OHR.SonoranStorm_EN-IN3104134842_320x240.jpg)](https://www.bing.com/th?id=OHR.SonoranStorm_EN-IN3104134842_UHD.jpg) |
-| 2026-03-20 | The quiet bloom of change | Snowdrops in spring (© klagyivik/Getty Images) | [![The quiet bloom of change](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-IN2545319285_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringSnowdrops_EN-IN2545319285_UHD.jpg) |
+| 2026-03-09 | A perfectly timed nap | Grey seal sleeping on the beach, Orkney Islands, Scotland (© Andrew Mason/Minden Pictures) | [![A perfectly timed nap](https://www.bing.com/th?id=OHR.NappingSeal_EN-IN2066436514_320x240.jpg)](https://www.bing.com/th?id=OHR.NappingSeal_EN-IN2066436514_UHD.jpg) |
+| 2026-03-24 | The shape of spring | Cherry blossoms at East Lake Cherry Blossom Park, Wuhan, China (© Zhang Qiao/VCG/Getty Images) | [![The shape of spring](https://www.bing.com/th?id=OHR.WuhanCherryBlossom_EN-IN3328860574_320x240.jpg)](https://www.bing.com/th?id=OHR.WuhanCherryBlossom_EN-IN3328860574_UHD.jpg) |
+| 2026-03-21 | Where roots run wild | Letea Forest, Danube Delta, Romania (© Wild Wonders of Europe/Widstrand/Nature Picture Library) | [![Where roots run wild](https://www.bing.com/th?id=OHR.LeteaForest_EN-IN2727337236_320x240.jpg)](https://www.bing.com/th?id=OHR.LeteaForest_EN-IN2727337236_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-25 | Ash meets splash | Aerial view of black lava beach, El Golfo, Lanzarote, Canary Islands, Spain (© Westend61/Adobe Stock) | [![Ash meets splash](https://www.bing.com/th?id=OHR.ElGolfo_EN-US9261454857_320x240.jpg)](https://www.bing.com/th?id=OHR.ElGolfo_EN-US9261454857_UHD.jpg) |
-| 2026-04-20 | Stories start here | Books in the children's section of The New York Public Library, New York (© Ken Welsh/Alamy) | [![Stories start here](https://www.bing.com/th?id=OHR.LibraryWeek_EN-US0888768835_320x240.jpg)](https://www.bing.com/th?id=OHR.LibraryWeek_EN-US0888768835_UHD.jpg) |
-| 2026-06-19 | A rock-solid marvel | Aerial view of the ruins of Sacsayhuamán, Cusco, Peru (© Creative-Family/Getty Images Plus) | [![A rock-solid marvel](https://www.bing.com/th?id=OHR.Saqsaywaman_EN-US6250260694_320x240.jpg)](https://www.bing.com/th?id=OHR.Saqsaywaman_EN-US6250260694_UHD.jpg) |
+| 2026-09-26 | When the moon joins the party | Chinese lanterns for Mid-Autumn Festival celebration (© LeeYiuTung/Getty Images) | [![When the moon joins the party](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_320x240.jpg)](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_UHD.jpg) |
+| 2026-04-21 | The adventure doesn't end at sundown | Sunset in Canyonlands National Park, Moab, Utah (© Jason Hatfield/Tandem Stills + Motion) | [![The adventure doesn't end at sundown](https://www.bing.com/th?id=OHR.SunsetKiva_EN-US1031978429_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetKiva_EN-US1031978429_UHD.jpg) |
+| 2026-06-20 | A story rising in bronze | National Museum of African American History and Culture, Washington, DC (© Walter Bibikow/Alamy) | [![A story rising in bronze](https://www.bing.com/th?id=OHR.JuneteenthNMAAHC_EN-US6306942628_320x240.jpg)](https://www.bing.com/th?id=OHR.JuneteenthNMAAHC_EN-US6306942628_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-02-19 | Un regard hypnotisant | Dragon's Eye, formation rocheuse sur la plage d’Uttakleiv, Norvège (© reisegraf/Getty Images) | [![Un regard hypnotisant](https://www.bing.com/th?id=OHR.DragonsEyeRock_FR-FR6691267699_320x240.jpg)](https://www.bing.com/th?id=OHR.DragonsEyeRock_FR-FR6691267699_UHD.jpg) |
-| 2026-03-19 | Piquez votre curiosité | L’échidné à nez court, Adelaide Hills, Australie (© Etienne Littlefair/naturepl.com) | [![Piquez votre curiosité](https://www.bing.com/th?id=OHR.EchidnaAustralia_FR-FR9218839171_320x240.jpg)](https://www.bing.com/th?id=OHR.EchidnaAustralia_FR-FR9218839171_UHD.jpg) |
-| 2026-10-11 | La roue des saisons | Moulin de Glade Creek, parc d'État de Babcock, Virginie-Occidentale, États-Unis (© dszc/Getty Images) | [![La roue des saisons](https://www.bing.com/th?id=OHR.BabcockSP_FR-FR9462539296_320x240.jpg)](https://www.bing.com/th?id=OHR.BabcockSP_FR-FR9462539296_UHD.jpg) |
+| 2026-02-20 | Des citrons par milliers | Fête du citron de Menton (© tanazura/Shutterstock) | [![Des citrons par milliers](https://www.bing.com/th?id=OHR.LemonFestival_FR-FR1757347913_320x240.jpg)](https://www.bing.com/th?id=OHR.LemonFestival_FR-FR1757347913_UHD.jpg) |
+| 2026-03-20 | La diversité à l’unisson | Vue sur le quartier d’Endoume, les Îles du Frioul et le Château d'If, Marseille (© RIEGER Bertrand/hemis.fr/Alamy) | [![La diversité à l’unisson](https://www.bing.com/th?id=OHR.FrancophonieIf_FR-FR2314499468_320x240.jpg)](https://www.bing.com/th?id=OHR.FrancophonieIf_FR-FR2314499468_UHD.jpg) |
+| 2026-10-12 | Entre rails et marées | Jetée de Mumbles, Swansea, Pays de Galles (© Helen Hotson/Shutterstock) | [![Entre rails et marées](https://www.bing.com/th?id=OHR.MumblesSwansea2026_FR-FR6666496816_320x240.jpg)](https://www.bing.com/th?id=OHR.MumblesSwansea2026_FR-FR6666496816_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-03-14 | P(r)imordiale | Lanyon Quoit, dolmen neolitico in Cornovaglia, Inghilterra (© Helen Hotson/Alamy) | [![P(r)imordiale](https://www.bing.com/th?id=OHR.CornwallDolmen_IT-IT6505695058_320x240.jpg)](https://www.bing.com/th?id=OHR.CornwallDolmen_IT-IT6505695058_UHD.jpg) |
-| 2026-07-15 | La ricompensa dopo la scalata | Marie Lake, Area selvaggia John Muir vicino a Bishop, California, USA (© Steve Dunleavy/Getty Images) | [![La ricompensa dopo la scalata](https://www.bing.com/th?id=OHR.MarieLake_IT-IT8390636002_320x240.jpg)](https://www.bing.com/th?id=OHR.MarieLake_IT-IT8390636002_UHD.jpg) |
-| 2026-06-08 | Corrente molto forte | Medusa dalla criniera di leone che nuota nell'oceano (© Alexander Semenov Images/Shutterstock) | [![Corrente molto forte](https://www.bing.com/th?id=OHR.Cyanea_IT-IT7439646926_320x240.jpg)](https://www.bing.com/th?id=OHR.Cyanea_IT-IT7439646926_UHD.jpg) |
+| 2026-03-15 | Maree-vigliose | Riserva del Parco Nazionale Pacific Rim, Isola di Vancouver, Canada (© EmilyNorton/Getty Images) | [![Maree-vigliose](https://www.bing.com/th?id=OHR.PacificRimNP_IT-IT0253430752_320x240.jpg)](https://www.bing.com/th?id=OHR.PacificRimNP_IT-IT0253430752_UHD.jpg) |
+| 2026-07-16 | Divertimento sul molo | Navy Pier, Chicago, Illinois, USA (© Christopher.F Photography/Getty Images) | [![Divertimento sul molo](https://www.bing.com/th?id=OHR.NavyPier_IT-IT8293754052_320x240.jpg)](https://www.bing.com/th?id=OHR.NavyPier_IT-IT8293754052_UHD.jpg) |
+| 2026-06-09 | Quale delle cinque? | Vernazza, Cinque Terre, Liguria (© Kelly Cheng/Getty Images) | [![Quale delle cinque?](https://www.bing.com/th?id=OHR.CTNPVernazza_IT-IT7594806802_320x240.jpg)](https://www.bing.com/th?id=OHR.CTNPVernazza_IT-IT7594806802_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 

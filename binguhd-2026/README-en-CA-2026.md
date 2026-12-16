@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-15 20:26:45 UTC
+> Last updated：2026-12-16 11:01:54 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,57 +8,57 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-09-20 | Der Turm, der Paris eroberte | Eiffelturm bei Sonnenuntergang, Paris, Frankreich (© Alexander Spatari/Getty Images) | [![Der Turm, der Paris eroberte](https://www.bing.com/th?id=OHR.ParisSunset_DE-DE1426517976_320x240.jpg)](https://www.bing.com/th?id=OHR.ParisSunset_DE-DE1426517976_UHD.jpg) |
-| 2026-01-12 | Winterzauber auf Otterart | Eurasischer Fischotter mit Jungtier, Estland (© Sven Zacek/naturepl.com) | [![Winterzauber auf Otterart](https://www.bing.com/th?id=OHR.SnowOtters_DE-DE8031426610_320x240.jpg)](https://www.bing.com/th?id=OHR.SnowOtters_DE-DE8031426610_UHD.jpg) |
-| 2026-07-03 | Die Poesie des schwindenden Lichts | Leuchtende Glühwürmchen über einem Bach, Präfektur Okayama, Japan (© tdub303/Getty Images) | [![Die Poesie des schwindenden Lichts](https://www.bing.com/th?id=OHR.FirefliesJapan_DE-DE4398668270_320x240.jpg)](https://www.bing.com/th?id=OHR.FirefliesJapan_DE-DE4398668270_UHD.jpg) |
+| 2026-09-21 | Leben zwischen Fell und Meer | Seeotter bei der Fellpflege, Monterey Bay, Kalifornien, USA (© Suzi Eszterhas/Minden Pictures) | [![Leben zwischen Fell und Meer](https://www.bing.com/th?id=OHR.GroomingOtter_DE-DE1586162162_320x240.jpg)](https://www.bing.com/th?id=OHR.GroomingOtter_DE-DE1586162162_UHD.jpg) |
+| 2026-01-13 | Wo Zeit anders läuft | Tal von Clwyd, Wales (© Valerie Blencowe/Getty Images) | [![Wo Zeit anders läuft](https://www.bing.com/th?id=OHR.WalesWinter_DE-DE8247163112_320x240.jpg)](https://www.bing.com/th?id=OHR.WalesWinter_DE-DE8247163112_UHD.jpg) |
+| 2026-07-04 | Im Herzen des Elsass | Kaysersberg, Elsass, Frankreich (© Federica Gentile/Getty Images) | [![Im Herzen des Elsass](https://www.bing.com/th?id=OHR.KaysersbergVillage_DE-DE1031882295_320x240.jpg)](https://www.bing.com/th?id=OHR.KaysersbergVillage_DE-DE1031882295_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-12-07 | Storybook panorama | Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) | [![Storybook panorama](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_EN-CA5882086385_UHD.jpg) |
-| 2026-02-22 | Whispers of winter | Red fox standing in snowfall, Grand Teton National Park, Wyoming, United States (© Radomir Jakubowski/naturepl.com) | [![Whispers of winter](https://www.bing.com/th?id=OHR.TetonFox_EN-CA8057779361_320x240.jpg)](https://www.bing.com/th?id=OHR.TetonFox_EN-CA8057779361_UHD.jpg) |
-| 2026-01-29 | Flow with it | Whanganui National Park, Retaruke, New Zealand (© Matthew Micah Wright/Getty Images) | [![Flow with it](https://www.bing.com/th?id=OHR.WhanganuiPark_EN-CA8133159309_320x240.jpg)](https://www.bing.com/th?id=OHR.WhanganuiPark_EN-CA8133159309_UHD.jpg) |
+| 2026-12-08 | Beauty in Banff | Moraine Lake, Banff National Park (© sara_winter/Getty Images) | [![Beauty in Banff](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_320x240.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-CA0511521920_UHD.jpg) |
+| 2026-02-23 | The mother of hills | The hill of Mam Tor, Derbyshire, England (© john finney photography/Getty Images) | [![The mother of hills](https://www.bing.com/th?id=OHR.MamTorSunrise_EN-CA7950136962_320x240.jpg)](https://www.bing.com/th?id=OHR.MamTorSunrise_EN-CA7950136962_UHD.jpg) |
+| 2026-01-30 | A tall story of Milwaukee | The eight-story open atrium of Milwaukee City Hall, Wisconsin, United States (© lavin photography/Getty Images) | [![A tall story of Milwaukee](https://www.bing.com/th?id=OHR.MilwaukeeHall_EN-CA4166565215_320x240.jpg)](https://www.bing.com/th?id=OHR.MilwaukeeHall_EN-CA4166565215_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-03-24 | Guided by the weather | Lightning storm over saguaro cacti, Sonoran Desert, Arizona, United States (© Jack Dykinga/Nature Picture Library) | [![Guided by the weather](https://www.bing.com/th?id=OHR.SonoranStorm_EN-GB4374217480_320x240.jpg)](https://www.bing.com/th?id=OHR.SonoranStorm_EN-GB4374217480_UHD.jpg) |
-| 2026-10-02 | A river worth protecting | Chattooga River in the Appalachian Mountains, North Carolina, United States (© mtilghma/Getty Images) | [![A river worth protecting](https://www.bing.com/th?id=OHR.ChattoogaRiver_EN-GB2495394216_320x240.jpg)](https://www.bing.com/th?id=OHR.ChattoogaRiver_EN-GB2495394216_UHD.jpg) |
-| 2026-07-12 | A wilder side of Maine | Katahdin Woods and Waters National Monument, Maine, United States (© Cavan Images/Offset/Shutterstock) | [![A wilder side of Maine](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-GB4389807993_320x240.jpg)](https://www.bing.com/th?id=OHR.KatahdinWWNM_EN-GB4389807993_UHD.jpg) |
+| 2026-03-25 | The shape of spring | Cherry blossoms at East Lake Cherry Blossom Park, Wuhan, China (© Zhang Qiao/VCG/Getty Images) | [![The shape of spring](https://www.bing.com/th?id=OHR.WuhanCherryBlossom_EN-GB4535197537_320x240.jpg)](https://www.bing.com/th?id=OHR.WuhanCherryBlossom_EN-GB4535197537_UHD.jpg) |
+| 2026-10-03 | Catch, eat, repeat | Brown bear in Silver Salmon Creek, Lake Clark National Park and Preserve, Alaska, United States (© Danny Green/Nature Picture Library) | [![Catch, eat, repeat](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-GB2587469687_320x240.jpg)](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-GB2587469687_UHD.jpg) |
+| 2026-07-13 | Born to rock | Antelope Canyon on the Navajo Nation, east of Page, Arizona, United States (© Mark Skalny/Getty Images) | [![Born to rock](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_320x240.jpg)](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-25 | Breaking the penguin rules | Galápagos penguins swimming, Galápagos Islands, Ecuador (© Henley Spiers/Nature Picture Library) | [![Breaking the penguin rules](https://www.bing.com/th?id=OHR.GalapagosPenguins_EN-IN2047471212_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosPenguins_EN-IN2047471212_UHD.jpg) |
-| 2026-10-31 | Ghosts of empires past | St Bartholomew's Cathedral in Frankfurt, Germany (© AlxeyPnferov/Getty Images) | [![Ghosts of empires past](https://www.bing.com/th?id=OHR.FrankfurtHalloween_EN-IN8941917618_320x240.jpg)](https://www.bing.com/th?id=OHR.FrankfurtHalloween_EN-IN8941917618_UHD.jpg) |
-| 2026-07-03 | The poetry of vanishing light | Fireflies glowing above a stream, Okayama Prefecture, Japan (© tdub303/Getty Images) | [![The poetry of vanishing light](https://www.bing.com/th?id=OHR.FirefliesJapan_EN-IN4315418814_320x240.jpg)](https://www.bing.com/th?id=OHR.FirefliesJapan_EN-IN4315418814_UHD.jpg) |
+| 2026-04-26 | Bloom boom | Pink apple blossoms, Avila Beach, California, United States (© Mimi Ditchie Photography/Getty Images) | [![Bloom boom](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-IN2309236905_320x240.jpg)](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-IN2309236905_UHD.jpg) |
+| 2026-11-01 | Mist among the trees | Black Forest, Baden-Württemberg, Germany (© Britus/Getty Images) | [![Mist among the trees](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-IN9123894203_320x240.jpg)](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-IN9123894203_UHD.jpg) |
+| 2026-07-04 | This is your detour | Kaysersberg, Alsace, France (© Federica Gentile/Getty Images) | [![This is your detour](https://www.bing.com/th?id=OHR.KaysersbergVillage_EN-IN4147544931_320x240.jpg)](https://www.bing.com/th?id=OHR.KaysersbergVillage_EN-IN4147544931_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-09-08 | Labor's legacy | 'Industries of California' mural by Ralph Stackpole at Coit Tower, San Francisco, California (© David R. Frazier Photolibrary, Inc./Alamy) | [![Labor's legacy](https://www.bing.com/th?id=OHR.RalphStackpole_EN-US4463800234_320x240.jpg)](https://www.bing.com/th?id=OHR.RalphStackpole_EN-US4463800234_UHD.jpg) |
-| 2026-12-09 | Dance of the Northern Lights | Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images) | [![Dance of the Northern Lights](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) |
-| 2026-04-18 | Bat signal: ON | Grey-headed flying fox carrying her pup, Yarra Bend Park, Australia (© Doug Gimesy/Nature Picture Library) | [![Bat signal: ON](https://www.bing.com/th?id=OHR.FlyingFoxMom_EN-US0502464388_320x240.jpg)](https://www.bing.com/th?id=OHR.FlyingFoxMom_EN-US0502464388_UHD.jpg) |
+| 2026-09-09 | Fields of gold | Beech tree in a cereal field, East Meon, South Downs National Park, Hampshire, England (© Guy Edwardes/Minden Pictures) | [![Fields of gold](https://www.bing.com/th?id=OHR.BeechEngland_EN-US4535769514_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_EN-US4535769514_UHD.jpg) |
+| 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) |
+| 2026-04-19 | The silence of unfinished giants | Moai statue quarry, Rano Raraku, Easter Island, Chile (© Gavin Hellier/Alamy) | [![The silence of unfinished giants](https://www.bing.com/th?id=OHR.MaoiStatues_EN-US0752877903_320x240.jpg)](https://www.bing.com/th?id=OHR.MaoiStatues_EN-US0752877903_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-01-31 | Un mirage noir et blanc dans la savane | Des zèbres des plaines, Parc National d’Etosha, Namibie (© Mogens Trolle/Shutterstock) | [![Un mirage noir et blanc dans la savane](https://www.bing.com/th?id=OHR.EtoshaZebra_FR-FR8636454138_320x240.jpg)](https://www.bing.com/th?id=OHR.EtoshaZebra_FR-FR8636454138_UHD.jpg) |
-| 2026-07-16 | Sieste estivale | Cerf sika dans l’herbe, parc de Merlet, Haute-Savoie (© porojnicu/Getty Images) | [![Sieste estivale](https://www.bing.com/th?id=OHR.DeerGrass_FR-FR3634474861_320x240.jpg)](https://www.bing.com/th?id=OHR.DeerGrass_FR-FR3634474861_UHD.jpg) |
-| 2026-09-12 | Des maîtres de la glisse | Des lions de mer de Californie chassant un banc de sardines au large du Mexique, Océan Pacifique (© Henley Spiers/Nature Picture Library) | [![Des maîtres de la glisse](https://www.bing.com/th?id=OHR.SardineBait_FR-FR6373570079_320x240.jpg)](https://www.bing.com/th?id=OHR.SardineBait_FR-FR6373570079_UHD.jpg) |
+| 2026-02-01 | L’ombre d’une promesse | Des marmottes des Alpes, Parc National des Hohe Tauern, Autriche (© Raimund Linke/Getty Images) | [![L’ombre d’une promesse](https://www.bing.com/th?id=OHR.AlpineMarmots_FR-FR0828345948_320x240.jpg)](https://www.bing.com/th?id=OHR.AlpineMarmots_FR-FR0828345948_UHD.jpg) |
+| 2026-07-17 | Quand l’évasion rime avec préservation | Chaises longues sur la plage de Vaï, Crète, Grèce (© borchee/Getty Images) | [![Quand l’évasion rime avec préservation](https://www.bing.com/th?id=OHR.VaiUmbrellas_FR-FR3414218342_320x240.jpg)](https://www.bing.com/th?id=OHR.VaiUmbrellas_FR-FR3414218342_UHD.jpg) |
+| 2026-09-13 | Un toit au-dessus de l’Italie | Cadini di Misurina, Dolomites, Vénétie, Italie (© Vithun Khamsong/Getty Images) | [![Un toit au-dessus de l’Italie](https://www.bing.com/th?id=OHR.MisurinaPeak_FR-FR3560016710_320x240.jpg)](https://www.bing.com/th?id=OHR.MisurinaPeak_FR-FR3560016710_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-08-16 | Dove le mura raccontano leggende | Rovine del convento Ross Errilly, Contea di Galway, Irlanda (© Maria Janus/Shutterstock) | [![Dove le mura raccontano leggende](https://www.bing.com/th?id=OHR.RossErrillyRuins_IT-IT6009541490_320x240.jpg)](https://www.bing.com/th?id=OHR.RossErrillyRuins_IT-IT6009541490_UHD.jpg) |
-| 2026-12-12 | La regina delle feste | Stella di Natale (© egiadone/Getty Images) | [![La regina delle feste](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_320x240.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg) |
-| 2026-08-30 | Il pesce che ha superato la balena | Squalo balena e carango dorato, Baia di Cenderawasih, Papua Occidentale, Indonesia (© Pete Oxford/Nature Picture Library) | [![Il pesce che ha superato la balena](https://www.bing.com/th?id=OHR.YellowShark_IT-IT2405493473_320x240.jpg)](https://www.bing.com/th?id=OHR.YellowShark_IT-IT2405493473_UHD.jpg) |
+| 2026-08-17 | La luce che illumina il cammino | Faro Lime Kiln sull'isola di San Juan, stato di Washington, USA (© Edmund Lowe Photography/Shutterstock) | [![La luce che illumina il cammino](https://www.bing.com/th?id=OHR.LimeKiln_IT-IT6111794447_320x240.jpg)](https://www.bing.com/th?id=OHR.LimeKiln_IT-IT6111794447_UHD.jpg) |
+| 2026-12-13 | Piccoli ma instancabili | Cavalli islandesi al tramonto (© Jude Limage/Getty Images) | [![Piccoli ma instancabili](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg) |
+| 2026-08-31 | Un design ipnotico | Cupola all'interno della moschea Tilla Kari Madrasa, Piazza Registan, Samarcanda, Uzbekistan (© Piero M. Bianchi/Getty Images) | [![Un design ipnotico](https://www.bing.com/th?id=OHR.SamarkandCeiling_IT-IT1763957510_320x240.jpg)](https://www.bing.com/th?id=OHR.SamarkandCeiling_IT-IT1763957510_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 
