@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-16 10:57:38 UTC
+> Zuletzt aktualisiert: 2026-12-17 04:36:37 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-17 | Eine malerische Strecke | Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus) | [![Eine malerische Strecke](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg) |
 | 2026-12-16 | Schnee und Alpenglühen | Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy) | [![Schnee und Alpenglühen](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg) |
 | 2026-12-15 | Leuchten im Schwarzwald | Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images) | [![Leuchten im Schwarzwald](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg) |
 | 2026-12-14 | Gefiederter Besuch | Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures) | [![Gefiederter Besuch](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg) |
