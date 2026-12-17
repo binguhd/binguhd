@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-12-16 12:33:46 UTC
+> Last updated：2026-12-17 04:41:14 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,9 +8,9 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-08-16 | Wo eine Legende mit Schwänen begann | Ruinen des Klosters Ross Errilly, Grafschaft Galway, Irland (© Maria Janus/Shutterstock) | [![Wo eine Legende mit Schwänen begann](https://www.bing.com/th?id=OHR.RossErrillyRuins_DE-DE7983217751_320x240.jpg)](https://www.bing.com/th?id=OHR.RossErrillyRuins_DE-DE7983217751_UHD.jpg) |
-| 2026-10-19 | Die Straße, die übers Wasser führt | Canal Grande in Venedig, Italien (© Juan Romero/Cavan Images) | [![Die Straße, die übers Wasser führt](https://www.bing.com/th?id=OHR.VeniceSunrise_DE-DE1204445748_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceSunrise_DE-DE1204445748_UHD.jpg) |
-| 2026-07-12 | Maine von seiner wilden Seite | Katahdin Woods and Waters National Monument in Maine, USA (© Cavan Images/Offset/Shutterstock) | [![Maine von seiner wilden Seite](https://www.bing.com/th?id=OHR.KatahdinWWNM_DE-DE4221964213_320x240.jpg)](https://www.bing.com/th?id=OHR.KatahdinWWNM_DE-DE4221964213_UHD.jpg) |
+| 2026-08-17 | Farbenfrohe Riffbewohner | Drei Falsche Clownfische in einer Seeanemone, Insel Cabilao, Bohol, Philippinen (© Franco Banfi/Nature Picture Library) | [![Farbenfrohe Riffbewohner](https://www.bing.com/th?id=OHR.CabilaoClowns_DE-DE7285791368_320x240.jpg)](https://www.bing.com/th?id=OHR.CabilaoClowns_DE-DE7285791368_UHD.jpg) |
+| 2026-10-20 | Immer mit der Ruhe | Braunkehl-Faultier, Puerto Viejo de Talamanca, Costa Rica (© Suzi Eszterhas/Minden Pictures) | [![Immer mit der Ruhe](https://www.bing.com/th?id=OHR.BrownSloth_DE-DE1394372620_320x240.jpg)](https://www.bing.com/th?id=OHR.BrownSloth_DE-DE1394372620_UHD.jpg) |
+| 2026-07-13 | Im Festspielglanz | München mit der Frauenkirche vor den Alpen, Bayern (© MarcelStrelow/Getty Images) | [![Im Festspielglanz](https://www.bing.com/th?id=OHR.MunichTwilight_DE-DE5540064188_320x240.jpg)](https://www.bing.com/th?id=OHR.MunichTwilight_DE-DE5540064188_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
@@ -24,17 +24,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-29 | History anchored in stone | Belém Tower on the bank of the Tagus River, Lisbon, Portugal (© f9photos/Getty Images) | [![History anchored in stone](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-GB6963805322_320x240.jpg)](https://www.bing.com/th?id=OHR.BelemTowerBank_EN-GB6963805322_UHD.jpg) |
-| 2026-03-22 | Where roots run wild | Letea Forest, Danube Delta, Romania (© Wild Wonders of Europe/Widstrand/Nature Picture Library) | [![Where roots run wild](https://www.bing.com/th?id=OHR.LeteaForest_EN-GB4037759034_320x240.jpg)](https://www.bing.com/th?id=OHR.LeteaForest_EN-GB4037759034_UHD.jpg) |
-| 2026-09-08 | Fields of gold | Beech tree in a cereal field, East Meon, South Downs National Park, Hampshire, England (© Guy Edwardes/Minden Pictures) | [![Fields of gold](https://www.bing.com/th?id=OHR.BeechEngland_EN-GB6264734535_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_EN-GB6264734535_UHD.jpg) |
+| 2026-04-30 | Tulips run the show | Grape hyacinths and tulips, Keukenhof Gardens, Lisse, Netherlands (© Martin Ruegner/Getty Images) | [![Tulips run the show](https://www.bing.com/th?id=OHR.DutchTulips_EN-GB7175502570_320x240.jpg)](https://www.bing.com/th?id=OHR.DutchTulips_EN-GB7175502570_UHD.jpg) |
+| 2026-03-23 | When water draws the line | Lake Tanganyika, Africa (© BEST-BACKGROUNDS/NASA/Shutterstock) | [![When water draws the line](https://www.bing.com/th?id=OHR.TanganyikaWater_EN-GB4227251929_320x240.jpg)](https://www.bing.com/th?id=OHR.TanganyikaWater_EN-GB4227251929_UHD.jpg) |
+| 2026-09-09 | Life on India's west coast | Gabit Keni Beach near Ankola, Karnataka, India (© Amith Nag Photography/Getty Images) | [![Life on India's west coast](https://www.bing.com/th?id=OHR.GabitKeni_EN-GB6382808847_320x240.jpg)](https://www.bing.com/th?id=OHR.GabitKeni_EN-GB6382808847_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-01-16 | Eye see you | Leopard at Etosha National Park, Namibia (© Norbert Achtelik/Cavan Images) | [![Eye see you](https://www.bing.com/th?id=OHR.EtoshaLeopard_EN-IN9874770632_320x240.jpg)](https://www.bing.com/th?id=OHR.EtoshaLeopard_EN-IN9874770632_UHD.jpg) |
-| 2026-01-05 | Herd on high alert | A herd of impalas, Londolozi Game Reserve, South Africa (© Mint Images/Getty Images) | [![Herd on high alert](https://www.bing.com/th?id=OHR.ImpalaRooibok_EN-IN2071803879_320x240.jpg)](https://www.bing.com/th?id=OHR.ImpalaRooibok_EN-IN2071803879_UHD.jpg) |
-| 2026-09-09 | Life on India's west coast | Gabit Keni Beach near Ankola, Karnataka (© Amith Nag Photography/Getty Images) | [![Life on India's west coast](https://www.bing.com/th?id=OHR.GabitKeni_EN-IN7043546490_320x240.jpg)](https://www.bing.com/th?id=OHR.GabitKeni_EN-IN7043546490_UHD.jpg) |
+| 2026-01-17 | The dome of Piazza del Plebiscito | Basilica of San Francesco di Paola, Naples, Italy (© javarman3/Getty Images) | [![The dome of Piazza del Plebiscito](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-IN0040202907_320x240.jpg)](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-IN0040202907_UHD.jpg) |
+| 2026-01-06 | Chillin' in Nuuk | Nuuk, Greenland (© nevereverro/Getty Images) | [![Chillin' in Nuuk](https://www.bing.com/th?id=OHR.NuukGreenland_EN-IN2229697854_320x240.jpg)](https://www.bing.com/th?id=OHR.NuukGreenland_EN-IN2229697854_UHD.jpg) |
+| 2026-09-10 | A patchwork from above | Aerial view of Olvera, Andalusia, Spain (© Marco Bottigelli/Getty Images) | [![A patchwork from above](https://www.bing.com/th?id=OHR.Olvera_EN-IN7126654941_320x240.jpg)](https://www.bing.com/th?id=OHR.Olvera_EN-IN7126654941_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
@@ -48,31 +48,31 @@
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-10-22 | Eaux paisibles, teintes flamboyantes | Le parc national de Naejangsan en automne, Corée du Sud (© Twenty47studio/Getty Images) | [![Eaux paisibles, teintes flamboyantes](https://www.bing.com/th?id=OHR.NaejangsanNP_FR-FR8219456677_320x240.jpg)](https://www.bing.com/th?id=OHR.NaejangsanNP_FR-FR8219456677_UHD.jpg) |
-| 2026-08-10 | Un point de rencontre aride | Parc national Joshua Tree, Californie, États-Unis (© JJ Landscapes/Getty Images) | [![Un point de rencontre aride](https://www.bing.com/th?id=OHR.SandPath_FR-FR7702357138_320x240.jpg)](https://www.bing.com/th?id=OHR.SandPath_FR-FR7702357138_UHD.jpg) |
-| 2026-10-27 | Le reflet doré de la nature | Un bosquet de cyprès des étangs aux couleurs automnales, Géorgie, États-Unis (© Chris Moore/Getty Images) | [![Le reflet doré de la nature](https://www.bing.com/th?id=OHR.PondCypress_FR-FR3578297716_320x240.jpg)](https://www.bing.com/th?id=OHR.PondCypress_FR-FR3578297716_UHD.jpg) |
+| 2026-10-23 | Là où naissent les bulles | Vignobles à Verzenay, montagne de Reims, Champagne (© Philippe TURPIN/Getty Images) | [![Là où naissent les bulles](https://www.bing.com/th?id=OHR.ReimsChampagne_FR-FR6230244152_320x240.jpg)](https://www.bing.com/th?id=OHR.ReimsChampagne_FR-FR6230244152_UHD.jpg) |
+| 2026-08-11 | Copenhague haute en couleur | Maisons colorées sur les rives du canal Nyhavn, Copenhague, Danemark (© emicristea/Getty Images) | [![Copenhague haute en couleur](https://www.bing.com/th?id=OHR.ColorfulCop_FR-FR8595384019_320x240.jpg)](https://www.bing.com/th?id=OHR.ColorfulCop_FR-FR8595384019_UHD.jpg) |
+| 2026-10-28 | Gardien de l’histoire | Château de Kunětická hora, Bohême, Tchéquie (© Marek Saroch/Alamy) | [![Gardien de l’histoire](https://www.bing.com/th?id=OHR.KuneticeCastle_FR-FR0560907896_320x240.jpg)](https://www.bing.com/th?id=OHR.KuneticeCastle_FR-FR0560907896_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-11-06 | Un tunnel verde nel cuore di Maui | Foresta di Bambù, Pīpīwai Trail, Haleakalā National Park, Maui, Hawaii, USA (© MNStudio/Getty Images) | [![Un tunnel verde nel cuore di Maui](https://www.bing.com/th?id=OHR.PipiwaiTrail_IT-IT5147973458_320x240.jpg)](https://www.bing.com/th?id=OHR.PipiwaiTrail_IT-IT5147973458_UHD.jpg) |
-| 2026-08-04 | Una rotazione di 270° | La civetta delle tane, Cape Coral, Florida, USA (© mlorenzphotography/Getty Images) | [![Una rotazione di 270°](https://www.bing.com/th?id=OHR.AdorableOwlet_IT-IT9869422851_320x240.jpg)](https://www.bing.com/th?id=OHR.AdorableOwlet_IT-IT9869422851_UHD.jpg) |
-| 2026-08-14 | Progettato per gli animali | Veduta aerea di un passaggio faunistico vicino a Zakrzów, Polonia (© bbsferrari/Getty Images) | [![Progettato per gli animali](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_IT-IT3470939727_320x240.jpg)](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_IT-IT3470939727_UHD.jpg) |
+| 2026-11-07 | Il ritorno del gigante | Un bisonte nelle praterie del Parco Nazionale Theodore Roosevelt, North Dakota, USA (© Tandem Stock/Adobe Stock) | [![Il ritorno del gigante](https://www.bing.com/th?id=OHR.DakotaBison_IT-IT5607960276_320x240.jpg)](https://www.bing.com/th?id=OHR.DakotaBison_IT-IT5607960276_UHD.jpg) |
+| 2026-08-05 | Porte di un regno nascosto | Porta decorata del Palazzo Reale di Fès, Marocco (© cgst26/Shutterstock) | [![Porte di un regno nascosto](https://www.bing.com/th?id=OHR.FezMorocco_IT-IT9988975389_320x240.jpg)](https://www.bing.com/th?id=OHR.FezMorocco_IT-IT9988975389_UHD.jpg) |
+| 2026-08-15 | Momenti di convivialità e buon cibo | Cala Spinosa, Capo Testa, Santa Teresa di Gallura, Sardegna, Italia (© Francesco Riccardo Iacomino/Moment/Getty Images) | [![Momenti di convivialità e buon cibo](https://www.bing.com/th?id=OHR.EstateItaliana_IT-IT7841784337_320x240.jpg)](https://www.bing.com/th?id=OHR.EstateItaliana_IT-IT7841784337_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-09-03 | 今日は米国原生自然法制定の記念日 | コヨーテ・ビュート, 米国 アリゾナ州 (© James Hager/Getty Images) | [![今日は米国原生自然法制定の記念日](https://www.bing.com/th?id=OHR.AZWilderness_JA-JP3309055326_320x240.jpg)](https://www.bing.com/th?id=OHR.AZWilderness_JA-JP3309055326_UHD.jpg) |
-| 2026-10-17 | 秋の風に揺れる干し柿 | ずらりと並ぶ干し柿, 長野県 妻籠宿 (© wayfarer2020/Shutterstock) | [![秋の風に揺れる干し柿](https://www.bing.com/th?id=OHR.Persimmons2026_JA-JP2192858733_320x240.jpg)](https://www.bing.com/th?id=OHR.Persimmons2026_JA-JP2192858733_UHD.jpg) |
-| 2026-10-07 | 苔むした森 | パズルウッド, イングランド (© Fulcanelli_AOS/Getty Images) | [![苔むした森](https://www.bing.com/th?id=OHR.ForestofDean_JA-JP0675230191_320x240.jpg)](https://www.bing.com/th?id=OHR.ForestofDean_JA-JP0675230191_UHD.jpg) |
+| 2026-09-04 | 草原の先にたたずむ灯台 | ヴェスターヘーファーザント灯台, ドイツ (© bluejayphoto/Getty Images) | [![草原の先にたたずむ灯台](https://www.bing.com/th?id=OHR.Westerheversand_JA-JP0136915036_320x240.jpg)](https://www.bing.com/th?id=OHR.Westerheversand_JA-JP0136915036_UHD.jpg) |
+| 2026-10-18 | 丘の上に佇む城跡 | ドルバダーン城, ウェールズ (© joe daniel price/Getty Images) | [![丘の上に佇む城跡](https://www.bing.com/th?id=OHR.DolbadarnWales_JA-JP2361140889_320x240.jpg)](https://www.bing.com/th?id=OHR.DolbadarnWales_JA-JP2361140889_UHD.jpg) |
+| 2026-10-08 | 今日は寒露 | 栗の実 (© y-studio/Getty Images) | [![今日は寒露](https://www.bing.com/th?id=OHR.Chestnut2026_JA-JP0900389061_320x240.jpg)](https://www.bing.com/th?id=OHR.Chestnut2026_JA-JP0900389061_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-03-11 | 一个美好的春天 | 盛开的桃树, 谢萨, 穆尔西亚, 西班牙 (© Juan Maria Coy Vergara/Getty Images) | [![一个美好的春天](https://www.bing.com/th?id=OHR.PeachBloom_ZH-CN9660251274_320x240.jpg)](https://www.bing.com/th?id=OHR.PeachBloom_ZH-CN9660251274_UHD.jpg) |
-| 2026-09-01 | 脚下的世界 | 马鬃小皮伞，白俄罗斯 (© Máté/Nature Picture Library) | [![脚下的世界](https://www.bing.com/th?id=OHR.HorseHairShroom_ZH-CN2241458451_320x240.jpg)](https://www.bing.com/th?id=OHR.HorseHairShroom_ZH-CN2241458451_UHD.jpg) |
-| 2026-02-08 | 从宁静的夜晚到充满冒险的白天 | 科孚岛的夜晚, 希腊 (© whitewizzard/Getty Images) | [![从宁静的夜晚到充满冒险的白天](https://www.bing.com/th?id=OHR.CorfuGreece_ZH-CN4305970968_320x240.jpg)](https://www.bing.com/th?id=OHR.CorfuGreece_ZH-CN4305970968_UHD.jpg) |
+| 2026-03-12 | 排练中的翅膀 | 幼年日鳽在巢穴附近展示求偶行为, 厄瓜多尔 (© Andy Rouse/naturepl.com) | [![排练中的翅膀](https://www.bing.com/th?id=OHR.SunbitternEcuador_ZH-CN9772788253_320x240.jpg)](https://www.bing.com/th?id=OHR.SunbitternEcuador_ZH-CN9772788253_UHD.jpg) |
+| 2026-09-02 | 海岸边的缤纷色彩 | 传统海滩小屋，索思沃尔德，萨福克遗产海岸，英格兰 (© stevendocwra/Getty Images) | [![海岸边的缤纷色彩](https://www.bing.com/th?id=OHR.SuffolkHuts_ZH-CN2463818981_320x240.jpg)](https://www.bing.com/th?id=OHR.SuffolkHuts_ZH-CN2463818981_UHD.jpg) |
+| 2026-02-09 | 斑纹流转 | 阿穆尔豹猫，俄罗斯 (© Valeriy Maleev/naturepl.com) | [![斑纹流转](https://www.bing.com/th?id=OHR.LeopardCat_ZH-CN4431427444_320x240.jpg)](https://www.bing.com/th?id=OHR.LeopardCat_ZH-CN4431427444_UHD.jpg) |
 

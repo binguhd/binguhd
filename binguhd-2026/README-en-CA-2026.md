@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-16 12:33:46 UTC
+> Last updated：2026-12-17 04:41:14 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,9 +8,9 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-09-21 | Leben zwischen Fell und Meer | Seeotter bei der Fellpflege, Monterey Bay, Kalifornien, USA (© Suzi Eszterhas/Minden Pictures) | [![Leben zwischen Fell und Meer](https://www.bing.com/th?id=OHR.GroomingOtter_DE-DE1586162162_320x240.jpg)](https://www.bing.com/th?id=OHR.GroomingOtter_DE-DE1586162162_UHD.jpg) |
-| 2026-01-13 | Wo Zeit anders läuft | Tal von Clwyd, Wales (© Valerie Blencowe/Getty Images) | [![Wo Zeit anders läuft](https://www.bing.com/th?id=OHR.WalesWinter_DE-DE8247163112_320x240.jpg)](https://www.bing.com/th?id=OHR.WalesWinter_DE-DE8247163112_UHD.jpg) |
-| 2026-07-04 | Im Herzen des Elsass | Kaysersberg, Elsass, Frankreich (© Federica Gentile/Getty Images) | [![Im Herzen des Elsass](https://www.bing.com/th?id=OHR.KaysersbergVillage_DE-DE1031882295_320x240.jpg)](https://www.bing.com/th?id=OHR.KaysersbergVillage_DE-DE1031882295_UHD.jpg) |
+| 2026-09-22 | Willkommen in Hobbiton | Hobbit-Haus am Filmset von Hobbiton, Matamata, Neuseeland (© djr-photography/Shutterstock) | [![Willkommen in Hobbiton](https://www.bing.com/th?id=OHR.TolkienWeek_DE-DE1744424672_320x240.jpg)](https://www.bing.com/th?id=OHR.TolkienWeek_DE-DE1744424672_UHD.jpg) |
+| 2026-01-14 | Geschichte Stufe für Stufe | Die Treppe der Festung Palamidi, Nafplio, Griechenland (© George Pachantouris/Getty Images) | [![Geschichte Stufe für Stufe](https://www.bing.com/th?id=OHR.PalamidiFortress_DE-DE8463442485_320x240.jpg)](https://www.bing.com/th?id=OHR.PalamidiFortress_DE-DE8463442485_UHD.jpg) |
+| 2026-07-05 | Ein Meer aus Lila | Lavendelfelder, Plateau de Valensole, Provence, Frankreich (© Robert Harding/Shutterstock) | [![Ein Meer aus Lila](https://www.bing.com/th?id=OHR.LavenderRows_DE-DE5950929230_320x240.jpg)](https://www.bing.com/th?id=OHR.LavenderRows_DE-DE5950929230_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
@@ -24,17 +24,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-03-25 | The shape of spring | Cherry blossoms at East Lake Cherry Blossom Park, Wuhan, China (© Zhang Qiao/VCG/Getty Images) | [![The shape of spring](https://www.bing.com/th?id=OHR.WuhanCherryBlossom_EN-GB4535197537_320x240.jpg)](https://www.bing.com/th?id=OHR.WuhanCherryBlossom_EN-GB4535197537_UHD.jpg) |
-| 2026-10-03 | Catch, eat, repeat | Brown bear in Silver Salmon Creek, Lake Clark National Park and Preserve, Alaska, United States (© Danny Green/Nature Picture Library) | [![Catch, eat, repeat](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-GB2587469687_320x240.jpg)](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-GB2587469687_UHD.jpg) |
-| 2026-07-13 | Born to rock | Antelope Canyon on the Navajo Nation, east of Page, Arizona, United States (© Mark Skalny/Getty Images) | [![Born to rock](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_320x240.jpg)](https://www.bing.com/th?id=OHR.NavajoSandstone_EN-GB4980697300_UHD.jpg) |
+| 2026-03-26 | The secret life of manatees | Juvenile manatees in a freshwater spring, Crystal River, Florida, United States (© Gregory Sweeney/Getty Images) | [![The secret life of manatees](https://www.bing.com/th?id=OHR.ManateeSpring_EN-GB4677992725_320x240.jpg)](https://www.bing.com/th?id=OHR.ManateeSpring_EN-GB4677992725_UHD.jpg) |
+| 2026-10-04 | The universe is calling | Artemis I moon rocket at Launch Complex 39B, Kennedy Space Center, Florida, United States (© EVA MARIE UZCATEGUI/Getty Images) | [![The universe is calling](https://www.bing.com/th?id=OHR.ArtemisRocket_EN-GB2659306567_320x240.jpg)](https://www.bing.com/th?id=OHR.ArtemisRocket_EN-GB2659306567_UHD.jpg) |
+| 2026-07-14 | Fin-tastic truths | Lemon shark pup in mangrove forest, Eleuthera, Bahamas (© Shane Gross/Nature Picture Library) | [![Fin-tastic truths](https://www.bing.com/th?id=OHR.LemonShark_EN-GB6406610577_320x240.jpg)](https://www.bing.com/th?id=OHR.LemonShark_EN-GB6406610577_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-26 | Bloom boom | Pink apple blossoms, Avila Beach, California, United States (© Mimi Ditchie Photography/Getty Images) | [![Bloom boom](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-IN2309236905_320x240.jpg)](https://www.bing.com/th?id=OHR.AppleBlossoms_EN-IN2309236905_UHD.jpg) |
-| 2026-11-01 | Mist among the trees | Black Forest, Baden-Württemberg, Germany (© Britus/Getty Images) | [![Mist among the trees](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-IN9123894203_320x240.jpg)](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-IN9123894203_UHD.jpg) |
-| 2026-07-04 | This is your detour | Kaysersberg, Alsace, France (© Federica Gentile/Getty Images) | [![This is your detour](https://www.bing.com/th?id=OHR.KaysersbergVillage_EN-IN4147544931_320x240.jpg)](https://www.bing.com/th?id=OHR.KaysersbergVillage_EN-IN4147544931_UHD.jpg) |
+| 2026-04-27 | Glass with class | The glass dome of Galleria Vittorio Emanuele II, Milan, Italy (© PhillipMinnis/Getty Images) | [![Glass with class](https://www.bing.com/th?id=OHR.MilanGalleria_EN-IN2538393019_320x240.jpg)](https://www.bing.com/th?id=OHR.MilanGalleria_EN-IN2538393019_UHD.jpg) |
+| 2026-11-02 | A future written in ice | Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock) | [![A future written in ice](https://www.bing.com/th?id=OHR.HudsonBear_EN-IN9299365522_320x240.jpg)](https://www.bing.com/th?id=OHR.HudsonBear_EN-IN9299365522_UHD.jpg) |
+| 2026-07-05 | Sea of purple | Lavender rows, Plateau de Valensole, Provence, France (© Robert Harding/Shutterstock) | [![Sea of purple](https://www.bing.com/th?id=OHR.LavenderRows_EN-IN4483122586_320x240.jpg)](https://www.bing.com/th?id=OHR.LavenderRows_EN-IN4483122586_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
@@ -48,31 +48,31 @@
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-02-01 | L’ombre d’une promesse | Des marmottes des Alpes, Parc National des Hohe Tauern, Autriche (© Raimund Linke/Getty Images) | [![L’ombre d’une promesse](https://www.bing.com/th?id=OHR.AlpineMarmots_FR-FR0828345948_320x240.jpg)](https://www.bing.com/th?id=OHR.AlpineMarmots_FR-FR0828345948_UHD.jpg) |
-| 2026-07-17 | Quand l’évasion rime avec préservation | Chaises longues sur la plage de Vaï, Crète, Grèce (© borchee/Getty Images) | [![Quand l’évasion rime avec préservation](https://www.bing.com/th?id=OHR.VaiUmbrellas_FR-FR3414218342_320x240.jpg)](https://www.bing.com/th?id=OHR.VaiUmbrellas_FR-FR3414218342_UHD.jpg) |
-| 2026-09-13 | Un toit au-dessus de l’Italie | Cadini di Misurina, Dolomites, Vénétie, Italie (© Vithun Khamsong/Getty Images) | [![Un toit au-dessus de l’Italie](https://www.bing.com/th?id=OHR.MisurinaPeak_FR-FR3560016710_320x240.jpg)](https://www.bing.com/th?id=OHR.MisurinaPeak_FR-FR3560016710_UHD.jpg) |
+| 2026-02-02 | Plutôt beurre sucre ou chocolat ? | Le phare de Kermorvan au coucher de soleil, Bretagne, France (© Fisfra/Getty Images) | [![Plutôt beurre sucre ou chocolat ?](https://www.bing.com/th?id=OHR.BretagneCrepe_FR-FR4282491151_320x240.jpg)](https://www.bing.com/th?id=OHR.BretagneCrepe_FR-FR4282491151_UHD.jpg) |
+| 2026-07-18 | La boucle du temps | Pont du Diable dans le parc aux rhododendrons de Kromlau, en Saxe, Allemagne (© Mike Mareen/Getty Images) | [![La boucle du temps](https://www.bing.com/th?id=OHR.DevilsBridge_FR-FR5259113427_320x240.jpg)](https://www.bing.com/th?id=OHR.DevilsBridge_FR-FR5259113427_UHD.jpg) |
+| 2026-09-14 | Quand la tenacité prend racine | Champ de kochia, Chine (© lingqi xie/Getty Images) | [![Quand la tenacité prend racine](https://www.bing.com/th?id=OHR.KochiaChina_FR-FR3921834032_320x240.jpg)](https://www.bing.com/th?id=OHR.KochiaChina_FR-FR3921834032_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-08-17 | La luce che illumina il cammino | Faro Lime Kiln sull'isola di San Juan, stato di Washington, USA (© Edmund Lowe Photography/Shutterstock) | [![La luce che illumina il cammino](https://www.bing.com/th?id=OHR.LimeKiln_IT-IT6111794447_320x240.jpg)](https://www.bing.com/th?id=OHR.LimeKiln_IT-IT6111794447_UHD.jpg) |
-| 2026-12-13 | Piccoli ma instancabili | Cavalli islandesi al tramonto (© Jude Limage/Getty Images) | [![Piccoli ma instancabili](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_320x240.jpg)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg) |
-| 2026-08-31 | Un design ipnotico | Cupola all'interno della moschea Tilla Kari Madrasa, Piazza Registan, Samarcanda, Uzbekistan (© Piero M. Bianchi/Getty Images) | [![Un design ipnotico](https://www.bing.com/th?id=OHR.SamarkandCeiling_IT-IT1763957510_320x240.jpg)](https://www.bing.com/th?id=OHR.SamarkandCeiling_IT-IT1763957510_UHD.jpg) |
+| 2026-08-18 | Geometria di una città stellare | Veduta aerea di Palmanova, una città-fortezza in Friuli, Italia (© Riccardo Saponi/Getty Images) | [![Geometria di una città stellare](https://www.bing.com/th?id=OHR.Palmanova_IT-IT8638241680_320x240.jpg)](https://www.bing.com/th?id=OHR.Palmanova_IT-IT8638241680_UHD.jpg) |
+| 2026-12-14 | Un istante da birdwatching | Organetto posato su un ontano durante una tempesta di neve, New York, USA (© Marie Read/Minden Pictures) | [![Un istante da birdwatching](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_320x240.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_UHD.jpg) |
+| 2026-09-01 | Buon Capodanno Bizantino! | Vista aerea del Fiordo di Furore, Costiera Amalfitana, Italia (© Artur Debat/Getty Images) | [![Buon Capodanno Bizantino!](https://www.bing.com/th?id=OHR.CapodannoBizantino_IT-IT2305233649_320x240.jpg)](https://www.bing.com/th?id=OHR.CapodannoBizantino_IT-IT2305233649_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-08-27 | 今日は世界湖沼の日 | マガディ湖, ケニア (© Denis-Huot/Nature Picture Library) | [![今日は世界湖沼の日](https://www.bing.com/th?id=OHR.LakeMagadi_JA-JP0125683063_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeMagadi_JA-JP0125683063_UHD.jpg) |
-| 2026-09-03 | 今日は米国原生自然法制定の記念日 | コヨーテ・ビュート, 米国 アリゾナ州 (© James Hager/Getty Images) | [![今日は米国原生自然法制定の記念日](https://www.bing.com/th?id=OHR.AZWilderness_JA-JP3309055326_320x240.jpg)](https://www.bing.com/th?id=OHR.AZWilderness_JA-JP3309055326_UHD.jpg) |
-| 2026-09-21 | 今週はラッコ啓蒙週間 | ラッコ, 米国 カリフォルニア州 (© Suzi Eszterhas/Minden Pictures) | [![今週はラッコ啓蒙週間](https://www.bing.com/th?id=OHR.GroomingOtter_JA-JP7012183872_320x240.jpg)](https://www.bing.com/th?id=OHR.GroomingOtter_JA-JP7012183872_UHD.jpg) |
+| 2026-08-28 | 海岸風景の中にそびえる修道院 | モン・サン＝ミシェル, フランス (© Clement LEONARD/Getty Images) | [![海岸風景の中にそびえる修道院](https://www.bing.com/th?id=OHR.MichelSunset_JA-JP0274204340_320x240.jpg)](https://www.bing.com/th?id=OHR.MichelSunset_JA-JP0274204340_UHD.jpg) |
+| 2026-09-04 | 草原の先にたたずむ灯台 | ヴェスターヘーファーザント灯台, ドイツ (© bluejayphoto/Getty Images) | [![草原の先にたたずむ灯台](https://www.bing.com/th?id=OHR.Westerheversand_JA-JP0136915036_320x240.jpg)](https://www.bing.com/th?id=OHR.Westerheversand_JA-JP0136915036_UHD.jpg) |
+| 2026-09-22 | 黄金色に染まる秋の森 | アスペンの森, 米国 ユタ州 (© Danita Delimont/Shutterstock) | [![黄金色に染まる秋の森](https://www.bing.com/th?id=OHR.FallAspens_JA-JP7201900997_320x240.jpg)](https://www.bing.com/th?id=OHR.FallAspens_JA-JP7201900997_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-05-22 | 海洋生命的律动 | 埃希环礁，土阿莫土群岛，法属波利尼西亚 (© WaterFrame_dpr/Alamy) | [![海洋生命的律动](https://www.bing.com/th?id=OHR.KauehiAtollLagoon_ZH-CN9552036080_320x240.jpg)](https://www.bing.com/th?id=OHR.KauehiAtollLagoon_ZH-CN9552036080_UHD.jpg) |
-| 2026-06-26 | 时事 | 泰晤士河, 伦敦, 英格兰 (© Daniel Lange/Getty Images) | [![时事](https://www.bing.com/th?id=OHR.ThamesSummer_ZH-CN5292532714_320x240.jpg)](https://www.bing.com/th?id=OHR.ThamesSummer_ZH-CN5292532714_UHD.jpg) |
-| 2026-01-21 | 冬日白雪中的一抹红 | 欧亚红松鼠 (© Galina Jacyna/Getty Images) | [![冬日白雪中的一抹红](https://www.bing.com/th?id=OHR.BerrySquirrel_ZH-CN7382553646_320x240.jpg)](https://www.bing.com/th?id=OHR.BerrySquirrel_ZH-CN7382553646_UHD.jpg) |
+| 2026-05-23 | 为龟类喝彩！ | 与蝴蝶在一起的乌龟 (© Patrick Gallet/Getty Images) | [![为龟类喝彩！](https://www.bing.com/th?id=OHR.ThreeTurtlesButterflies_ZH-CN7043849571_320x240.jpg)](https://www.bing.com/th?id=OHR.ThreeTurtlesButterflies_ZH-CN7043849571_UHD.jpg) |
+| 2026-06-27 | 逐渐失去立足之地的树木 | 博尼亚德海滩上的漂流木, 亨廷岛, 南卡罗来纳州, 美国 (© Frances/Adobe Stock) | [![逐渐失去立足之地的树木](https://www.bing.com/th?id=OHR.BoneyardBeach_ZH-CN5540590570_320x240.jpg)](https://www.bing.com/th?id=OHR.BoneyardBeach_ZH-CN5540590570_UHD.jpg) |
+| 2026-01-22 | 波西米亚温泉故事 | 卡罗维瓦利，波西米亚，捷克共和国 (© Henryk Sadura/Getty Images) | [![波西米亚温泉故事](https://www.bing.com/th?id=OHR.KarlovyVary_ZH-CN7585938362_320x240.jpg)](https://www.bing.com/th?id=OHR.KarlovyVary_ZH-CN7585938362_UHD.jpg) |
 

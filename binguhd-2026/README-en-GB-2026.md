@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated：2026-12-16 12:33:46 UTC
+> Last updated：2026-12-17 04:41:14 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,9 +8,9 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-11-23 | Geometrie in der Natur | Farnspitzen (© Reza Saputra/Getty Images) | [![Geometrie in der Natur](https://www.bing.com/th?id=OHR.FibonacciFern_DE-DE6300100112_320x240.jpg)](https://www.bing.com/th?id=OHR.FibonacciFern_DE-DE6300100112_UHD.jpg) |
-| 2026-01-12 | Winterzauber auf Otterart | Eurasischer Fischotter mit Jungtier, Estland (© Sven Zacek/naturepl.com) | [![Winterzauber auf Otterart](https://www.bing.com/th?id=OHR.SnowOtters_DE-DE8031426610_320x240.jpg)](https://www.bing.com/th?id=OHR.SnowOtters_DE-DE8031426610_UHD.jpg) |
-| 2026-11-10 | Die Lizenz zum Chillen | Luftaufnahme von Rose Island, Bahamas (© Abstract Aerial Art/Getty Images) | [![Die Lizenz zum Chillen](https://www.bing.com/th?id=OHR.RoseIsland_DE-DE1760101963_320x240.jpg)](https://www.bing.com/th?id=OHR.RoseIsland_DE-DE1760101963_UHD.jpg) |
+| 2026-11-24 | Herbstliche Tarnung | Eichhörnchen (Sciurus vulgaris) im Cairngorms-Nationalpark, Highlands, Schottland (© Scotland: The Big Picture/Minden Pictures) | [![Herbstliche Tarnung](https://www.bing.com/th?id=OHR.CairngormsSquirrel_DE-DE7485834001_320x240.jpg)](https://www.bing.com/th?id=OHR.CairngormsSquirrel_DE-DE7485834001_UHD.jpg) |
+| 2026-01-13 | Wo Zeit anders läuft | Tal von Clwyd, Wales (© Valerie Blencowe/Getty Images) | [![Wo Zeit anders läuft](https://www.bing.com/th?id=OHR.WalesWinter_DE-DE8247163112_320x240.jpg)](https://www.bing.com/th?id=OHR.WalesWinter_DE-DE8247163112_UHD.jpg) |
+| 2026-11-11 | Ein Wald voller Wunder | Der Atlantische Regenwald, Brasilien (© FG Trade/Getty Images) | [![Ein Wald voller Wunder](https://www.bing.com/th?id=OHR.Atlantica_DE-DE2362030432_320x240.jpg)](https://www.bing.com/th?id=OHR.Atlantica_DE-DE2362030432_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
@@ -24,17 +24,17 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-05-08 | More than a hee-haw | Sardinian donkey mare and foal, France (© Klein & Hubert/Nature Picture Library) | [![More than a hee-haw](https://www.bing.com/th?id=OHR.SardinianDonkey_EN-GB0103358048_320x240.jpg)](https://www.bing.com/th?id=OHR.SardinianDonkey_EN-GB0103358048_UHD.jpg) |
-| 2026-02-06 | Stuck in a grid | Salt evaporation ponds on the island of Gozo, Malta (© Marius Roman/Getty Images) | [![Stuck in a grid](https://www.bing.com/th?id=OHR.MaltaSalt_EN-GB4895639801_320x240.jpg)](https://www.bing.com/th?id=OHR.MaltaSalt_EN-GB4895639801_UHD.jpg) |
-| 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg) |
+| 2026-05-09 | The architect of Krka | Skradinski Buk Waterfall in Krka National Park, Croatia (© Amazing Aerial Agency/Adobe Stock) | [![The architect of Krka](https://www.bing.com/th?id=OHR.SkradinskiBuk_EN-GB0974720288_320x240.jpg)](https://www.bing.com/th?id=OHR.SkradinskiBuk_EN-GB0974720288_UHD.jpg) |
+| 2026-02-07 | Ra Gusela—peak of the Olympic season | Ra Gusela peak at Giau Pass, near Cortina d'Ampezzo, Italy (© Tomasz Podolski/Getty Images) | [![Ra Gusela—peak of the Olympic season](https://www.bing.com/th?id=OHR.GiauPass_EN-GB8439205435_320x240.jpg)](https://www.bing.com/th?id=OHR.GiauPass_EN-GB8439205435_UHD.jpg) |
+| 2026-12-11 | Breath of the wild | Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Breath of the wild](https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_320x240.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-02-26 | One grand view | Grand Canyon and the Colorado River, Arizona, United States (© Matt Anderson Photography/Getty Images) | [![One grand view](https://www.bing.com/th?id=OHR.GrandSunset_EN-IN1771406239_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandSunset_EN-IN1771406239_UHD.jpg) |
-| 2026-07-25 | Into Galicia's hidden arches | Praia das Catedrais, Galicia, Spain (© Tui De Roy/Amazing Aerial Agency/Abobe Stock) | [![Into Galicia's hidden arches](https://www.bing.com/th?id=OHR.GaliciaBeach_EN-IN8935924229_320x240.jpg)](https://www.bing.com/th?id=OHR.GaliciaBeach_EN-IN8935924229_UHD.jpg) |
-| 2026-09-06 | A reservoir of reflections | Lake Fyans, Grampians National Park, Victoria, Australia (© tracielouise/Getty Images) | [![A reservoir of reflections](https://www.bing.com/th?id=OHR.LakeFyans_EN-IN6678174820_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeFyans_EN-IN6678174820_UHD.jpg) |
+| 2026-02-27 | Life on thinning ice | Polar bear cub walking across pack ice, Arctic National Wildlife Refuge, Alaska, United States (© Steven Kazlowski/naturepl.com) | [![Life on thinning ice](https://www.bing.com/th?id=OHR.ArcitcCub_EN-IN2131361524_320x240.jpg)](https://www.bing.com/th?id=OHR.ArcitcCub_EN-IN2131361524_UHD.jpg) |
+| 2026-07-26 | Between land and sea, life begins | Red mangrove in the Pig Keys, Honduras (© Mac Stone/Tandem Stills + Motion) | [![Between land and sea, life begins](https://www.bing.com/th?id=OHR.RedMangroveSunrise_EN-IN9234069771_320x240.jpg)](https://www.bing.com/th?id=OHR.RedMangroveSunrise_EN-IN9234069771_UHD.jpg) |
+| 2026-09-07 | Where history flows along the canal | Old Town Hall, Bamberg, Germany (© SCStock/Getty Images) | [![Where history flows along the canal](https://www.bing.com/th?id=OHR.BambergTownhall_EN-IN6755744687_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_EN-IN6755744687_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
@@ -48,31 +48,31 @@
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-02-21 | Majesté alpine | Le bouquetin des Alpes (© AUSLOOS Henry/hemis.fr/Alamy) | [![Majesté alpine](https://www.bing.com/th?id=OHR.CapraIbex_FR-FR0715684177_320x240.jpg)](https://www.bing.com/th?id=OHR.CapraIbex_FR-FR0715684177_UHD.jpg) |
-| 2026-11-30 | Géologie en mouvement | Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images) | [![Géologie en mouvement](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg) |
-| 2026-08-16 | Guidé par des cygnes | Monastère de Ross Errilly, Comté de Galway, Irlande (© Maria Janus/Shutterstock) | [![Guidé par des cygnes](https://www.bing.com/th?id=OHR.RossErrillyRuins_FR-FR6708321048_320x240.jpg)](https://www.bing.com/th?id=OHR.RossErrillyRuins_FR-FR6708321048_UHD.jpg) |
+| 2026-02-22 | La colline mère | Mam Tor, Derbyshire, Angleterre (© john finney photography/Getty Images) | [![La colline mère](https://www.bing.com/th?id=OHR.MamTorSunrise_FR-FR2300424858_320x240.jpg)](https://www.bing.com/th?id=OHR.MamTorSunrise_FR-FR2300424858_UHD.jpg) |
+| 2026-12-01 | Le royaume des empereurs | Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library) | [![Le royaume des empereurs](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_320x240.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg) |
+| 2026-08-17 | Nage droit devant toi ! | Trois faux poissons-clowns dans une anémone de mer, Île de Cabilao, Bohol, Philippines (© Franco Banfi/Nature Picture Library) | [![Nage droit devant toi !](https://www.bing.com/th?id=OHR.CabilaoClowns_FR-FR3714615654_320x240.jpg)](https://www.bing.com/th?id=OHR.CabilaoClowns_FR-FR3714615654_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-01-21 | Radici, semi e futuro | Scoiattolo rosso eurasiatico (© Galina Jacyna/Getty Images) | [![Radici, semi e futuro](https://www.bing.com/th?id=OHR.BerrySquirrel_IT-IT4115553283_320x240.jpg)](https://www.bing.com/th?id=OHR.BerrySquirrel_IT-IT4115553283_UHD.jpg) |
+| 2026-04-17 | Eroi della notte | Pipistrello con il suo cucciolo, Yarra Bend Park, Australia (© Doug Gimesy/Nature Picture Library) | [![Eroi della notte](https://www.bing.com/th?id=OHR.FlyingFoxMom_IT-IT3683219154_320x240.jpg)](https://www.bing.com/th?id=OHR.FlyingFoxMom_IT-IT3683219154_UHD.jpg) |
 | 2026-01-20 | Danza tra i ghiacchi | Pinguino Gentoo, Isola Petermann, Antartide (© Paul Souders/DanitaDelimont.com/Alamy) | [![Danza tra i ghiacchi](https://www.bing.com/th?id=OHR.IciclePenguin_IT-IT4498026851_320x240.jpg)](https://www.bing.com/th?id=OHR.IciclePenguin_IT-IT4498026851_UHD.jpg) |
-| 2026-04-16 | Onde bucoliche | Colline ondulate al tramonto, Toscana (© StevanZZ/Getty Images) | [![Onde bucoliche](https://www.bing.com/th?id=OHR.ToscanaSpring_IT-IT2623065946_320x240.jpg)](https://www.bing.com/th?id=OHR.ToscanaSpring_IT-IT2623065946_UHD.jpg) |
-| 2026-01-19 | Chimica artistica | Lago Abraham, Alberta, Canada (© Luis F Arevalo/Getty Images) | [![Chimica artistica](https://www.bing.com/th?id=OHR.BubblesAbraham_IT-IT4374269111_320x240.jpg)](https://www.bing.com/th?id=OHR.BubblesAbraham_IT-IT4374269111_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-11-19 | アイデアが形になる場所 | ジャウメ・プレンサの彫刻「ボディ・オブ・ノレッジ」、ゲーテ大学、フランクフルト、ドイツ (© Todamo/Shutterstock) | [![アイデアが形になる場所](https://www.bing.com/th?id=OHR.KnowledgeSculpture_JA-JP6514822082_320x240.jpg)](https://www.bing.com/th?id=OHR.KnowledgeSculpture_JA-JP6514822082_UHD.jpg) |
-| 2026-12-02 | 朝日に染まるバレッタ | 歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images) | [![朝日に染まるバレッタ](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_320x240.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg) |
-| 2026-11-05 | 山頂へ、もう一歩 | 石垣に設けられた木製の踏み越し段、ブラック・クラッグ、湖水地方、イギリス (© Alex Treadway/Getty Images) | [![山頂へ、もう一歩](https://www.bing.com/th?id=OHR.StileCrossing_JA-JP3443452365_320x240.jpg)](https://www.bing.com/th?id=OHR.StileCrossing_JA-JP3443452365_UHD.jpg) |
+| 2026-11-20 | フィヨルドを訪れる冬の使者 | 潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー (© Espen Bergersen/Minden Pictures) | [![フィヨルドを訪れる冬の使者](https://www.bing.com/th?id=OHR.Megaptera_JA-JP4163269980_320x240.jpg)](https://www.bing.com/th?id=OHR.Megaptera_JA-JP4163269980_UHD.jpg) |
+| 2026-12-03 | 歴史に根を張る木 | アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures) | [![歴史に根を張る木](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_320x240.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg) |
+| 2026-11-06 | マウイ島を抜ける緑のトンネル | ピピワイ・トレイルの竹林、ハレアカラ国立公園、マウイ島、ハワイ、アメリカ (© MNStudio/Getty Images) | [![マウイ島を抜ける緑のトンネル](https://www.bing.com/th?id=OHR.PipiwaiTrail_JA-JP1383562325_320x240.jpg)](https://www.bing.com/th?id=OHR.PipiwaiTrail_JA-JP1383562325_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-06-30 | 阴影被拉得修长之处 | 马赛马拉国家保护区日落时分的长颈鹿, 肯尼亚 (© danm/Getty Images) | [![阴影被拉得修长之处](https://www.bing.com/th?id=OHR.MasaiGiraffe_ZH-CN1665123897_320x240.jpg)](https://www.bing.com/th?id=OHR.MasaiGiraffe_ZH-CN1665123897_UHD.jpg) |
-| 2026-08-12 | 值得守护的巨兽 | 安博塞利国家公园的非洲草原象群，卡贾多郡，肯尼亚 (© Ibrahim Suha Derbent/Getty Images) | [![值得守护的巨兽](https://www.bing.com/th?id=OHR.ElephantDay_ZH-CN8350171749_320x240.jpg)](https://www.bing.com/th?id=OHR.ElephantDay_ZH-CN8350171749_UHD.jpg) |
-| 2026-07-20 | 月瞰寰宇 | 月球与地球由阿耳忒弥斯2号机组人员拍摄 (© NASA) | [![月瞰寰宇](https://www.bing.com/th?id=OHR.Artemis_ZH-CN3540365575_320x240.jpg)](https://www.bing.com/th?id=OHR.Artemis_ZH-CN3540365575_UHD.jpg) |
+| 2026-07-01 | 大西洋雕琢而成的加拿大 | 地牢省立公园, 纽芬兰和拉布拉多省, 加拿大 (© Kaitlyn McLachlan/Getty Images) | [![大西洋雕琢而成的加拿大](https://www.bing.com/th?id=OHR.DungeonPark_ZH-CN9544093701_320x240.jpg)](https://www.bing.com/th?id=OHR.DungeonPark_ZH-CN9544093701_UHD.jpg) |
+| 2026-08-13 | 许个愿吧 | 泰德天文台上空的英仙座流星，加那利群岛，西班牙 (© Westend61/Getty Images) | [![许个愿吧](https://www.bing.com/th?id=OHR.PerseidasTenerife_ZH-CN8520379683_320x240.jpg)](https://www.bing.com/th?id=OHR.PerseidasTenerife_ZH-CN8520379683_UHD.jpg) |
+| 2026-07-21 | 拱影寻踪 | 圣卡塔琳娜拱门，安提瓜，危地马拉 (© Filippo Maria Bianchi/Getty Images) | [![拱影寻踪](https://www.bing.com/th?id=OHR.SantaCatalina_ZH-CN6223370790_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatalina_ZH-CN6223370790_UHD.jpg) |
 
