@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-17 04:39:39 UTC
+> Ultimo aggiornamento: 2026-12-18 03:56:04 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-18 | Un mare di luci | Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images) | [![Un mare di luci](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_UHD.jpg) |
 | 2026-12-17 | Rotaie da sogno | Primo ponte sul fiume Tadami, prefettura di Fukushima, Giappone (© iStock/Getty Images Plus) | [![Rotaie da sogno](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_UHD.jpg) |
 | 2026-12-16 | I colori caldi della neve | Foresta di abeti rossi e montagne all'alba, Pokljuka, Slovenia (© 24K-Production/Alamy) | [![I colori caldi della neve](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_UHD.jpg) |
 | 2026-12-15 | La Foresta Nera cambia colore | Mercatino di Natale nella Gola di Ravenna, Foresta Nera, Germania (© Arnulf Hettrich/Getty Images) | [![La Foresta Nera cambia colore](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_UHD.jpg) |
