@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-18 03:52:50 UTC
+> Zuletzt aktualisiert: 2026-12-19 03:48:33 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-19 | Winter in schwarz-weiß | Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden) | [![Winter in schwarz-weiß](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg) |
 | 2026-12-18 | Glänzende Inspiration | Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images) | [![Glänzende Inspiration](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg) |
 | 2026-12-17 | Eine malerische Strecke | Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus) | [![Eine malerische Strecke](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg) |
 | 2026-12-16 | Schnee und Alpenglühen | Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy) | [![Schnee und Alpenglühen](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg) |
