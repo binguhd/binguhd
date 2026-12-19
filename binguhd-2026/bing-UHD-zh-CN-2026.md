@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新: 2026-12-18 03:57:07 UTC
+> 最后更新: 2026-12-19 03:53:03 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-19 | 黑白相映的冬天 | 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden) | [![黑白相映的冬天](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg) |
 | 2026-12-18 | 灵感闪耀的光芒 | 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images) | [![灵感闪耀的光芒](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg) |
 | 2026-12-17 | 沿途皆是风景 | 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus) | [![沿途皆是风景](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) |
 | 2026-12-16 | 白雪与山辉 | 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy) | [![白雪与山辉](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) |
