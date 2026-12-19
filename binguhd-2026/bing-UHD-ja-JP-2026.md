@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新: 2026-12-18 03:56:39 UTC
+> 最終更新: 2026-12-19 03:52:27 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-19 | 白と黒の冬景色 | 木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden) | [![白と黒の冬景色](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg) |
 | 2026-12-18 | 詩人を魅了した港町 | ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images) | [![詩人を魅了した港町](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg) |
 | 2026-12-17 | 絶景を楽しむ列車の旅 | 第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus) | [![絶景を楽しむ列車の旅](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg) |
 | 2026-12-16 | 雪山を染める朝の光 | 朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy) | [![雪山を染める朝の光](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg) |
