@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-12-19 03:50:43 UTC
+> Last updated: 2026-12-20 03:38:19 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-20 | A black and white winter | Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden) | [![A black and white winter](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) |
 | 2026-12-19 | The glow of inspiration | Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images) | [![The glow of inspiration](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) |
 | 2026-12-18 | Taking the scenic route | First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus) | [![Taking the scenic route](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) |
 | 2026-12-17 | Snow and alpenglow | Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy) | [![Snow and alpenglow](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_320x240.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg) |
