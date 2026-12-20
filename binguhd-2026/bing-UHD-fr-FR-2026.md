@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-19 03:51:16 UTC
+> Dernière mise à jour: 2026-12-20 03:38:52 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-20 | De quoi réchauffer les nuits polaires | Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock) | [![De quoi réchauffer les nuits polaires](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_320x240.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg) |
 | 2026-12-19 | Hiver en noir et blanc | Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden) | [![Hiver en noir et blanc](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg) |
 | 2026-12-18 | Lueur d'inspiration | Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images) | [![Lueur d'inspiration](https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg) |
 | 2026-12-17 | Emprunter l’itinéraire panoramique | Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus) | [![Emprunter l’itinéraire panoramique](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg) |
