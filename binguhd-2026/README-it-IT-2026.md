@@ -1,6 +1,6 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-20 06:38:19 UTC
+> Ultimo aggiornamento：2026-12-21 03:58:37 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-12-08 | Tanz der Nordlichter | Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images) | [![Tanz der Nordlichter](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_320x240.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg) |
-| 2026-04-01 | Sprung in den April | Japanischer Laubfrosch in einer rosa Prunkwinde (© Tetsuya Tanooka/Getty Images) | [![Sprung in den April](https://www.bing.com/th?id=OHR.JapaneseTreeFrog_DE-DE8961418037_320x240.jpg)](https://www.bing.com/th?id=OHR.JapaneseTreeFrog_DE-DE8961418037_UHD.jpg) |
-| 2026-07-24 | In voller Farbe | Schwarm von Kubaflamingos, Insel Isabela, Galápagos-Inseln, Ecuador (© Tui De Roy/Nature Picture Library) | [![In voller Farbe](https://www.bing.com/th?id=OHR.GalapagosFlamingos_DE-DE1918476943_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosFlamingos_DE-DE1918476943_UHD.jpg) |
+| 2026-09-08 | Goldene Felder | Buche in einem Getreidefeld, East Meon, South-Downs-Nationalpark, Hampshire, England (© Guy Edwardes/Minden Pictures) | [![Goldene Felder](https://www.bing.com/th?id=OHR.BeechEngland_DE-DE7492588392_320x240.jpg)](https://www.bing.com/th?id=OHR.BeechEngland_DE-DE7492588392_UHD.jpg) |
+| 2026-12-09 | Im Glanz der Geschichte | Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images) | [![Im Glanz der Geschichte](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg) |
+| 2026-04-02 | Muster des Frühlings | Wildblumenblüte, Central Valley, Kalifornien, USA (© Jeff Lewis/Tandem Stills + Motion) | [![Muster des Frühlings](https://www.bing.com/th?id=OHR.WildflowerValley_DE-DE5324757091_320x240.jpg)](https://www.bing.com/th?id=OHR.WildflowerValley_DE-DE5324757091_UHD.jpg) |
 
 ## 🍁 [Inglese (Canada)](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-03-28 | Still burning bright | Radio City Music Hall in New York City, United States (© Clarence Holmes Photography/Alamy) | [![Still burning bright](https://www.bing.com/th?id=OHR.RadioCityHall_EN-CA3187360492_320x240.jpg)](https://www.bing.com/th?id=OHR.RadioCityHall_EN-CA3187360492_UHD.jpg) |
 | 2026-07-25 | Family, in full colour | Flock of American flamingos, Isabela Island, Galápagos Islands, Ecuador (© Tui De Roy/Nature Picture Library) | [![Family, in full colour](https://www.bing.com/th?id=OHR.GalapagosFlamingos_EN-CA4325829188_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosFlamingos_EN-CA4325829188_UHD.jpg) |
-| 2026-01-18 | The dome of Piazza del Plebiscito | Basilica of San Francesco di Paola, Naples, Italy (© javarman3/Getty Images) | [![The dome of Piazza del Plebiscito](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-CA4228859638_320x240.jpg)](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-CA4228859638_UHD.jpg) |
+| 2026-03-29 | The untamed spirit | African buffalo, Ngorongoro Crater, Tanzania (© jesuss8/500px/Getty Images) | [![The untamed spirit](https://www.bing.com/th?id=OHR.CapeBuffalo_EN-CA3514902846_320x240.jpg)](https://www.bing.com/th?id=OHR.CapeBuffalo_EN-CA3514902846_UHD.jpg) |
+| 2026-07-26 | Into Galicia's hidden arches | Praia das Catedrais, Galicia, Spain (© Tui De Roy/Amazing Aerial Agency/Abobe Stock) | [![Into Galicia's hidden arches](https://www.bing.com/th?id=OHR.GaliciaBeach_EN-CA4896799144_320x240.jpg)](https://www.bing.com/th?id=OHR.GaliciaBeach_EN-CA4896799144_UHD.jpg) |
 
 ## 🌹 [Inglese (Regno Unito)](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-06-12 | A flash in flight | European bee-eater in Sierra de Grazalema Natural Park, Cádiz, Spain (© Andres M. Dominguez/Nature Picture Library) | [![A flash in flight](https://www.bing.com/th?id=OHR.SpainBeeEater_EN-GB0400736039_320x240.jpg)](https://www.bing.com/th?id=OHR.SpainBeeEater_EN-GB0400736039_UHD.jpg) |
-| 2026-06-27 | The trees that lost ground | Driftwood on Boneyard Beach, Hunting Island, South Carolina, United States (© Frances/Adobe Stock) | [![The trees that lost ground](https://www.bing.com/th?id=OHR.BoneyardBeach_EN-GB1157661849_320x240.jpg)](https://www.bing.com/th?id=OHR.BoneyardBeach_EN-GB1157661849_UHD.jpg) |
-| 2026-10-06 | Earth's story in stripes | Danxia landform, Zhangye National Geopark, Gansu, China (© Weiquan Lin/Getty Images) | [![Earth's story in stripes](https://www.bing.com/th?id=OHR.DanxiaLandform_EN-GB2873051697_320x240.jpg)](https://www.bing.com/th?id=OHR.DanxiaLandform_EN-GB2873051697_UHD.jpg) |
+| 2026-01-18 | The dome of Piazza del Plebiscito | Basilica of San Francesco di Paola, Naples, Italy (© javarman3/Getty Images) | [![The dome of Piazza del Plebiscito](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-GB2516304754_320x240.jpg)](https://www.bing.com/th?id=OHR.NaplesBasilica_EN-GB2516304754_UHD.jpg) |
+| 2026-06-13 | Marching to the royal beat | Members of the Household Cavalry Mounted Regiment at Hyde Park, London (© Leon Neal/Staff/Getty Images) | [![Marching to the royal beat](https://www.bing.com/th?id=OHR.TroopingTheColour2026_EN-GB9412651820_320x240.jpg)](https://www.bing.com/th?id=OHR.TroopingTheColour2026_EN-GB9412651820_UHD.jpg) |
+| 2026-06-28 | Looking sharp | Saguaro cacti near Windgate Pass, McDowell Range, Arizona, United States (© Eric Mischke/Getty Images) | [![Looking sharp](https://www.bing.com/th?id=OHR.SaguaroSun_EN-GB1588043989_320x240.jpg)](https://www.bing.com/th?id=OHR.SaguaroSun_EN-GB1588043989_UHD.jpg) |
 
 ## 🦁 [Inglese (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-01-29 | A tall story of Milwaukee | The eight-story open atrium of Milwaukee City Hall, Wisconsin, United States (© lavin photography/Getty Images) | [![A tall story of Milwaukee](https://www.bing.com/th?id=OHR.MilwaukeeHall_EN-IN0132722943_320x240.jpg)](https://www.bing.com/th?id=OHR.MilwaukeeHall_EN-IN0132722943_UHD.jpg) |
-| 2026-11-01 | Mist among the trees | Black Forest, Baden-Württemberg, Germany (© Britus/Getty Images) | [![Mist among the trees](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-IN9123894203_320x240.jpg)](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-IN9123894203_UHD.jpg) |
-| 2026-01-08 | Rust meets rush | Starling murmuration over the ruins of Brighton's West Pier, England (© Philip Reeve/Photodisc/Getty Images) | [![Rust meets rush](https://www.bing.com/th?id=OHR.StarlingBrighton2025_EN-IN2955715491_320x240.jpg)](https://www.bing.com/th?id=OHR.StarlingBrighton2025_EN-IN2955715491_UHD.jpg) |
+| 2026-10-07 | Puzzled? Follow the trail | Moss-covered rocks in Puzzlewood, Forest of Dean, Gloucestershire, England (© Fulcanelli_AOS/Getty Images) | [![Puzzled? Follow the trail](https://www.bing.com/th?id=OHR.ForestofDean_EN-IN7618980046_320x240.jpg)](https://www.bing.com/th?id=OHR.ForestofDean_EN-IN7618980046_UHD.jpg) |
+| 2026-01-30 | Where the sea makes way | St. Michael's Mount in Marazion, Cornwall, England (© Baxter Bradford/robertharding/Getty Images) | [![Where the sea makes way](https://www.bing.com/th?id=OHR.StMichaelsCornwall_EN-IN0431194953_320x240.jpg)](https://www.bing.com/th?id=OHR.StMichaelsCornwall_EN-IN0431194953_UHD.jpg) |
+| 2026-11-02 | A future written in ice | Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock) | [![A future written in ice](https://www.bing.com/th?id=OHR.HudsonBear_EN-IN9299365522_320x240.jpg)](https://www.bing.com/th?id=OHR.HudsonBear_EN-IN9299365522_UHD.jpg) |
 
 ## 🗽 [Inglese (Stati Uniti)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-01-21 | Life on the edge of the ice | Gentoo penguin, Petermann Island, Antarctica (© Paul Souders/DanitaDelimont.com/Alamy) | [![Life on the edge of the ice](https://www.bing.com/th?id=OHR.IciclePenguin_EN-US0727591285_320x240.jpg)](https://www.bing.com/th?id=OHR.IciclePenguin_EN-US0727591285_UHD.jpg) |
-| 2026-01-23 | A Bohemian spa story | Karlovy Vary, Bohemia, Czechia (© Henryk Sadura/Getty Images) | [![A Bohemian spa story](https://www.bing.com/th?id=OHR.KarlovyVary_EN-US0856094511_320x240.jpg)](https://www.bing.com/th?id=OHR.KarlovyVary_EN-US0856094511_UHD.jpg) |
-| 2026-06-13 | A flash in flight | European bee-eater, Sierra de Grazalema Natural Park, Cádiz, Spain (© Andres M. Dominguez/Nature Picture Library) | [![A flash in flight](https://www.bing.com/th?id=OHR.SpainBeeEater_EN-US5920719155_320x240.jpg)](https://www.bing.com/th?id=OHR.SpainBeeEater_EN-US5920719155_UHD.jpg) |
+| 2026-01-09 | Rust meets rush | Starling murmuration over the ruins of Brighton's West Pier, England (© Philip Reeve/Photodisc/Getty Images) | [![Rust meets rush](https://www.bing.com/th?id=OHR.StarlingBrighton2025_EN-US6998438769_320x240.jpg)](https://www.bing.com/th?id=OHR.StarlingBrighton2025_EN-US6998438769_UHD.jpg) |
+| 2026-01-22 | A flash of red in the winter white | Eurasian red squirrel (© Galina Jacyna/Getty Images) | [![A flash of red in the winter white](https://www.bing.com/th?id=OHR.BerrySquirrel_EN-US0798771452_320x240.jpg)](https://www.bing.com/th?id=OHR.BerrySquirrel_EN-US0798771452_UHD.jpg) |
+| 2026-01-24 | Feasting through frost | Sheep grazing in snow, Iceland (© Christophe Lehenaff/Getty Images) | [![Feasting through frost](https://www.bing.com/th?id=OHR.IcelandSheep_EN-US8273507799_320x240.jpg)](https://www.bing.com/th?id=OHR.IcelandSheep_EN-US8273507799_UHD.jpg) |
 
 ## 🐓 [Francese (Francia)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-05-10 | Plonger, s’envoler et survivre | Macareux moines, Pays de Galles (© FLPA/Alamy) | [![Plonger, s’envoler et survivre](https://www.bing.com/th?id=OHR.Fratercula_FR-FR5694797887_320x240.jpg)](https://www.bing.com/th?id=OHR.Fratercula_FR-FR5694797887_UHD.jpg) |
-| 2026-02-25 | Au cœur de la glace | Grotte de glace du Glacier Mendenhall, Alaska, États-Unis (© Designpics/Adobe Stock) | [![Au cœur de la glace](https://www.bing.com/th?id=OHR.MendenhallCave_FR-FR9944506951_320x240.jpg)](https://www.bing.com/th?id=OHR.MendenhallCave_FR-FR9944506951_UHD.jpg) |
-| 2026-04-21 | La patrouille piquante du printemps | Hérisson d’Europe (© Klein & Hubert/Nature Picture Library) | [![La patrouille piquante du printemps](https://www.bing.com/th?id=OHR.SpringHedgehog_FR-FR8882145439_320x240.jpg)](https://www.bing.com/th?id=OHR.SpringHedgehog_FR-FR8882145439_UHD.jpg) |
+| 2026-06-14 | C’est la danse des canards | Canard colvert (© Philippe Paternolli/Getty Images) | [![C’est la danse des canards](https://www.bing.com/th?id=OHR.DuckPond_FR-FR7676171535_320x240.jpg)](https://www.bing.com/th?id=OHR.DuckPond_FR-FR7676171535_UHD.jpg) |
+| 2026-05-11 | Une architecture sous-marine | Vue aérienne de la Grande Barrière de Corail, Queensland, Australie (© Francesco Riccardo Iacomino/Getty Images) | [![Une architecture sous-marine](https://www.bing.com/th?id=OHR.QueenslandReef_FR-FR7051247989_320x240.jpg)](https://www.bing.com/th?id=OHR.QueenslandReef_FR-FR7051247989_UHD.jpg) |
+| 2026-02-26 | Une vue dont on ne se lasse pas | Le Grand Canyon et le fleuve Colorado, Arizona, États-Unis (© Matt Anderson Photography/Getty Images) | [![Une vue dont on ne se lasse pas](https://www.bing.com/th?id=OHR.GrandSunset_FR-FR2170146238_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandSunset_FR-FR2170146238_UHD.jpg) |
 
 ## ⭐ [Italiano (Italia)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-08-14 | Progettato per gli animali | Veduta aerea di un passaggio faunistico vicino a Zakrzów, Polonia (© bbsferrari/Getty Images) | [![Progettato per gli animali](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_IT-IT3470939727_320x240.jpg)](https://www.bing.com/th?id=OHR.WildlifeCrossingPoland_IT-IT3470939727_UHD.jpg) |
-| 2026-09-03 | Onde statiche | Coyote Buttes, Monumento Nazionale Vermilion Cliffs, Arizona, USA (© James Hager/Getty Images) | [![Onde statiche](https://www.bing.com/th?id=OHR.AZWilderness_IT-IT2616845424_320x240.jpg)](https://www.bing.com/th?id=OHR.AZWilderness_IT-IT2616845424_UHD.jpg) |
-| 2026-11-28 | Ponti attraverso il tempo | Città Vecchia, fiume Moldava, Praga, Cechia (© Lara_Uhryn/Getty Images) | [![Ponti attraverso il tempo](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_320x240.jpg)](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_UHD.jpg) |
+| 2026-04-22 | Il potere della protesta | Riserva naturale di Alam-Pedja, contea di Tartu, Estonia (© Sven Zacek/Nature Picture Library) | [![Il potere della protesta](https://www.bing.com/th?id=OHR.TartuEstonia_IT-IT3277915557_320x240.jpg)](https://www.bing.com/th?id=OHR.TartuEstonia_IT-IT3277915557_UHD.jpg) |
+| 2026-08-15 | Momenti di convivialità e buon cibo | Cala Spinosa, Capo Testa, Santa Teresa di Gallura, Sardegna, Italia (© Francesco Riccardo Iacomino/Moment/Getty Images) | [![Momenti di convivialità e buon cibo](https://www.bing.com/th?id=OHR.EstateItaliana_IT-IT7841784337_320x240.jpg)](https://www.bing.com/th?id=OHR.EstateItaliana_IT-IT7841784337_UHD.jpg) |
+| 2026-09-04 | Rosso e bianco all'orizzonte | Faro di Westerheversand in Westerhever, Schleswig-Holstein, Germania (© bluejayphoto/Getty Images) | [![Rosso e bianco all'orizzonte](https://www.bing.com/th?id=OHR.Westerheversand_IT-IT2705992595_320x240.jpg)](https://www.bing.com/th?id=OHR.Westerheversand_IT-IT2705992595_UHD.jpg) |
 
 ## 🌸 [Giapponese (Giappone)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-09-06 | 空を映す静かな人工貯水池 | ファイアンズ湖, オーストラリア (© tracielouise/Getty Images) | [![空を映す静かな人工貯水池](https://www.bing.com/th?id=OHR.LakeFyans_JA-JP2778092364_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeFyans_JA-JP2778092364_UHD.jpg) |
-| 2026-07-09 | 光差す山岳地帯の棚田 | サパの棚田, ベトナム (© Anujak Jaimook/Getty Images) | [![光差す山岳地帯の棚田](https://www.bing.com/th?id=OHR.SapaVietnam_JA-JP3354489397_320x240.jpg)](https://www.bing.com/th?id=OHR.SapaVietnam_JA-JP3354489397_UHD.jpg) |
-| 2026-04-28 | 木の上でくつろぐ野生動物 | メガネグマ, エクアドル (© Andy Rouse/Nature Picture Library) | [![木の上でくつろぐ野生動物](https://www.bing.com/th?id=OHR.AndeanBear_JA-JP1349028050_320x240.jpg)](https://www.bing.com/th?id=OHR.AndeanBear_JA-JP1349028050_UHD.jpg) |
+| 2026-11-29 | 海を渡る一本の橋 | 上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images) | [![海を渡る一本の橋](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_320x240.jpg)](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg) |
+| 2026-09-07 | 川の上に建つ旧市庁舎 | バンベルク市街, ドイツ (© SCStock/Getty Images) | [![川の上に建つ旧市庁舎](https://www.bing.com/th?id=OHR.BambergTownhall_JA-JP4474746509_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_JA-JP4474746509_UHD.jpg) |
+| 2026-07-10 | 浜辺に打ち寄せる波 | ビクトリア州にあるビーチ, オーストラリア (© Nearmap/Getty Images) | [![浜辺に打ち寄せる波](https://www.bing.com/th?id=OHR.VictoriaBeach_JA-JP5622574083_320x240.jpg)](https://www.bing.com/th?id=OHR.VictoriaBeach_JA-JP5622574083_UHD.jpg) |
 
 ## 🐉 [Cinese semplificato (Cina)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-09-25 | 当月亮也来赴会 | 庆祝中秋节的中国灯笼 (© LeeYiuTung/Getty Images) | [![当月亮也来赴会](https://www.bing.com/th?id=OHR.MidAutumn2026_ZH-CN8947536773_320x240.jpg)](https://www.bing.com/th?id=OHR.MidAutumn2026_ZH-CN8947536773_UHD.jpg) |
-| 2026-03-27 | 依然明亮地燃烧着 | 纽约市的无线电城音乐厅, 美国 (© Clarence Holmes Photography/Alamy) | [![依然明亮地燃烧着](https://www.bing.com/th?id=OHR.RadioCityHall_ZH-CN5492649461_320x240.jpg)](https://www.bing.com/th?id=OHR.RadioCityHall_ZH-CN5492649461_UHD.jpg) |
-| 2026-10-26 | 大自然的秋日乐章 | 秋日瀑布，西托沃附近，普罗夫迪夫州，保加利亚 (© Nadya85/Getty Images) | [![大自然的秋日乐章](https://www.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_320x240.jpg)](https://www.bing.com/th?id=OHR.SitovoWaterfall_ZH-CN8495214046_UHD.jpg) |
+| 2026-04-29 | 历史镌刻于石上 | 塔霍河岸边的贝伦塔, 里斯本, 葡萄牙 (© f9photos/Getty Images) | [![历史镌刻于石上](https://www.bing.com/th?id=OHR.BelemTowerBank_ZH-CN6235906597_320x240.jpg)](https://www.bing.com/th?id=OHR.BelemTowerBank_ZH-CN6235906597_UHD.jpg) |
+| 2026-09-26 | 写在大地上的故事 | 熊耳国家纪念区附近的雪松台地和骡子角，犹他州，美国 (© Jeff Clay/Tandem Stills + Motion) | [![写在大地上的故事](https://www.bing.com/th?id=OHR.BearsEars_ZH-CN0496897450_320x240.jpg)](https://www.bing.com/th?id=OHR.BearsEars_ZH-CN0496897450_UHD.jpg) |
+| 2026-03-28 | 未驯服的精神 | 非洲水牛, 恩戈罗恩戈罗火山口, 坦桑尼亚 (© jesuss8/500px/Getty Images) | [![未驯服的精神](https://www.bing.com/th?id=OHR.CapeBuffalo_ZH-CN5591123662_320x240.jpg)](https://www.bing.com/th?id=OHR.CapeBuffalo_ZH-CN5591123662_UHD.jpg) |
 
