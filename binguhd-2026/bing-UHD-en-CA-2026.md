@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated: 2026-12-20 03:36:37 UTC
+> Last updated: 2026-12-21 03:54:13 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-21 | Warming up the polar night | Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock) | [![Warming up the polar night](https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649_320x240.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649_UHD.jpg) |
 | 2026-12-20 | A black and white winter | Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden) | [![A black and white winter](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg) |
 | 2026-12-19 | The glow of inspiration | Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images) | [![The glow of inspiration](https://www.bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_320x240.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_UHD.jpg) |
 | 2026-12-18 | Taking the scenic route | First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus) | [![Taking the scenic route](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-CA7571627233_320x240.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-CA7571627233_UHD.jpg) |
