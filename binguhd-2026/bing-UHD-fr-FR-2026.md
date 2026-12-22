@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-21 03:56:25 UTC
+> Dernière mise à jour: 2026-12-22 05:32:07 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-22 | Cap sur la lumière | Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images) | [![Cap sur la lumière](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg) |
 | 2026-12-21 | Lumière dorée sous les arches | Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images) | [![Lumière dorée sous les arches](https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_320x240.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_UHD.jpg) |
 | 2026-12-20 | De quoi réchauffer les nuits polaires | Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock) | [![De quoi réchauffer les nuits polaires](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_320x240.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg) |
 | 2026-12-19 | Hiver en noir et blanc | Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden) | [![Hiver en noir et blanc](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg) |
