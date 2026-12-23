@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated: 2026-12-22 05:31:35 UTC
+> Last updated: 2026-12-23 04:46:28 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-23 | A nub of holiday magic | Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images) | [![A nub of holiday magic](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg) |
 | 2026-12-22 | Golden light on the longest night | The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images) | [![Golden light on the longest night](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_320x240.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg) |
 | 2026-12-21 | Warming up the polar night | Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock) | [![Warming up the polar night](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_320x240.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg) |
 | 2026-12-20 | A black and white winter | Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden) | [![A black and white winter](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_320x240.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) |
