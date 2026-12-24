@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新: 2026-12-23 04:48:20 UTC
+> 最終更新: 2026-12-24 04:53:51 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-24 | クリスマスを待つ夜 | ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images) | [![クリスマスを待つ夜](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg) |
 | 2026-12-23 | 光に包まれた歴史的建物 | エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images) | [![光に包まれた歴史的建物](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg) |
 | 2026-12-22 | 灯台を彩るクリスマスの光 | : クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images) | [![灯台を彩るクリスマスの光](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg) |
 | 2026-12-21 | 冬至の夕日に輝く橋 | 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images) | [![冬至の夕日に輝く橋](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_320x240.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg) |
