@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated: 2026-12-23 04:45:23 UTC
+> Last updated: 2026-12-24 04:51:04 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-25 | 'Twas the night before Christmas | Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images) | [!['Twas the night before Christmas](https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_EN-GB3689320023_UHD.jpg) |
 | 2026-12-24 | Wrapped in lights | The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images) | [![Wrapped in lights](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-GB3777281512_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-GB3777281512_UHD.jpg) |
 | 2026-12-23 | A nub of festive magic | Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images) | [![A nub of festive magic](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-GB3925885170_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-GB3925885170_UHD.jpg) |
 | 2026-12-22 | Golden light on the longest night | The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images) | [![Golden light on the longest night](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-GB2331509568_320x240.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-GB2331509568_UHD.jpg) |
