@@ -1,6 +1,6 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2025
 
-> Zuletzt aktualisiert：2026-12-23 07:23:32 UTC
+> Zuletzt aktualisiert：2026-12-24 04:55:04 UTC
 
 [de-DE](README-de-DE-2025.md) | [en-CA](README-en-CA-2025.md) | [en-GB](README-en-GB-2025.md) | [en-IN](README-en-IN-2025.md) | [en-US](README-en-US-2025.md) | [fr-FR](README-fr-FR-2025.md) | [it-IT](README-it-IT-2025.md) | [ja-JP](README-ja-JP-2025.md) | [zh-CN](README-zh-CN-2025.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2025-01-20 | Scharf beobachtet | Braunpelikan, San Diego, Kalifornien, USA (© Arthur Morris/BIRDS AS ART/Getty Images) | [![Scharf beobachtet](https://www.bing.com/th?id=OHR.PelicanPortrait_DE-DE4317425167_320x240.jpg)](https://www.bing.com/th?id=OHR.PelicanPortrait_DE-DE4317425167_UHD.jpg) |
-| 2025-11-09 | Symbol der Einheit | Herzen auf den Türmen der Oberbaumbrücke, Berlin (© fhm/Getty Images) | [![Symbol der Einheit](https://www.bing.com/th?id=OHR.BerlinOberbaumbruecke_DE-DE8698967118_320x240.jpg)](https://www.bing.com/th?id=OHR.BerlinOberbaumbruecke_DE-DE8698967118_UHD.jpg) |
-| 2025-09-16 | Ein stratosphärischer Erfolg | Nachtansicht der Golfküstenstaaten aus 362 Kilometern Höhe über der Erde (© Stocktrek Images/Getty Images) | [![Ein stratosphärischer Erfolg](https://www.bing.com/th?id=OHR.OzoneEarth_DE-DE2800551844_320x240.jpg)](https://www.bing.com/th?id=OHR.OzoneEarth_DE-DE2800551844_UHD.jpg) |
+| 2025-10-09 | Ein Universum in voller Blüte | Die Säulen der Schöpfung, betrachtet vom James-Webb-Weltraumteleskop (© NASA) | [![Ein Universum in voller Blüte](https://www.bing.com/th?id=OHR.WebbPillars_DE-DE3382075540_320x240.jpg)](https://www.bing.com/th?id=OHR.WebbPillars_DE-DE3382075540_UHD.jpg) |
+| 2025-05-10 | Malerische Idylle | Blick auf Heidelberg und das Heidelberger Schloss im Frühling, Baden-Württemberg (© anyaivanova/Getty Images) | [![Malerische Idylle](https://www.bing.com/th?id=OHR.HeidelbergSpring_DE-DE1255336849_320x240.jpg)](https://www.bing.com/th?id=OHR.HeidelbergSpring_DE-DE1255336849_UHD.jpg) |
+| 2025-05-09 | Der Meister der Tarnung | Gewöhnliches Chamäleon (© Photostock-Israel/SPL/Getty Images) | [![Der Meister der Tarnung](https://www.bing.com/th?id=OHR.CuteChameleon_DE-DE1145473262_320x240.jpg)](https://www.bing.com/th?id=OHR.CuteChameleon_DE-DE1145473262_UHD.jpg) |
 
 ## 🍁 [Englisch (Kanada)](bing-UHD-en-CA-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-06-06 | Recycling never looked so good | Bottle cap mural by Oscar Olivares in Guatire, Venezuela (© FEDERICO PARRA/AFP via Getty Images) | [![Recycling never looked so good](https://www.bing.com/th?id=OHR.OlivaresMural_EN-CA8344718178_320x240.jpg)](https://www.bing.com/th?id=OHR.OlivaresMural_EN-CA8344718178_UHD.jpg) |
-| 2025-11-24 | Nature's secret code | Ammonite fossil from Madagascar (© ThomasLENNE/Shutterstock) | [![Nature's secret code](https://www.bing.com/th?id=OHR.MadgascarAmmonite_EN-CA5347392572_320x240.jpg)](https://www.bing.com/th?id=OHR.MadgascarAmmonite_EN-CA5347392572_UHD.jpg) |
-| 2025-07-13 | Following mom's lead | Thomson's gazelle mother and fawn, Maasai Mara, Kenya (© Gallo Images/DanitaDelimont.com) | [![Following mom's lead](https://www.bing.com/th?id=OHR.ThomsonGazelle_EN-CA9696742012_320x240.jpg)](https://www.bing.com/th?id=OHR.ThomsonGazelle_EN-CA9696742012_UHD.jpg) |
+| 2025-01-20 | A grotto fit for a god | Neptune's Grotto, Sardinia, Italy (© Carlo Murenu/Getty Images) | [![A grotto fit for a god](https://www.bing.com/th?id=OHR.NeptunesGrotto_EN-CA9827251114_320x240.jpg)](https://www.bing.com/th?id=OHR.NeptunesGrotto_EN-CA9827251114_UHD.jpg) |
+| 2025-11-09 | Rock stars of Bandon | Sea stacks of Bandon Beach in Bandon, Oregon, United States (© Grant Ordelheide/TANDEM Stills + Motion) | [![Rock stars of Bandon](https://www.bing.com/th?id=OHR.BandonBeach_EN-CA6449115484_320x240.jpg)](https://www.bing.com/th?id=OHR.BandonBeach_EN-CA6449115484_UHD.jpg) |
+| 2025-09-16 | Cape Brenton views | Coastline at Cape Breton Highlands National Park, Nova Scotia (© Tiago_Fernandez/Getty Images) | [![Cape Brenton views](https://www.bing.com/th?id=OHR.BrentonHighlandsNP_EN-CA6938321042_320x240.jpg)](https://www.bing.com/th?id=OHR.BrentonHighlandsNP_EN-CA6938321042_UHD.jpg) |
 
 ## 🌹 [Englisch (Vereinigtes Königreich)](bing-UHD-en-GB-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-12-16 | Still waters, bright lights | Light decorations on Spiegelgracht canal, Amsterdam, Netherlands (© Amith Nag Photography/Getty Images) | [![Still waters, bright lights](https://www.bing.com/th?id=OHR.AmsterdamLights_EN-GB0625197619_320x240.jpg)](https://www.bing.com/th?id=OHR.AmsterdamLights_EN-GB0625197619_UHD.jpg) |
+| 2025-06-05 | Recycling never looked so good | Bottle cap mural by Oscar Olivares in Guatire, Venezuela (© FEDERICO PARRA/AFP via Getty Images) | [![Recycling never looked so good](https://www.bing.com/th?id=OHR.OlivaresMural_EN-GB1816556360_320x240.jpg)](https://www.bing.com/th?id=OHR.OlivaresMural_EN-GB1816556360_UHD.jpg) |
 | 2025-11-24 | Nature's secret code | Ammonite fossil from Madagascar (© ThomasLENNE/Shutterstock) | [![Nature's secret code](https://www.bing.com/th?id=OHR.MadgascarAmmonite_EN-GB4141687555_320x240.jpg)](https://www.bing.com/th?id=OHR.MadgascarAmmonite_EN-GB4141687555_UHD.jpg) |
-| 2025-01-24 | Movies, mountains and magic | Deer Valley, Park City, Utah, USA (© Adventure_Photo/Getty Images) | [![Movies, mountains and magic](https://www.bing.com/th?id=OHR.DeerValley_EN-GB0738627342_320x240.jpg)](https://www.bing.com/th?id=OHR.DeerValley_EN-GB0738627342_UHD.jpg) |
+| 2025-07-12 | Following mom's lead | Thomson's gazelle mother and fawn, Maasai Mara, Kenya (© Gallo Images/DanitaDelimont.com) | [![Following mom's lead](https://www.bing.com/th?id=OHR.ThomsonGazelle_EN-GB4953743424_320x240.jpg)](https://www.bing.com/th?id=OHR.ThomsonGazelle_EN-GB4953743424_UHD.jpg) |
 
 ## 🦁 [Englisch (Indien)](bing-UHD-en-IN-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-03-24 | Tall grass feast | Desert elephant with calf feeding on tall grass, Namibia (© Christophe Courteau/Minden Pictures) | [![Tall grass feast](https://www.bing.com/th?id=OHR.ElephantGrass_EN-IN8930309129_320x240.jpg)](https://www.bing.com/th?id=OHR.ElephantGrass_EN-IN8930309129_UHD.jpg) |
-| 2025-04-08 | Patterns from the past | Women in traditional dress at the Paro Tshechu Festival in Bhutan (© Richard I'Anson/Getty Images) | [![Patterns from the past](https://www.bing.com/th?id=OHR.ParoTsechu_EN-IN0196975136_320x240.jpg)](https://www.bing.com/th?id=OHR.ParoTsechu_EN-IN0196975136_UHD.jpg) |
-| 2025-11-05 | Celebrating Guru Nanak Gurpurab | Golden Temple, Amritsar, Punjab, India (© Alan_Lagadu/Getty Images) | [![Celebrating Guru Nanak Gurpurab](https://www.bing.com/th?id=OHR.GurpurabAmritsar_EN-IN2812865988_320x240.jpg)](https://www.bing.com/th?id=OHR.GurpurabAmritsar_EN-IN2812865988_UHD.jpg) |
+| 2025-12-16 | Tiny hats, big spirits | Handmade gnomes at a Christmas market (© Veronika Seppanen/Shutterstock) | [![Tiny hats, big spirits](https://www.bing.com/th?id=OHR.ChristmasGnomes_EN-IN6386449553_320x240.jpg)](https://www.bing.com/th?id=OHR.ChristmasGnomes_EN-IN6386449553_UHD.jpg) |
+| 2025-11-24 | Secrets in stone | Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock) | [![Secrets in stone](https://www.bing.com/th?id=OHR.GwailorFort_EN-IN5085312905_320x240.jpg)](https://www.bing.com/th?id=OHR.GwailorFort_EN-IN5085312905_UHD.jpg) |
+| 2025-01-26 | Three shades, one spirit | India Gate, New Delhi (© Amith Nag Photography/Getty Images) | [![Three shades, one spirit](https://www.bing.com/th?id=OHR.IndiaGateTriColour_EN-IN3150557359_320x240.jpg)](https://www.bing.com/th?id=OHR.IndiaGateTriColour_EN-IN3150557359_UHD.jpg) |
 
 ## 🗽 [Englisch (Vereinigte Staaten)](bing-UHD-en-US-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-05-04 | Let's celebrate the cosmos | The Milky Way framed by Double Arch in Arches National Park, Utah (© Adventure_Photo/Getty Images) | [![Let's celebrate the cosmos](https://www.bing.com/th?id=OHR.ArchesGalaxy_EN-US5690613383_320x240.jpg)](https://www.bing.com/th?id=OHR.ArchesGalaxy_EN-US5690613383_UHD.jpg) |
-| 2025-04-24 | Much ado about Shakespeare | Shakespeare's Globe, London, England (© Peter Dazeley/Getty Images) | [![Much ado about Shakespeare](https://www.bing.com/th?id=OHR.GlobeTheatre_EN-US3262022178_320x240.jpg)](https://www.bing.com/th?id=OHR.GlobeTheatre_EN-US3262022178_UHD.jpg) |
-| 2025-12-09 | All is calm, all is bright | Christmas lights in Domaso, Lake Como, Italy (© Roberto Moiola/Getty Images) | [![All is calm, all is bright](https://www.bing.com/th?id=OHR.ComoChristmas_EN-US5867954466_320x240.jpg)](https://www.bing.com/th?id=OHR.ComoChristmas_EN-US5867954466_UHD.jpg) |
+| 2025-03-24 | You can't silence thunder | Lightning and storm clouds at sunset near Bowman, Nebraska (© john finney photography/Getty Images) | [![You can't silence thunder](https://www.bing.com/th?id=OHR.NebraskaStorm_EN-US1163295363_320x240.jpg)](https://www.bing.com/th?id=OHR.NebraskaStorm_EN-US1163295363_UHD.jpg) |
+| 2025-04-08 | Hello, Mr. Beaver! | North American beaver, Moran, Wyoming (© Enrique Aguirre Aves/Getty Images) | [![Hello, Mr. Beaver!](https://www.bing.com/th?id=OHR.BeaverDay_EN-US0090956170_320x240.jpg)](https://www.bing.com/th?id=OHR.BeaverDay_EN-US0090956170_UHD.jpg) |
+| 2025-11-05 | Mind the gap—this one opens | Tower Bridge, London, England (© Nick Brundle Photography/Getty Images) | [![Mind the gap—this one opens](https://www.bing.com/th?id=OHR.TowerBridgeUK_EN-US6871236865_320x240.jpg)](https://www.bing.com/th?id=OHR.TowerBridgeUK_EN-US6871236865_UHD.jpg) |
 
 ## 🐓 [Französisch (Frankreich)](bing-UHD-fr-FR-2025.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2025-05-18 | Quand les musées prennent la lumière | « La Fée Électricité » de Raoul Dufy, Musée d'art moderne, Paris (© Bertrand Guay/AFP via Getty Images) | [![Quand les musées prennent la lumière](https://www.bing.com/th?id=OHR.DufyRoom_FR-FR5402586518_320x240.jpg)](https://www.bing.com/th?id=OHR.DufyRoom_FR-FR5402586518_UHD.jpg) |
-| 2025-07-24 | Des liens qui durent toute la vie ! | Famille de langrayens bruns perchée sur une branche (© Captain Skyhigh/Getty Images) | [![Des liens qui durent toute la vie !](https://www.bing.com/th?id=OHR.AshyWoodswallow_FR-FR6064394705_320x240.jpg)](https://www.bing.com/th?id=OHR.AshyWoodswallow_FR-FR6064394705_UHD.jpg) |
-| 2025-05-21 | Un parfum d’éterni-thé | Jardin de thé au village de Yangjiatang, comté de Songyang, Chine (© feng xu/Getty Images) | [![Un parfum d’éterni-thé](https://www.bing.com/th?id=OHR.SongyangTeaGarden_FR-FR7139710446_320x240.jpg)](https://www.bing.com/th?id=OHR.SongyangTeaGarden_FR-FR7139710446_UHD.jpg) |
+| 2025-05-04 | Séville, entre étoiles et sabres laser ! | Place d'Espagne, Séville, Espagne (© Horia Merla/Getty Images) | [![Séville, entre étoiles et sabres laser !](https://www.bing.com/th?id=OHR.SevilleNaboo_FR-FR2052386392_320x240.jpg)](https://www.bing.com/th?id=OHR.SevilleNaboo_FR-FR2052386392_UHD.jpg) |
+| 2025-04-24 | Kenai, là où la glace rencontre l’océan | Spire Cove, parc national des fjords de Kenai, Alaska, États-Unis (© Wander Photography/Getty Images) | [![Kenai, là où la glace rencontre l’océan](https://www.bing.com/th?id=OHR.KenaiSpires_FR-FR3080979017_320x240.jpg)](https://www.bing.com/th?id=OHR.KenaiSpires_FR-FR3080979017_UHD.jpg) |
+| 2025-12-09 | Guanacool attitude ! | Guanaco, Punta Norte, Péninsule Valdés, Argentine (© Sylvain Cordier/naturepl.com) | [![Guanacool attitude !](https://www.bing.com/th?id=OHR.LlamaDay_FR-FR9248267589_320x240.jpg)](https://www.bing.com/th?id=OHR.LlamaDay_FR-FR9248267589_UHD.jpg) |
 
 ## ⭐ [Italienisch (Italien)](bing-UHD-it-IT-2025.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2025-02-11 | Voci tra le onde | Porto di Sanremo, Imperia, Liguria (© Pictures-and-Pixels/iStock/Getty images) | [![Voci tra le onde](https://www.bing.com/th?id=OHR.PanoramaSanremoFestival_IT-IT5283578356_320x240.jpg)](https://www.bing.com/th?id=OHR.PanoramaSanremoFestival_IT-IT5283578356_UHD.jpg) |
-| 2025-09-27 | Cieli immensi... | Laghi Tank, Alpine Lakes Wilderness, Washington, USA (© Austin Trigg/TANDEM Stills + Motion) | [![Cieli immensi...](https://www.bing.com/th?id=OHR.TankLakes_IT-IT8921224847_320x240.jpg)](https://www.bing.com/th?id=OHR.TankLakes_IT-IT8921224847_UHD.jpg) |
-| 2025-01-22 | Segreti di Pietra antica? | Ad-Deir, Petra, Giordania (© Punnawit Suwuttananun/Getty Images) | [![Segreti di Pietra antica?](https://www.bing.com/th?id=OHR.PetraMonastery_IT-IT8921152499_320x240.jpg)](https://www.bing.com/th?id=OHR.PetraMonastery_IT-IT8921152499_UHD.jpg) |
+| 2025-05-18 | Un giorno al museo? | "La Fata Elettricità" di Raoul Dufy, Museo d'Arte Moderna, Parigi, Francia (© BERTRAND GUAY/AFP via Getty Images) | [![Un giorno al museo?](https://www.bing.com/th?id=OHR.DufyRoom_IT-IT9020627686_320x240.jpg)](https://www.bing.com/th?id=OHR.DufyRoom_IT-IT9020627686_UHD.jpg) |
+| 2025-07-24 | La Tribù dei Cugini | Famiglia di rondini boscherecce su un ramo, Thailandia (© Captain Skyhigh/Getty Images) | [![La Tribù dei Cugini](https://www.bing.com/th?id=OHR.AshyWoodswallow_IT-IT3849663666_320x240.jpg)](https://www.bing.com/th?id=OHR.AshyWoodswallow_IT-IT3849663666_UHD.jpg) |
+| 2025-05-21 | Tè-rra e Tradizione | Giardino del tè nel villaggio di Yangjiatang, contea di Songyang, Cina (© feng xu/Getty Images) | [![Tè-rra e Tradizione](https://www.bing.com/th?id=OHR.SongyangTeaGarden_IT-IT7668449954_320x240.jpg)](https://www.bing.com/th?id=OHR.SongyangTeaGarden_IT-IT7668449954_UHD.jpg) |
 
 ## 🌸 [Japanisch (Japan)](bing-UHD-ja-JP-2025.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
 | 2025-02-11 | 今日から水戸の梅まつり | 春の訪れを告げる梅の花, 茨城県 水戸市 (© dekitateyo/shutterstock) | [![今日から水戸の梅まつり](https://www.bing.com/th?id=OHR.KairakuUme2025_JA-JP3144342607_320x240.jpg)](https://www.bing.com/th?id=OHR.KairakuUme2025_JA-JP3144342607_UHD.jpg) |
-| 2025-06-10 | 水と草が織りなす絶景 | エバーグレーズ国立公園, 米国 フロリダ州 (© Robert DelVecchio - OcuDrone/Getty Images) | [![水と草が織りなす絶景](https://www.bing.com/th?id=OHR.AerialEverglades_JA-JP6124375299_320x240.jpg)](https://www.bing.com/th?id=OHR.AerialEverglades_JA-JP6124375299_UHD.jpg) |
-| 2025-07-10 | 今日はバハマの独立記念日 | ターコイズブルーの海, バハマ (© BlueOrange Studio/Adobe Stock) | [![今日はバハマの独立記念日](https://www.bing.com/th?id=OHR.BahamaBlues_JA-JP9790462699_320x240.jpg)](https://www.bing.com/th?id=OHR.BahamaBlues_JA-JP9790462699_UHD.jpg) |
+| 2025-09-27 | 星降る夜の水鏡 | タンク・レイクス, 米国 ワシントン州 (© Austin Trigg/TANDEM Stills + Motion) | [![星降る夜の水鏡](https://www.bing.com/th?id=OHR.TankLakes_JA-JP1667519475_320x240.jpg)](https://www.bing.com/th?id=OHR.TankLakes_JA-JP1667519475_UHD.jpg) |
+| 2025-01-22 | バラ色に染まる古代都市 | ペトラ, ヨルダン (© Punnawit Suwuttananun/Getty Images) | [![バラ色に染まる古代都市](https://www.bing.com/th?id=OHR.PetraMonastery_JA-JP0333984762_320x240.jpg)](https://www.bing.com/th?id=OHR.PetraMonastery_JA-JP0333984762_UHD.jpg) |
 
 ## 🐉 [Vereinfachtes Chinesisch (China)](bing-UHD-zh-CN-2025.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2025-10-10 | 思绪之礁 | 莫努里基岛周边的珊瑚礁，玛玛努卡群岛，斐济 (© David Wall/SuperStock) | [![思绪之礁](https://www.bing.com/th?id=OHR.MonurikiFiji_ZH-CN9178115886_320x240.jpg)](https://www.bing.com/th?id=OHR.MonurikiFiji_ZH-CN9178115886_UHD.jpg) |
-| 2025-03-03 | 狂热野生 | 南黄弯嘴犀鸟，克鲁格国家公园 ，南非 (© Richard Du Toit/Minden Pictures) | [![狂热野生](https://www.bing.com/th?id=OHR.HornbillPair_ZH-CN3380997666_320x240.jpg)](https://www.bing.com/th?id=OHR.HornbillPair_ZH-CN3380997666_UHD.jpg) |
-| 2025-04-10 | 野性本能 | 靠近巢穴的红狐幼崽 (© WildMedia/Shutterstock) | [![野性本能](https://www.bing.com/th?id=OHR.LittleFoxes_ZH-CN8622806156_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleFoxes_ZH-CN8622806156_UHD.jpg) |
+| 2025-02-11 | 历史的守望之眼 | 云冈石窟，大同，山西省，中国 (© Eric Yang/Getty Images) | [![历史的守望之眼](https://www.bing.com/th?id=OHR.YungangGrottoes_ZH-CN8275054060_320x240.jpg)](https://www.bing.com/th?id=OHR.YungangGrottoes_ZH-CN8275054060_UHD.jpg) |
+| 2025-06-10 | 草之河流 | 大沼泽地国家公园的鸟瞰图，佛罗里达州，美国 (© Robert DelVecchio - OcuDrone/Getty Images) | [![草之河流](https://www.bing.com/th?id=OHR.AerialEverglades_ZH-CN3388982881_320x240.jpg)](https://www.bing.com/th?id=OHR.AerialEverglades_ZH-CN3388982881_UHD.jpg) |
+| 2025-07-10 | 奔向自由之浪 | 巴哈马的绿松石色水域 (© BlueOrange Studio/Adobe Stock) | [![奔向自由之浪](https://www.bing.com/th?id=OHR.BahamaBlues_ZH-CN8134624828_320x240.jpg)](https://www.bing.com/th?id=OHR.BahamaBlues_ZH-CN8134624828_UHD.jpg) |
 

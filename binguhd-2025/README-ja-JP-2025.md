@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2025
 
-> 最終更新：2026-12-23 07:23:32 UTC
+> 最終更新：2026-12-24 04:55:04 UTC
 
 [de-DE](README-de-DE-2025.md) | [en-CA](README-en-CA-2025.md) | [en-GB](README-en-GB-2025.md) | [en-IN](README-en-IN-2025.md) | [en-US](README-en-US-2025.md) | [fr-FR](README-fr-FR-2025.md) | [it-IT](README-it-IT-2025.md) | [ja-JP](README-ja-JP-2025.md) | [zh-CN](README-zh-CN-2025.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2025-08-20 | Mächtige Mauern hoch über dem Meer | Die Zitadelle von Bonifacio, Südkorsika, Frankreich (© Marc Dozier/Getty Images) | [![Mächtige Mauern hoch über dem Meer](https://www.bing.com/th?id=OHR.CitadelBonifacio_DE-DE9194010566_320x240.jpg)](https://www.bing.com/th?id=OHR.CitadelBonifacio_DE-DE9194010566_UHD.jpg) |
-| 2025-11-21 | Ein Gruß mit Flosse | Seehunde im Robert Moses State Park, Long Island, New York, USA (© Vicki Jauron, Babylon and Beyond Photography/Getty Images) | [![Ein Gruß mit Flosse](https://www.bing.com/th?id=OHR.SealWaving_DE-DE3822094080_320x240.jpg)](https://www.bing.com/th?id=OHR.SealWaving_DE-DE3822094080_UHD.jpg) |
-| 2025-08-23 | Ein Juwel der Spätgotik | Barbaradom, Kuttenberg, Tschechien (© Castka/Getty Images) | [![Ein Juwel der Spätgotik](https://www.bing.com/th?id=OHR.SaintBarbaras_DE-DE2329773530_320x240.jpg)](https://www.bing.com/th?id=OHR.SaintBarbaras_DE-DE2329773530_UHD.jpg) |
+| 2025-11-22 | Wächter über Flüsse und Zeit | Großer Buddha von Leshan, Sichuan, China (© www.anotherdayattheoffice.org/Getty Images) | [![Wächter über Flüsse und Zeit](https://www.bing.com/th?id=OHR.LeshanBuddha_DE-DE9705133589_320x240.jpg)](https://www.bing.com/th?id=OHR.LeshanBuddha_DE-DE9705133589_UHD.jpg) |
+| 2025-05-24 | Die wilde Seite des Nordens | Jotunheimen-Nationalpark in Norwegen (© Marisa Estivill/Shutterstock) | [![Die wilde Seite des Nordens](https://www.bing.com/th?id=OHR.JotunheimenPark_DE-DE8444693160_320x240.jpg)](https://www.bing.com/th?id=OHR.JotunheimenPark_DE-DE8444693160_UHD.jpg) |
+| 2025-11-07 | Der König des Nordens | Eisbär in Churchill, Manitoba, Kanada (© karen crewe/Getty Images) | [![Der König des Nordens](https://www.bing.com/th?id=OHR.WillowBear_DE-DE7018032776_320x240.jpg)](https://www.bing.com/th?id=OHR.WillowBear_DE-DE7018032776_UHD.jpg) |
 
 ## 🍁 [英語（カナダ）](bing-UHD-en-CA-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-04-21 | The Easter Bunny is coming to town | Wild baby rabbits in spring (© Fiona McAllister Photography/Getty Images) | [![The Easter Bunny is coming to town](https://www.bing.com/th?id=OHR.BunnyLove_EN-CA7409244062_320x240.jpg)](https://www.bing.com/th?id=OHR.BunnyLove_EN-CA7409244062_UHD.jpg) |
-| 2025-12-29 | What remains wild | Black-and-white ruffed lemur in Madagascar (© Cyrielle Beaubois/Getty Images) | [![What remains wild](https://www.bing.com/th?id=OHR.RuffedLemur_EN-CA4162667065_320x240.jpg)](https://www.bing.com/th?id=OHR.RuffedLemur_EN-CA4162667065_UHD.jpg) |
-| 2025-08-03 | Age-old storyboard | Petroglyphs near Fruita in Capitol Reef National Park, Utah, United States (© Nicolas VINCENT/Adobe Stock) | [![Age-old storyboard](https://www.bing.com/th?id=OHR.FruitaPetroglyphs_EN-CA4731117661_320x240.jpg)](https://www.bing.com/th?id=OHR.FruitaPetroglyphs_EN-CA4731117661_UHD.jpg) |
+| 2025-06-30 | Where history gets spicy | Blue lagoon of Pulau Ay, Banda Islands, Indonesia (© fabio lamanna/Alamy Stock Photo) | [![Where history gets spicy](https://www.bing.com/th?id=OHR.BandaIsland_EN-CA1920506603_320x240.jpg)](https://www.bing.com/th?id=OHR.BandaIsland_EN-CA1920506603_UHD.jpg) |
+| 2025-08-20 | The edge of the Pacific | Aerial view of Vancouver Island, British Columbia (© edb3_16/Getty Images) | [![The edge of the Pacific](https://www.bing.com/th?id=OHR.VanIsland_EN-CA8465545166_320x240.jpg)](https://www.bing.com/th?id=OHR.VanIsland_EN-CA8465545166_UHD.jpg) |
+| 2025-11-21 | Sketched into history | Artist Saype poses with his land art painting at UN Headquarters, Geneva, Switzerland (© Valentin Flauraud/EPA-EFE/Shutterstock) | [![Sketched into history](https://www.bing.com/th?id=OHR.SaypeGeneva_EN-CA4761579611_320x240.jpg)](https://www.bing.com/th?id=OHR.SaypeGeneva_EN-CA4761579611_UHD.jpg) |
 
 ## 🌹 [英語（イギリス）](bing-UHD-en-GB-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-11-24 | Nature's secret code | Ammonite fossil from Madagascar (© ThomasLENNE/Shutterstock) | [![Nature's secret code](https://www.bing.com/th?id=OHR.MadgascarAmmonite_EN-GB4141687555_320x240.jpg)](https://www.bing.com/th?id=OHR.MadgascarAmmonite_EN-GB4141687555_UHD.jpg) |
-| 2025-06-28 | Sands of time | Mesquite Flat Sand Dunes in Death Valley National Park, California, United States (© Bryan Jolley/TANDEM Stills + Motion) | [![Sands of time](https://www.bing.com/th?id=OHR.MesquiteFlats_EN-GB1375623335_320x240.jpg)](https://www.bing.com/th?id=OHR.MesquiteFlats_EN-GB1375623335_UHD.jpg) |
-| 2025-10-08 | Camouflage in motion | Day octopus, Maui, Hawaii, United States (© Dave Fleetham/plainpicture) | [![Camouflage in motion](https://www.bing.com/th?id=OHR.OctopusCyanea_EN-GB5018105251_320x240.jpg)](https://www.bing.com/th?id=OHR.OctopusCyanea_EN-GB5018105251_UHD.jpg) |
+| 2025-08-22 | Nature's green quilt | Rolling hills of the Palouse, Washington, United States (© svetlana57/Getty Images) | [![Nature's green quilt](https://www.bing.com/th?id=OHR.PalouseWA_EN-GB8343692034_320x240.jpg)](https://www.bing.com/th?id=OHR.PalouseWA_EN-GB8343692034_UHD.jpg) |
+| 2025-04-20 | The Easter Bunny is coming to town | Wild baby rabbits in spring (© Fiona McAllister Photography/Getty Images) | [![The Easter Bunny is coming to town](https://www.bing.com/th?id=OHR.BunnyLove_EN-GB7199953818_320x240.jpg)](https://www.bing.com/th?id=OHR.BunnyLove_EN-GB7199953818_UHD.jpg) |
+| 2025-12-29 | What remains wild | Black-and-white ruffed lemur in Madagascar (© Cyrielle Beaubois/Getty Images) | [![What remains wild](https://www.bing.com/th?id=OHR.RuffedLemur_EN-GB1541311205_320x240.jpg)](https://www.bing.com/th?id=OHR.RuffedLemur_EN-GB1541311205_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-02-02 | Azure highlights | Alappuzha, Kerala (© Gautam Krishna/Getty Images) | [![Azure highlights](https://www.bing.com/th?id=OHR.AlappuzhaWaters_EN-IN6155439001_320x240.jpg)](https://www.bing.com/th?id=OHR.AlappuzhaWaters_EN-IN6155439001_UHD.jpg) |
-| 2025-04-09 | Before the stars take over | Blue hour in Naxos, Cyclades, Greece (© Sizun Eye/Getty Images) | [![Before the stars take over](https://www.bing.com/th?id=OHR.BlueNaxos_EN-IN8174628613_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueNaxos_EN-IN8174628613_UHD.jpg) |
-| 2025-02-10 | Under my umbrella | Art installation of umbrellas, Borough Market, London, England (© Malcolm P Chapman/Getty Images) | [![Under my umbrella](https://www.bing.com/th?id=OHR.UmbrellaDay_EN-IN8605591874_320x240.jpg)](https://www.bing.com/th?id=OHR.UmbrellaDay_EN-IN8605591874_UHD.jpg) |
+| 2025-08-03 | Hello yellow! | Sunflowers blooming in a field in summer (© Arsgera/Shutterstock) | [![Hello yellow!](https://www.bing.com/th?id=OHR.HappySunflower_EN-IN9216040655_320x240.jpg)](https://www.bing.com/th?id=OHR.HappySunflower_EN-IN9216040655_UHD.jpg) |
+| 2025-11-24 | Secrets in stone | Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock) | [![Secrets in stone](https://www.bing.com/th?id=OHR.GwailorFort_EN-IN5085312905_320x240.jpg)](https://www.bing.com/th?id=OHR.GwailorFort_EN-IN5085312905_UHD.jpg) |
+| 2025-06-29 | Where history gets spicy | Blue lagoon of Pulau Ay, Banda Islands, Indonesia (© fabio lamanna/Alamy Stock Photo) | [![Where history gets spicy](https://www.bing.com/th?id=OHR.BandaIsland_EN-IN2302848153_320x240.jpg)](https://www.bing.com/th?id=OHR.BandaIsland_EN-IN2302848153_UHD.jpg) |
 
 ## 🗽 [英語（アメリカ合衆国）](bing-UHD-en-US-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-10-02 | Echoes from the Clark Range | Clark Range, Sierra Nevada, Yosemite National Park, California (© Robb Hirsch/TANDEM Stills + Motion) | [![Echoes from the Clark Range](https://www.bing.com/th?id=OHR.YosemiteClark_EN-US8503376225_320x240.jpg)](https://www.bing.com/th?id=OHR.YosemiteClark_EN-US8503376225_UHD.jpg) |
-| 2025-06-08 | Taking the high road | Summit of Pine Mountain, Angeles National Forest, California (© Matthew Kuhns/TANDEM Stills + Motion) | [![Taking the high road](https://www.bing.com/th?id=OHR.PacificCrestTrail_EN-US8903844619_320x240.jpg)](https://www.bing.com/th?id=OHR.PacificCrestTrail_EN-US8903844619_UHD.jpg) |
-| 2025-10-05 | Mission: Possible | ISS main solar arrays seen from SpaceX Crew Dragon Endeavour (© NASA) | [![Mission: Possible](https://www.bing.com/th?id=OHR.DragonEndeavour_EN-US9321246369_320x240.jpg)](https://www.bing.com/th?id=OHR.DragonEndeavour_EN-US9321246369_UHD.jpg) |
+| 2025-10-09 | Camouflage in motion | Day octopus in the waters off Maui, Hawaii (© Dave Fleetham/plainpicture) | [![Camouflage in motion](https://www.bing.com/th?id=OHR.OctopusCyanea_EN-US0194861123_320x240.jpg)](https://www.bing.com/th?id=OHR.OctopusCyanea_EN-US0194861123_UHD.jpg) |
+| 2025-02-02 | Roots of freedom | National Museum of African American History & Culture, Washington, DC (© BrianPIrwin/Shutterstock) | [![Roots of freedom](https://www.bing.com/th?id=OHR.AfricanMuseumDC_EN-US9749048351_320x240.jpg)](https://www.bing.com/th?id=OHR.AfricanMuseumDC_EN-US9749048351_UHD.jpg) |
+| 2025-04-09 | Patterns from the past | Women in traditional dress at the Paro Tshechu Festival in Bhutan (© Richard I'Anson/Getty Images) | [![Patterns from the past](https://www.bing.com/th?id=OHR.ParoTsechu_EN-US0177055246_320x240.jpg)](https://www.bing.com/th?id=OHR.ParoTsechu_EN-US0177055246_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2025.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2025-12-14 | Sous la neige, le chant du vivant | Mésange bicolore perchée sur des branches de pin, Massachusetts, États-Unis (© Tim Laman/NPL/Minden Pictures) | [![Sous la neige, le chant du vivant](https://www.bing.com/th?id=OHR.TuftedTitmouse_FR-FR1797167944_320x240.jpg)](https://www.bing.com/th?id=OHR.TuftedTitmouse_FR-FR1797167944_UHD.jpg) |
-| 2025-09-22 | Peupliers faux-trembles… mais pas de peur ! | Peupliers faux-trembles en automne, forêt nationale de Fishlake, Utah, États-Unis (© Danita Delimont/Getty Images) | [![Peupliers faux-trembles… mais pas de peur !](https://www.bing.com/th?id=OHR.AspenEquinox_FR-FR4843698159_320x240.jpg)](https://www.bing.com/th?id=OHR.AspenEquinox_FR-FR4843698159_UHD.jpg) |
-| 2025-08-10 | Un rugissement en sursis | Lionne dans la réserve nationale du Masai Mara, Kenya (© Tandem Stock/Adobe Stock) | [![Un rugissement en sursis](https://www.bing.com/th?id=OHR.LionessKenya_FR-FR4950254472_320x240.jpg)](https://www.bing.com/th?id=OHR.LionessKenya_FR-FR4950254472_UHD.jpg) |
+| 2025-02-10 | Un p’tit coin d’parapluie... | Installation artistique de parapluies, Borough Market, Londres, Angleterre (© Malcolm P Chapman/Getty Images) | [![Un p’tit coin d’parapluie...](https://www.bing.com/th?id=OHR.UmbrellaDay_FR-FR6755683409_320x240.jpg)](https://www.bing.com/th?id=OHR.UmbrellaDay_FR-FR6755683409_UHD.jpg) |
+| 2025-10-02 | Grand Teton, grande émotion | Site naturel de Oxbow Bend, parc national du Grand Teton, Wyoming, États-Unis (© DanitaDelimont.com/AWL Images/SuperStock) | [![Grand Teton, grande émotion](https://www.bing.com/th?id=OHR.OxbowBend_FR-FR2570017898_320x240.jpg)](https://www.bing.com/th?id=OHR.OxbowBend_FR-FR2570017898_UHD.jpg) |
+| 2025-06-08 | Préserver ce qui nous préserve | Lions de mer de Steller, île de Vancouver, Colombie-Britannique, Canada (© Steve Woods Photography/Getty Images) | [![Préserver ce qui nous préserve](https://www.bing.com/th?id=OHR.StellarSeaLions_FR-FR2842179483_320x240.jpg)](https://www.bing.com/th?id=OHR.StellarSeaLions_FR-FR2842179483_UHD.jpg) |
 
 ## ⭐ [イタリア語（イタリア）](bing-UHD-it-IT-2025.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2025-12-30 | Danza del Sol Levante | Cigni selvatici, stagno di Kotoku, Giappone (© Martin Bailey/Shutterstock) | [![Danza del Sol Levante](https://www.bing.com/th?id=OHR.JapanSwans_IT-IT1972442165_320x240.jpg)](https://www.bing.com/th?id=OHR.JapanSwans_IT-IT1972442165_UHD.jpg) |
-| 2025-02-26 | Cartoline Scozzesi | Castello di Stalker sul Loch Laich, Argyll, Scozia (© WLDavies/Getty Images) | [![Cartoline Scozzesi](https://www.bing.com/th?id=OHR.ArgyllStalker_IT-IT3265254164_320x240.jpg)](https://www.bing.com/th?id=OHR.ArgyllStalker_IT-IT3265254164_UHD.jpg) |
-| 2025-10-20 | Dove respira la Montagna | Monte Sirente, L’Aquila, Appennino abruzzese, Abruzzo (© ValerioMei/iStock/Getty Images Plus) | [![Dove respira la Montagna](https://www.bing.com/th?id=OHR.MonteVelino_IT-IT3560922998_320x240.jpg)](https://www.bing.com/th?id=OHR.MonteVelino_IT-IT3560922998_UHD.jpg) |
+| 2025-10-05 | Festeggiamo la saggezza | Civetta capogrosso in una foresta dell'Europa centrale (© Ondrej Prosicky/Alamy) | [![Festeggiamo la saggezza](https://www.bing.com/th?id=OHR.TeacherOwl_IT-IT7269776472_320x240.jpg)](https://www.bing.com/th?id=OHR.TeacherOwl_IT-IT7269776472_UHD.jpg) |
+| 2025-12-14 | Spirito natalizio | Gnomi fatti a mano in un mercatino di Natale (© Veronika Seppanen/Shutterstock) | [![Spirito natalizio](https://www.bing.com/th?id=OHR.ChristmasGnomes_IT-IT0880472693_320x240.jpg)](https://www.bing.com/th?id=OHR.ChristmasGnomes_IT-IT0880472693_UHD.jpg) |
+| 2025-09-22 | Equilibrio tra due mondi | Pini tremuli in autunno, Fishlake National Forest, Utah, USA (© Danita Delimont/Getty Images) | [![Equilibrio tra due mondi](https://www.bing.com/th?id=OHR.AspenEquinox_IT-IT3698686278_320x240.jpg)](https://www.bing.com/th?id=OHR.AspenEquinox_IT-IT3698686278_UHD.jpg) |
 
 ## 🌸 [日本語（日本）](bing-UHD-ja-JP-2025.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2025-03-08 | 今日は国際女性デー | 恐れを知らぬ少女, 米国 ニューヨーク州 (© JOHANNES EISELE/AFP via Getty Images) | [![今日は国際女性デー](https://www.bing.com/th?id=OHR.FearlessWomen_JA-JP3446140149_320x240.jpg)](https://www.bing.com/th?id=OHR.FearlessWomen_JA-JP3446140149_UHD.jpg) |
-| 2025-09-06 | 北米を翔ける小さな旅人 | アカフトオハチドリ, 米国 カリフォルニア州 (© jeremyborkat/Getty Images) | [![北米を翔ける小さな旅人](https://www.bing.com/th?id=OHR.RufousHummer_JA-JP7090993703_320x240.jpg)](https://www.bing.com/th?id=OHR.RufousHummer_JA-JP7090993703_UHD.jpg) |
-| 2025-03-15 | 今日はアイズ・オブ・マーチ | サートゥルヌス神殿, イタリア (© Nico De Pasquale Photography/Getty Images) | [![今日はアイズ・オブ・マーチ](https://www.bing.com/th?id=OHR.ForumRomanum_JA-JP6466904487_320x240.jpg)](https://www.bing.com/th?id=OHR.ForumRomanum_JA-JP6466904487_UHD.jpg) |
+| 2025-08-10 | 今日は世界ライオンの日 | マサイマラ国立保護区のライオン, ケニア (© Tandem Stock/Adobe Stock) | [![今日は世界ライオンの日](https://www.bing.com/th?id=OHR.LionessKenya_JA-JP1487330341_320x240.jpg)](https://www.bing.com/th?id=OHR.LionessKenya_JA-JP1487330341_UHD.jpg) |
+| 2025-12-30 | 夕陽に染まる空を舞う冬の使者 | 古徳沼, 茨城県 那珂市 (© Martin Bailey/Shutterstock) | [![夕陽に染まる空を舞う冬の使者](https://www.bing.com/th?id=OHR.JapanSwans_JA-JP3625883145_320x240.jpg)](https://www.bing.com/th?id=OHR.JapanSwans_JA-JP3625883145_UHD.jpg) |
+| 2025-02-26 | 海の小島に佇む中世のお城 | ストーカー城, スコットランド (© WLDavies/Getty Images) | [![海の小島に佇む中世のお城](https://www.bing.com/th?id=OHR.ArgyllStalker_JA-JP1121064297_320x240.jpg)](https://www.bing.com/th?id=OHR.ArgyllStalker_JA-JP1121064297_UHD.jpg) |
 
 ## 🐉 [簡体字中国語（中国）](bing-UHD-zh-CN-2025.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2025-05-07 | 岩石上的城堡 | 邓路斯城堡，安特里姆郡，北爱尔兰 (© DieterMeyrl/Getty Images) | [![岩石上的城堡](https://www.bing.com/th?id=OHR.DunluceIreland_ZH-CN2412229757_320x240.jpg)](https://www.bing.com/th?id=OHR.DunluceIreland_ZH-CN2412229757_UHD.jpg) |
-| 2025-04-05 | 朝圣圣胡安·德·加兹特鲁加特 | 日落时分的加兹特鲁加特岛 , 巴斯克地区, 西班牙 (© Eloi_Omella/Getty Images) | [![朝圣圣胡安·德·加兹特鲁加特](https://www.bing.com/th?id=OHR.GaztelugatxeSunset_ZH-CN0553703567_320x240.jpg)](https://www.bing.com/th?id=OHR.GaztelugatxeSunset_ZH-CN0553703567_UHD.jpg) |
-| 2025-11-06 | 满天心愿 | 哈里朋柴佛塔寺的彩色灯笼, 南奔府, 泰国 (© MR. ANUJAK JAIMOOK/Getty Images) | [![满天心愿](https://www.bing.com/th?id=OHR.LanternsThailand_ZH-CN3419382923_320x240.jpg)](https://www.bing.com/th?id=OHR.LanternsThailand_ZH-CN3419382923_UHD.jpg) |
+| 2025-10-20 | 慢节奏的生活 | 霍氏树懒，厄瓜多尔 (© Murray Cooper/Minden Pictures) | [![慢节奏的生活](https://www.bing.com/th?id=OHR.HoffmansSloth_ZH-CN7563408641_320x240.jpg)](https://www.bing.com/th?id=OHR.HoffmansSloth_ZH-CN7563408641_UHD.jpg) |
+| 2025-03-08 | 原始纯净的自然天堂 | 石勒苏益格-荷尔斯泰因州瓦登海国家公园，德国 (© 3quarks/Getty Images) | [![原始纯净的自然天堂](https://www.bing.com/th?id=OHR.WaddenSeaBiosphereReserve_ZH-CN9012125146_320x240.jpg)](https://www.bing.com/th?id=OHR.WaddenSeaBiosphereReserve_ZH-CN9012125146_UHD.jpg) |
+| 2025-09-06 | 忙碌的一天 | 棕煌蜂鸟，旧金山金门公园，加利福尼亚州，美国 (© jeremyborkat/Getty Images) | [![忙碌的一天](https://www.bing.com/th?id=OHR.RufousHummer_ZH-CN1777072350_320x240.jpg)](https://www.bing.com/th?id=OHR.RufousHummer_ZH-CN1777072350_UHD.jpg) |
 
