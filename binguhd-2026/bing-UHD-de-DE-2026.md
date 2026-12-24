@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-23 04:44:02 UTC
+> Zuletzt aktualisiert: 2026-12-24 04:50:00 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-24 | Stille Nacht | Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images) | [![Stille Nacht](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg) |
 | 2026-12-23 | In Licht gehüllt | Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images) | [![In Licht gehüllt](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg) |
 | 2026-12-22 | Licht im Dunkel | Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images) | [![Licht im Dunkel](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg) |
 | 2026-12-21 | Goldenes Licht in der längsten Nacht | Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images) | [![Goldenes Licht in der längsten Nacht](https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_320x240.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_UHD.jpg) |
