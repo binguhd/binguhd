@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-24 04:52:47 UTC
+> Dernière mise à jour: 2026-12-25 04:38:01 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-25 | Joyeuses fêtes ! | Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock) | [![Joyeuses fêtes !](https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_UHD.jpg) |
 | 2026-12-24 | La nuit la plus longue | Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images) | [![La nuit la plus longue](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg) |
 | 2026-12-23 | Enveloppé de lumières | Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images) | [![Enveloppé de lumières](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg) |
 | 2026-12-22 | Cap sur la lumière | Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images) | [![Cap sur la lumière](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg) |
