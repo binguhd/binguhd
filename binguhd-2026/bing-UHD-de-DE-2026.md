@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-24 04:50:00 UTC
+> Zuletzt aktualisiert: 2026-12-25 04:34:46 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-25 | Frohe Feiertage! | Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock) | [![Frohe Feiertage!](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg) |
 | 2026-12-24 | Stille Nacht | Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images) | [![Stille Nacht](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg) |
 | 2026-12-23 | In Licht gehüllt | Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images) | [![In Licht gehüllt](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg) |
 | 2026-12-22 | Licht im Dunkel | Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images) | [![Licht im Dunkel](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg) |
