@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-25 04:34:46 UTC
+> Zuletzt aktualisiert: 2026-12-26 04:31:48 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-26 | Frische Winterluft | Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images) | [![Frische Winterluft](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg) |
 | 2026-12-25 | Frohe Feiertage! | Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock) | [![Frohe Feiertage!](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg) |
 | 2026-12-24 | Stille Nacht | Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images) | [![Stille Nacht](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg) |
 | 2026-12-23 | In Licht gehüllt | Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images) | [![In Licht gehüllt](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg) |
