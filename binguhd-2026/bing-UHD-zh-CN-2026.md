@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新: 2026-12-25 04:39:41 UTC
+> 最后更新: 2026-12-26 04:36:40 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-26 | 去户外透透气 | 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images) | [![去户外透透气](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg) |
 | 2026-12-25 | 节日快乐！ | 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) | [![节日快乐！](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) |
 | 2026-12-24 | 圣诞节前夜 | 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images) | [![圣诞节前夜](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg) |
 | 2026-12-23 | 披上璀璨灯饰 | 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images) | [![披上璀璨灯饰](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg) |
