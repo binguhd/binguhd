@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated: 2026-12-25 04:35:16 UTC
+> Last updated: 2026-12-26 04:32:17 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-26 | Happy holidays! | Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock) | [![Happy holidays!](https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_UHD.jpg) |
 | 2026-12-25 | 'Twas the night before Christmas | Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images) | [!['Twas the night before Christmas](https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_UHD.jpg) |
 | 2026-12-24 | Wrapped in lights | The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images) | [![Wrapped in lights](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-CA5313966107_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-CA5313966107_UHD.jpg) |
 | 2026-12-23 | A nub of holiday magic | Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images) | [![A nub of holiday magic](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-CA5142157903_320x240.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-CA5142157903_UHD.jpg) |
