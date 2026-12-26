@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated: 2026-12-25 04:36:33 UTC
+> Last updated: 2026-12-26 04:33:37 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-26 | A breath of fresh air | Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images) | [![A breath of fresh air](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-IN5024579757_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-IN5024579757_UHD.jpg) |
 | 2026-12-25 | Walking in a reindeer wonderland | Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock) | [![Walking in a reindeer wonderland](https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-IN9005523269_UHD.jpg) |
 | 2026-12-24 | 'Twas the night before Christmas | Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images) | [!['Twas the night before Christmas](https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_EN-IN4694279533_UHD.jpg) |
 | 2026-12-23 | Wrapped in lights | The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images) | [![Wrapped in lights](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-IN4327068037_UHD.jpg) |
