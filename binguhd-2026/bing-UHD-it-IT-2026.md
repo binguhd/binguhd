@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-25 04:38:35 UTC
+> Ultimo aggiornamento: 2026-12-26 04:35:18 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-26 | Una boccata d'aria fresca | Parco Nazionale del Peak District, Derbyshire, Inghilterra (© Pete Rowbottom/Getty Images) | [![Una boccata d'aria fresca](https://www.bing.com/th?id=OHR.DerbyshireSnow_IT-IT1629478012_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_IT-IT1629478012_UHD.jpg) |
 | 2026-12-25 | Renne di Natale | Una renna in Lapponia, Finlandia (© Oliver Borchert/Shutterstock) | [![Renne di Natale](https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_UHD.jpg) |
 | 2026-12-24 | La magia del Natale | Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images) | [![La magia del Natale](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg) |
 | 2026-12-23 | Il Natale è servito | Il ristorante The Dome a Edimburgo, Scozia (© Chris Mitchell Photography/Getty Images) | [![Il Natale è servito](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_320x240.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg) |
