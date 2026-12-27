@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-26 04:31:48 UTC
+> Zuletzt aktualisiert: 2026-12-27 04:13:21 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-27 | Wo Eisberge entstehen | Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images) | [![Wo Eisberge entstehen](https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_UHD.jpg) |
 | 2026-12-26 | Frische Winterluft | Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images) | [![Frische Winterluft](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg) |
 | 2026-12-25 | Frohe Feiertage! | Rentiere im Winter, Lappland, Finnland (© Oliver Borchert/Shutterstock) | [![Frohe Feiertage!](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg) |
 | 2026-12-24 | Stille Nacht | Schneekugeln auf einem Weihnachtsmarkt in Salzburg, Österreich (© George Pachantouris/Getty Images) | [![Stille Nacht](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg) |
