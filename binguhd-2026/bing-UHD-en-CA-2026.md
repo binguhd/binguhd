@@ -1,9 +1,11 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated: 2026-12-28 04:43:08 UTC
+> Last updated: 2026-12-29 05:52:37 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-30 | A taste of the Chocolate Hills | Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![A taste of the Chocolate Hills](https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_EN-CA1915602047_UHD.jpg) |
+| 2026-12-29 | Carved in sandstone | Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Carved in sandstone](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-CA3574155928_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-CA3574155928_UHD.jpg) |
 | 2026-12-28 | Where icebergs are born | Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images) | [![Where icebergs are born](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-CA1454038598_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-CA1454038598_UHD.jpg) |
 | 2026-12-27 | A breath of fresh air | Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images) | [![A breath of fresh air](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-CA1014288439_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-CA1014288439_UHD.jpg) |
 | 2026-12-26 | Happy holidays! | Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock) | [![Happy holidays!](https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_320x240.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-CA0507403491_UHD.jpg) |
