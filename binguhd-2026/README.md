@@ -1,6 +1,6 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-28 08:21:24 UTC
+> 最后更新：2026-12-29 05:57:36 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-04-08 | Die Smaragdstadt | Seattle, Washington, USA (© Jim Patterson/Tandem Stills + Motion) | [![Die Smaragdstadt](https://www.bing.com/th?id=OHR.SeattleSunrise_DE-DE4194725859_320x240.jpg)](https://www.bing.com/th?id=OHR.SeattleSunrise_DE-DE4194725859_UHD.jpg) |
-| 2026-07-25 | Im Zeichen des Regenbogens | Fernsehturm am Alexanderplatz mit Regenbogen, Berlin (© fhm/Getty Images) | [![Im Zeichen des Regenbogens](https://www.bing.com/th?id=OHR.PrideBerlin_DE-DE3369611592_320x240.jpg)](https://www.bing.com/th?id=OHR.PrideBerlin_DE-DE3369611592_UHD.jpg) |
-| 2026-09-19 | O’zapft is! | Oktoberfest München, Bayern (© FooTToo/Getty Images) | [![O’zapft is!](https://www.bing.com/th?id=OHR.OktoberfestMunich_DE-DE1236844623_320x240.jpg)](https://www.bing.com/th?id=OHR.OktoberfestMunich_DE-DE1236844623_UHD.jpg) |
+| 2026-04-09 | Schleier aus Licht | Wasserfall Sgwd yr Eira, Bannau-Brycheiniog-Nationalpark, Wales (© Guy Edwardes/Nature Picture Library) | [![Schleier aus Licht](https://www.bing.com/th?id=OHR.WalesWaterfall_DE-DE3914943057_320x240.jpg)](https://www.bing.com/th?id=OHR.WalesWaterfall_DE-DE3914943057_UHD.jpg) |
+| 2026-07-26 | Zwischen Land und Meer beginnt das Leben | Sonnenaufgang an einer roten Mangrove auf den Pig Keys, Honduras (© Mac Stone/Tandem Stills + Motion) | [![Zwischen Land und Meer beginnt das Leben](https://www.bing.com/th?id=OHR.RedMangroveSunrise_DE-DE1889746547_320x240.jpg)](https://www.bing.com/th?id=OHR.RedMangroveSunrise_DE-DE1889746547_UHD.jpg) |
+| 2026-09-20 | Der Turm, der Paris eroberte | Eiffelturm bei Sonnenuntergang, Paris, Frankreich (© Alexander Spatari/Getty Images) | [![Der Turm, der Paris eroberte](https://www.bing.com/th?id=OHR.ParisSunset_DE-DE1426517976_320x240.jpg)](https://www.bing.com/th?id=OHR.ParisSunset_DE-DE1426517976_UHD.jpg) |
 
 ## 🍁 [英语（加拿大）](bing-UHD-en-CA-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-01-23 | A Bohemian spa story | Karlovy Vary, Bohemia, Czechia (© Henryk Sadura/Getty Images) | [![A Bohemian spa story](https://www.bing.com/th?id=OHR.KarlovyVary_EN-CA8625581136_320x240.jpg)](https://www.bing.com/th?id=OHR.KarlovyVary_EN-CA8625581136_UHD.jpg) |
-| 2026-05-30 | A 'peak' into history | Mount Everest summit, Sagarmatha National Park, Nepal (© fotoVoyager/Getty Images) | [![A 'peak' into history](https://www.bing.com/th?id=OHR.SummitEverest_EN-CA4641976323_320x240.jpg)](https://www.bing.com/th?id=OHR.SummitEverest_EN-CA4641976323_UHD.jpg) |
-| 2026-06-23 | A lush kingdom | Quinault rainforest, Olympic National Park, Washington state, United States (© Chris Moore/Tandem Stills + Motion) | [![A lush kingdom](https://www.bing.com/th?id=OHR.QuinaultFerns_EN-CA8536233053_320x240.jpg)](https://www.bing.com/th?id=OHR.QuinaultFerns_EN-CA8536233053_UHD.jpg) |
+| 2026-01-25 | A Swiss escape | Andermatt village in the Alps, Switzerland (© Xantana/Getty Images) | [![A Swiss escape](https://www.bing.com/th?id=OHR.AndermattSwiss_EN-CA7805917642_320x240.jpg)](https://www.bing.com/th?id=OHR.AndermattSwiss_EN-CA7805917642_UHD.jpg) |
+| 2026-06-01 | Follow the flow | Humber River winding through Boyd Conservation Area, Woodbridge, Vaughan, Ontario (© jimfeng/Getty Images) | [![Follow the flow](https://www.bing.com/th?id=OHR.HumberRiverTrails_EN-CA6657789473_320x240.jpg)](https://www.bing.com/th?id=OHR.HumberRiverTrails_EN-CA6657789473_UHD.jpg) |
+| 2026-06-25 | Pollen meets wings | Butterfly pollinating on yellow flower (© lzh/Getty Images) | [![Pollen meets wings](https://www.bing.com/th?id=OHR.BFPollin_EN-CA9136085313_320x240.jpg)](https://www.bing.com/th?id=OHR.BFPollin_EN-CA9136085313_UHD.jpg) |
 
 ## 🌹 [英语（英国）](bing-UHD-en-GB-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-23 | A symphony of petals | Pink dahlia flower (© Harald Biebel/Getty Images) | [![A symphony of petals](https://www.bing.com/th?id=OHR.PinkDahlia_EN-GB5279918343_320x240.jpg)](https://www.bing.com/th?id=OHR.PinkDahlia_EN-GB5279918343_UHD.jpg) |
-| 2026-09-13 | A reef above its station | Cadini di Misurina, Dolomites, Veneto, Italy (© Vithun Khamsong/Getty Images) | [![A reef above its station](https://www.bing.com/th?id=OHR.MisurinaPeak_EN-GB7732385221_320x240.jpg)](https://www.bing.com/th?id=OHR.MisurinaPeak_EN-GB7732385221_UHD.jpg) |
-| 2026-10-13 | A symphony in blue and green | Plitvice Lakes National Park, Croatia (© Jan Wlodarczyk/Alamy) | [![A symphony in blue and green](https://www.bing.com/th?id=OHR.PlitviceAutumn_EN-GB4470740504_320x240.jpg)](https://www.bing.com/th?id=OHR.PlitviceAutumn_EN-GB4470740504_UHD.jpg) |
+| 2026-07-24 | Family, in full colour | Flock of American flamingos, Isabela Island, Galápagos Islands, Ecuador (© Tui De Roy/Nature Picture Library) | [![Family, in full colour](https://www.bing.com/th?id=OHR.GalapagosFlamingos_EN-GB4530568313_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosFlamingos_EN-GB4530568313_UHD.jpg) |
+| 2026-09-14 | Where toughness takes root | Field of kochia plants, China (© lingqi xie/Getty Images) | [![Where toughness takes root](https://www.bing.com/th?id=OHR.KochiaChina_EN-GB8041098184_320x240.jpg)](https://www.bing.com/th?id=OHR.KochiaChina_EN-GB8041098184_UHD.jpg) |
+| 2026-10-14 | Spirals through time | Ammonite fossils from the Jurassic Period (© J Nemchinova/Getty Images) | [![Spirals through time](https://www.bing.com/th?id=OHR.AmmoniteFossils_EN-GB4546470412_320x240.jpg)](https://www.bing.com/th?id=OHR.AmmoniteFossils_EN-GB4546470412_UHD.jpg) |
 
 ## 🦁 [英语（印度）](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-02 | Inside Esna's sacred universe | Ceiling of the Temple of Esna, Egypt (© Nick Brundle Photography/Getty Images) | [![Inside Esna's sacred universe](https://www.bing.com/th?id=OHR.TempleEsna_EN-IN3356286000_320x240.jpg)](https://www.bing.com/th?id=OHR.TempleEsna_EN-IN3356286000_UHD.jpg) |
-| 2026-10-05 | Slide into adventure | Adélie penguins, Antarctica (© Otto Plantema/Minden Pictures) | [![Slide into adventure](https://www.bing.com/th?id=OHR.AdelieTeacher_EN-IN7367199250_320x240.jpg)](https://www.bing.com/th?id=OHR.AdelieTeacher_EN-IN7367199250_UHD.jpg) |
-| 2026-04-19 | A little thin on air, big on impact | Spiti Valley, Himachal Pradesh (© Rahul Wedpathak/500px/Getty Images) | [![A little thin on air, big on impact](https://www.bing.com/th?id=OHR.SpitiValley2026_EN-IN0228621600_320x240.jpg)](https://www.bing.com/th?id=OHR.SpitiValley2026_EN-IN0228621600_UHD.jpg) |
+| 2026-07-03 | The poetry of vanishing light | Fireflies glowing above a stream, Okayama Prefecture, Japan (© tdub303/Getty Images) | [![The poetry of vanishing light](https://www.bing.com/th?id=OHR.FirefliesJapan_EN-IN4315418814_320x240.jpg)](https://www.bing.com/th?id=OHR.FirefliesJapan_EN-IN4315418814_UHD.jpg) |
+| 2026-10-06 | Earth's story in stripes | Danxia landform, Zhangye National Geopark, Gansu, China (© Weiquan Lin/Getty Images) | [![Earth's story in stripes](https://www.bing.com/th?id=OHR.DanxiaLandform_EN-IN7469232165_320x240.jpg)](https://www.bing.com/th?id=OHR.DanxiaLandform_EN-IN7469232165_UHD.jpg) |
+| 2026-04-20 | The adventure doesn't end at sundown | Canyonlands National Park, Moab, Utah, United States (© Jason Hatfield/Tandem Stills + Motion) | [![The adventure doesn't end at sundown](https://www.bing.com/th?id=OHR.SunsetKiva_EN-IN0473512523_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetKiva_EN-IN0473512523_UHD.jpg) |
 
 ## 🗽 [英语（美国）](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-05-04 | Savanna afterglow | Leopard sleeping in a tree in savanna, Masai Mara National Reserve, Kenya (© Klein & Hubert/Nature Picture Library) | [![Savanna afterglow](https://www.bing.com/th?id=OHR.MasaiLeopard_EN-US0388943780_320x240.jpg)](https://www.bing.com/th?id=OHR.MasaiLeopard_EN-US0388943780_UHD.jpg) |
-| 2026-10-24 | Partners in the wild | Two gray wolves, Yellowstone National Park, Wyoming (© John Morrison/Getty Images) | [![Partners in the wild](https://www.bing.com/th?id=OHR.YellowstoneWolves_EN-US7105521535_320x240.jpg)](https://www.bing.com/th?id=OHR.YellowstoneWolves_EN-US7105521535_UHD.jpg) |
-| 2026-03-09 | The art of saving daylight | Astronomical clock at Town Hall of the City of Ulm, Germany (© Tomekbudujedomek/Getty Images) | [![The art of saving daylight](https://www.bing.com/th?id=OHR.UlmClock_EN-US6692804943_320x240.jpg)](https://www.bing.com/th?id=OHR.UlmClock_EN-US6692804943_UHD.jpg) |
+| 2026-05-05 | Sci‑Fi, Earth‑made | Ksar Ouled Soltane, Tataouine district in southern Tunisia (© Dark_Eni/Getty Images Plus) | [![Sci‑Fi, Earth‑made](https://www.bing.com/th?id=OHR.KsarOuledSoltane_EN-US0477407273_320x240.jpg)](https://www.bing.com/th?id=OHR.KsarOuledSoltane_EN-US0477407273_UHD.jpg) |
+| 2026-10-25 | Bookishly extravagant | Royal Portuguese Cabinet of Reading, Rio de Janeiro, Brazil (© Antonio Salaverry/Shutterstock) | [![Bookishly extravagant](https://www.bing.com/th?id=OHR.PortugueseLibrary_EN-US7519268149_320x240.jpg)](https://www.bing.com/th?id=OHR.PortugueseLibrary_EN-US7519268149_UHD.jpg) |
+| 2026-03-10 | A perfectly timed nap | Gray seal sleeping on the beach, Orkney Islands, Scotland (© Andrew Mason/Minden Pictures) | [![A perfectly timed nap](https://www.bing.com/th?id=OHR.NappingSeal_EN-US6764325041_320x240.jpg)](https://www.bing.com/th?id=OHR.NappingSeal_EN-US6764325041_UHD.jpg) |
 
 ## 🐓 [法语（法国）](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-08-28 | Bercé par la marée | Le Mont-Saint-Michel à marée haute, Manche, Normandie (© Clement LEONARD/Getty Images) | [![Bercé par la marée](https://www.bing.com/th?id=OHR.MichelSunset_FR-FR8060193680_320x240.jpg)](https://www.bing.com/th?id=OHR.MichelSunset_FR-FR8060193680_UHD.jpg) |
-| 2026-02-07 | Le désert de sel le plus vaste au monde | Salar d'Uyuni, Bolivie  (© Abstract Aerial Art/Getty Images) | [![Le désert de sel le plus vaste au monde](https://www.bing.com/th?id=OHR.SalarUyuni_FR-FR3839950538_320x240.jpg)](https://www.bing.com/th?id=OHR.SalarUyuni_FR-FR3839950538_UHD.jpg) |
-| 2026-09-06 | Des reflets infinis | Lac Fyans, Parc national des Grampians, Victoria, Australie (© tracielouise/Getty Images) | [![Des reflets infinis](https://www.bing.com/th?id=OHR.LakeFyans_FR-FR2873606415_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeFyans_FR-FR2873606415_UHD.jpg) |
+| 2026-08-29 | L’art de lire entre les vagues | Vue aérienne de surfeurs, Santa Catarina, Brésil (© Wonderful Nature/Shutterstock) | [![L’art de lire entre les vagues](https://www.bing.com/th?id=OHR.SantaCatarina_FR-FR8615743181_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatarina_FR-FR8615743181_UHD.jpg) |
+| 2026-02-08 | Éblouissante de jour comme de nuit | Corfou de nuit, Grèce (© whitewizzard/Getty Images) | [![Éblouissante de jour comme de nuit](https://www.bing.com/th?id=OHR.CorfuGreece_FR-FR6104979945_320x240.jpg)](https://www.bing.com/th?id=OHR.CorfuGreece_FR-FR6104979945_UHD.jpg) |
+| 2026-09-07 | Quand l’histoire coule le long de la rivière | Ancien hôtel de ville de Bamberg, Allemagne (© SCStock/Getty Images) | [![Quand l’histoire coule le long de la rivière](https://www.bing.com/th?id=OHR.BambergTownhall_FR-FR6109050540_320x240.jpg)](https://www.bing.com/th?id=OHR.BambergTownhall_FR-FR6109050540_UHD.jpg) |
 
 ## ⭐ [意大利语（意大利）](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-05-09 | Conoscete l'architetto? | Cascata di Skradinski Buk, parco nazionale della Krka, Croazia (© Amazing Aerial Agency/Adobe Stock) | [![Conoscete l'architetto?](https://www.bing.com/th?id=OHR.SkradinskiBuk_IT-IT9815336437_320x240.jpg)](https://www.bing.com/th?id=OHR.SkradinskiBuk_IT-IT9815336437_UHD.jpg) |
-| 2026-05-24 | La voce nella roccia | Parco naturale Tre Cime, Trentino-Alto Adige (© Adisorn Fineday Chutikunakorn/Getty Images) | [![La voce nella roccia](https://www.bing.com/th?id=OHR.DolomitesPark_IT-IT4272187498_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesPark_IT-IT4272187498_UHD.jpg) |
-| 2026-10-13 | Sinfonia in blu e verde | Parco nazionale dei laghi di Plitvice, Croazia (© Jan Wlodarczyk/Alamy) | [![Sinfonia in blu e verde](https://www.bing.com/th?id=OHR.PlitviceAutumn_IT-IT0543699035_320x240.jpg)](https://www.bing.com/th?id=OHR.PlitviceAutumn_IT-IT0543699035_UHD.jpg) |
+| 2026-05-10 | Auguri a tutte le mamme | Madre picchio nero che nutre i piccoli (© Paolino Massimiliano Manuel/iStock/Getty Images) | [![Auguri a tutte le mamme](https://www.bing.com/th?id=OHR.BlackWoodpeck_IT-IT3489847449_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackWoodpeck_IT-IT3489847449_UHD.jpg) |
+| 2026-05-25 | La villa dei tempi | Villa Adriana, Tivoli, Lazio (© SeanSavonePhoto/Adobe Stock) | [![La villa dei tempi](https://www.bing.com/th?id=OHR.TivoliVillaAdriana_IT-IT5000773432_320x240.jpg)](https://www.bing.com/th?id=OHR.TivoliVillaAdriana_IT-IT5000773432_UHD.jpg) |
+| 2026-10-14 | Spirali nel tempo | Fossili di ammoniti del Giurassico (© J Nemchinova/Getty Images) | [![Spirali nel tempo](https://www.bing.com/th?id=OHR.AmmoniteFossils_IT-IT0745512844_320x240.jpg)](https://www.bing.com/th?id=OHR.AmmoniteFossils_IT-IT0745512844_UHD.jpg) |
 
 ## 🌸 [日语（日本）](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-10-21 | ライトアップされたアーチ橋 | グエン・ホアン橋, ベトナム (© VU PHAM VAN/Getty Images) | [![ライトアップされたアーチ橋](https://www.bing.com/th?id=OHR.VietnamBridge_JA-JP2833280767_320x240.jpg)](https://www.bing.com/th?id=OHR.VietnamBridge_JA-JP2833280767_UHD.jpg) |
-| 2026-03-25 | 今日はマナティー感謝の日 | マナティー, 米国 フロリダ州 (© Gregory Sweeney/Getty Images) | [![今日はマナティー感謝の日](https://www.bing.com/th?id=OHR.ManateeSpring_JA-JP3825784405_320x240.jpg)](https://www.bing.com/th?id=OHR.ManateeSpring_JA-JP3825784405_UHD.jpg) |
-| 2026-04-03 | 静かな運河に映る街並み | アルムブルグ橋, オランダ (© Alexander Spatari/Getty Images) | [![静かな運河に映る街並み](https://www.bing.com/th?id=OHR.ArmbrugBridge_JA-JP3428221440_320x240.jpg)](https://www.bing.com/th?id=OHR.ArmbrugBridge_JA-JP3428221440_UHD.jpg) |
+| 2026-10-22 | 紅葉に彩られた東屋 | 内蔵山国立公園, 韓国 (© Twenty47studio/Getty Images) | [![紅葉に彩られた東屋](https://www.bing.com/th?id=OHR.NaejangsanNP_JA-JP7092803320_320x240.jpg)](https://www.bing.com/th?id=OHR.NaejangsanNP_JA-JP7092803320_UHD.jpg) |
+| 2026-03-26 | 森に溶け込む吊り橋 | ローガン・クリーク吊り橋, カナダ (© Tandem Stock/Adobe Stock) | [![森に溶け込む吊り橋](https://www.bing.com/th?id=OHR.LoganCreek_JA-JP4033681513_320x240.jpg)](https://www.bing.com/th?id=OHR.LoganCreek_JA-JP4033681513_UHD.jpg) |
+| 2026-04-04 | 今日は清明 | 首里城歓会門, 沖縄県 那覇市 (© Jui-Chi Chan/Getty images) | [![今日は清明](https://www.bing.com/th?id=OHR.QingmingFestival2026_JA-JP3473610824_320x240.jpg)](https://www.bing.com/th?id=OHR.QingmingFestival2026_JA-JP3473610824_UHD.jpg) |
 
 ## 🐉 [简体中文（中国）](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-09-01 | 脚下的世界 | 马鬃小皮伞，白俄罗斯 (© Máté/Nature Picture Library) | [![脚下的世界](https://www.bing.com/th?id=OHR.HorseHairShroom_ZH-CN2241458451_320x240.jpg)](https://www.bing.com/th?id=OHR.HorseHairShroom_ZH-CN2241458451_UHD.jpg) |
-| 2026-02-03 | 太浩湖视觉盛宴 | 翡翠湾和范内特岛, 太浩湖, 加利福尼亚州, 美国 (© Bill Stevenson/Cavan Images) | [![太浩湖视觉盛宴](https://www.bing.com/th?id=OHR.FanetteIsland_ZH-CN6466809551_320x240.jpg)](https://www.bing.com/th?id=OHR.FanetteIsland_ZH-CN6466809551_UHD.jpg) |
-| 2026-03-21 | 根系自由生长的地方 | 莱泰亚森林，多瑙河三角洲，罗马尼亚 (© Wild Wonders of Europe/Widstrand/Nature Picture Library) | [![根系自由生长的地方](https://www.bing.com/th?id=OHR.LeteaForest_ZH-CN4153496399_320x240.jpg)](https://www.bing.com/th?id=OHR.LeteaForest_ZH-CN4153496399_UHD.jpg) |
+| 2026-09-02 | 海岸边的缤纷色彩 | 传统海滩小屋，索思沃尔德，萨福克遗产海岸，英格兰 (© stevendocwra/Getty Images) | [![海岸边的缤纷色彩](https://www.bing.com/th?id=OHR.SuffolkHuts_ZH-CN2463818981_320x240.jpg)](https://www.bing.com/th?id=OHR.SuffolkHuts_ZH-CN2463818981_UHD.jpg) |
+| 2026-02-04 | 优雅掠过天际 | 雪中​​的红鸢 (© Carl Mckie/500px/Getty Images) | [![优雅掠过天际](https://www.bing.com/th?id=OHR.BigGardenBirdwatch2026_ZH-CN6864628198_320x240.jpg)](https://www.bing.com/th?id=OHR.BigGardenBirdwatch2026_ZH-CN6864628198_UHD.jpg) |
+| 2026-03-22 | 当水划出界线 | 坦噶尼喀湖，非洲 (© BEST-BACKGROUNDS/NASA/Shutterstock) | [![当水划出界线](https://www.bing.com/th?id=OHR.TanganyikaWater_ZH-CN4884850067_320x240.jpg)](https://www.bing.com/th?id=OHR.TanganyikaWater_ZH-CN4884850067_UHD.jpg) |
 
