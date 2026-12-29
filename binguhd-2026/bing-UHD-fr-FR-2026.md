@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-28 04:45:24 UTC
+> Dernière mise à jour: 2026-12-29 05:55:11 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-29 | Un nom savoureux | Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![Un nom savoureux](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg) |
 | 2026-12-28 | Sculpté dans le grès | Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock) | [![Sculpté dans le grès](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg) |
 | 2026-12-27 | Là où naissent les icebergs | Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images) | [![Là où naissent les icebergs](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_UHD.jpg) |
 | 2026-12-26 | Bouffée d’air frais | Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images) | [![Bouffée d’air frais](https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-FR9458472631_320x240.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-FR9458472631_UHD.jpg) |
