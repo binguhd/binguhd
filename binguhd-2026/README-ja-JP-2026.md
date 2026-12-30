@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-29 08:27:38 UTC
+> 最終更新：2026-12-30 04:57:57 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,9 +8,9 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-07-18 | Die perfekte Illusion | Rakotzbrücke in Kromlau, Sachsen (© Mike Mareen/Getty Images) | [![Die perfekte Illusion](https://www.bing.com/th?id=OHR.DevilsBridge_DE-DE6987454445_320x240.jpg)](https://www.bing.com/th?id=OHR.DevilsBridge_DE-DE6987454445_UHD.jpg) |
-| 2026-05-07 | Weite Horizonte der Wüste | Kofa National Wildlife Refuge, Arizona, USA (© Denis Tangney Jr/Getty Images) | [![Weite Horizonte der Wüste](https://www.bing.com/th?id=OHR.Kofa_DE-DE5653026475_320x240.jpg)](https://www.bing.com/th?id=OHR.Kofa_DE-DE5653026475_UHD.jpg) |
-| 2026-10-04 | Der Ruf des Universums | Artemis-I-Mondrakete am Startkomplex 39B, Kennedy Space Center, Florida, USA, 15. Juni 2022 (© EVA MARIE UZCATEGUI/Getty Images) | [![Der Ruf des Universums](https://www.bing.com/th?id=OHR.ArtemisRocket_DE-DE4474155042_320x240.jpg)](https://www.bing.com/th?id=OHR.ArtemisRocket_DE-DE4474155042_UHD.jpg) |
+| 2026-07-19 | Moment der Ruhe | Rauchschwalben verschiedener Unterarten auf gemeinsamer Rast (© Oscar Dominguez/Tandem Stills + Motion) | [![Moment der Ruhe](https://www.bing.com/th?id=OHR.HirundoRustica_DE-DE7127271974_320x240.jpg)](https://www.bing.com/th?id=OHR.HirundoRustica_DE-DE7127271974_UHD.jpg) |
+| 2026-05-08 | Mehr als nur ein I‑aah | Sardische Eselstute mit Fohlen, Frankreich (© Klein & Hubert/Nature Picture Library) | [![Mehr als nur ein I‑aah](https://www.bing.com/th?id=OHR.SardinianDonkey_DE-DE5829201604_320x240.jpg)](https://www.bing.com/th?id=OHR.SardinianDonkey_DE-DE5829201604_UHD.jpg) |
+| 2026-10-05 | Lehren der Natur | Adeliepinguine, Antarktis (© Otto Plantema/Minden Pictures) | [![Lehren der Natur](https://www.bing.com/th?id=OHR.AdelieTeacher_DE-DE4553591722_320x240.jpg)](https://www.bing.com/th?id=OHR.AdelieTeacher_DE-DE4553591722_UHD.jpg) |
 
 ## 🍁 [英語（カナダ）](bing-UHD-en-CA-2026.md)
 
@@ -24,55 +24,55 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-07-14 | Fin-tastic truths | Lemon shark pup in mangrove forest, Eleuthera, Bahamas (© Shane Gross/Nature Picture Library) | [![Fin-tastic truths](https://www.bing.com/th?id=OHR.LemonShark_EN-GB6406610577_320x240.jpg)](https://www.bing.com/th?id=OHR.LemonShark_EN-GB6406610577_UHD.jpg) |
-| 2026-03-01 | Overflowing with community | Olo'upena Falls, island of Moloka'i, Hawaii, United States (© Andrew Aylett/Getty Images) | [![Overflowing with community](https://www.bing.com/th?id=OHR.OloupenaFalls_EN-GB4616495104_320x240.jpg)](https://www.bing.com/th?id=OHR.OloupenaFalls_EN-GB4616495104_UHD.jpg) |
-| 2026-10-03 | Catch, eat, repeat | Brown bear in Silver Salmon Creek, Lake Clark National Park and Preserve, Alaska, United States (© Danny Green/Nature Picture Library) | [![Catch, eat, repeat](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-GB2587469687_320x240.jpg)](https://www.bing.com/th?id=OHR.GrizzlySwim_EN-GB2587469687_UHD.jpg) |
+| 2026-07-15 | The reward after the climb | Marie Lake, John Muir Wilderness near Bishop, California, United States (© Steve Dunleavy/Getty Images) | [![The reward after the climb](https://www.bing.com/th?id=OHR.MarieLake_EN-GB7432567016_320x240.jpg)](https://www.bing.com/th?id=OHR.MarieLake_EN-GB7432567016_UHD.jpg) |
+| 2026-03-02 | A day of leeks and legends | St Davids Cathedral, Pembrokeshire, Wales (© Terence Waeland/Alamy) | [![A day of leeks and legends](https://www.bing.com/th?id=OHR.StDavidsDay2026_EN-GB5978747461_320x240.jpg)](https://www.bing.com/th?id=OHR.StDavidsDay2026_EN-GB5978747461_UHD.jpg) |
+| 2026-10-04 | The universe is calling | Artemis I moon rocket at Launch Complex 39B, Kennedy Space Center, Florida, United States (© EVA MARIE UZCATEGUI/Getty Images) | [![The universe is calling](https://www.bing.com/th?id=OHR.ArtemisRocket_EN-GB2659306567_320x240.jpg)](https://www.bing.com/th?id=OHR.ArtemisRocket_EN-GB2659306567_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-05-10 | A bond that endures | Polar bear mother and cubs playing in Wapusk National Park, Manitoba, Canada (© Hao Jiang/Getty Images) | [![A bond that endures](https://www.bing.com/th?id=OHR.MotherCub_EN-IN5755289238_320x240.jpg)](https://www.bing.com/th?id=OHR.MotherCub_EN-IN5755289238_UHD.jpg) |
-| 2026-10-14 | Spirals through time | Ammonite fossils from the Jurassic Period (© J Nemchinova/Getty Images) | [![Spirals through time](https://www.bing.com/th?id=OHR.AmmoniteFossils_EN-IN8565946131_320x240.jpg)](https://www.bing.com/th?id=OHR.AmmoniteFossils_EN-IN8565946131_UHD.jpg) |
-| 2026-04-07 | Reefside roommates | Common clownfish in a sea anemone, Raja Ampat Islands, Indonesia (© Magnus Lundgren/Nature Picture Library) | [![Reefside roommates](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-IN1152151443_320x240.jpg)](https://www.bing.com/th?id=OHR.OcellarisClownfish_EN-IN1152151443_UHD.jpg) |
+| 2026-05-11 | Underwater architecture | Great Barrier Reef from above, Queensland, Australia (© Francesco Riccardo Iacomino/Getty Images) | [![Underwater architecture](https://www.bing.com/th?id=OHR.QueenslandReef_EN-IN6010161885_320x240.jpg)](https://www.bing.com/th?id=OHR.QueenslandReef_EN-IN6010161885_UHD.jpg) |
+| 2026-10-15 | Bridges, rooftops and twilight | View of the Wroclaw Market Square from the Witches' Bridge in Wroclaw, Poland (© Piotr Mitelski/Shutterstock) | [![Bridges, rooftops and twilight](https://www.bing.com/th?id=OHR.WroclawPoland_EN-IN8643220357_320x240.jpg)](https://www.bing.com/th?id=OHR.WroclawPoland_EN-IN8643220357_UHD.jpg) |
+| 2026-04-08 | The Emerald City | Seattle, Washington, United States (© Jim Patterson/Tandem Stills + Motion) | [![The Emerald City](https://www.bing.com/th?id=OHR.SeattleSunrise_EN-IN1391422222_320x240.jpg)](https://www.bing.com/th?id=OHR.SeattleSunrise_EN-IN1391422222_UHD.jpg) |
 
 ## 🗽 [英語（アメリカ合衆国）](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-05-10 | The architect of Krka | Skradinski Buk Waterfall in Krka National Park, Croatia (© Amazing Aerial Agency/Adobe Stock) | [![The architect of Krka](https://www.bing.com/th?id=OHR.SkradinskiBuk_EN-US0750882952_320x240.jpg)](https://www.bing.com/th?id=OHR.SkradinskiBuk_EN-US0750882952_UHD.jpg) |
-| 2026-09-26 | When the moon joins the party | Chinese lanterns for Mid-Autumn Festival celebration (© LeeYiuTung/Getty Images) | [![When the moon joins the party](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_320x240.jpg)](https://www.bing.com/th?id=OHR.MidAutumn2026_EN-US9341405351_UHD.jpg) |
-| 2026-08-30 | Reading between the waves | Aerial view of surfers, Santa Catarina, Brazil (© Wonderful Nature/Shutterstock) | [![Reading between the waves](https://www.bing.com/th?id=OHR.SantaCatarina_EN-US3600536393_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaCatarina_EN-US3600536393_UHD.jpg) |
+| 2026-05-11 | A bond that endures | Polar bear mother and cubs playing in Wapusk National Park, Manitoba, Canada (© Hao Jiang/Getty Images) | [![A bond that endures](https://www.bing.com/th?id=OHR.MotherCub_EN-US0916425414_320x240.jpg)](https://www.bing.com/th?id=OHR.MotherCub_EN-US0916425414_UHD.jpg) |
+| 2026-09-27 | The stories written across the land | Cedar Mesa and Muley Point near Bears Ears National Monument, Utah, USA (© Jeff Clay/Tandem Stills + Motion) | [![The stories written across the land](https://www.bing.com/th?id=OHR.BearsEars_EN-US9429791451_320x240.jpg)](https://www.bing.com/th?id=OHR.BearsEars_EN-US9429791451_UHD.jpg) |
+| 2026-08-31 | The fish that outgrew its name | Whale shark and golden trevally, Cenderawasih Bay, West Papua, Indonesia (© Pete Oxford/Nature Picture Library) | [![The fish that outgrew its name](https://www.bing.com/th?id=OHR.YellowShark_EN-US3678567058_320x240.jpg)](https://www.bing.com/th?id=OHR.YellowShark_EN-US3678567058_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-10-27 | Le reflet doré de la nature | Un bosquet de cyprès des étangs aux couleurs automnales, Géorgie, États-Unis (© Chris Moore/Getty Images) | [![Le reflet doré de la nature](https://www.bing.com/th?id=OHR.PondCypress_FR-FR3578297716_320x240.jpg)](https://www.bing.com/th?id=OHR.PondCypress_FR-FR3578297716_UHD.jpg) |
-| 2026-10-21 | Vol au-dessus de la rivière | Le pont Nguyen Hoang sur la rivière des Parfums, Hué, Vietnam (© VU PHAM VAN/Getty Images) | [![Vol au-dessus de la rivière](https://www.bing.com/th?id=OHR.VietnamBridge_FR-FR7991423921_320x240.jpg)](https://www.bing.com/th?id=OHR.VietnamBridge_FR-FR7991423921_UHD.jpg) |
-| 2026-08-21 | Accrochez-vous ! | Route sinueuse du col du Julier, Suisse (© Westend61/Getty Images) | [![Accrochez-vous !](https://www.bing.com/th?id=OHR.JulierPass_FR-FR0870283971_320x240.jpg)](https://www.bing.com/th?id=OHR.JulierPass_FR-FR0870283971_UHD.jpg) |
+| 2026-10-28 | Gardien de l’histoire | Château de Kunětická hora, Bohême, Tchéquie (© Marek Saroch/Alamy) | [![Gardien de l’histoire](https://www.bing.com/th?id=OHR.KuneticeCastle_FR-FR0560907896_320x240.jpg)](https://www.bing.com/th?id=OHR.KuneticeCastle_FR-FR0560907896_UHD.jpg) |
+| 2026-10-22 | Eaux paisibles, teintes flamboyantes | Le parc national de Naejangsan en automne, Corée du Sud (© Twenty47studio/Getty Images) | [![Eaux paisibles, teintes flamboyantes](https://www.bing.com/th?id=OHR.NaejangsanNP_FR-FR8219456677_320x240.jpg)](https://www.bing.com/th?id=OHR.NaejangsanNP_FR-FR8219456677_UHD.jpg) |
+| 2026-08-22 | De délicates ailes azur | Argus bleu, Devon, Angleterre (© Ross Hoddinott/Nature Picture Library) | [![De délicates ailes azur](https://www.bing.com/th?id=OHR.CommonBlue_FR-FR7050471063_320x240.jpg)](https://www.bing.com/th?id=OHR.CommonBlue_FR-FR7050471063_UHD.jpg) |
 
 ## ⭐ [イタリア語（イタリア）](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-10-25 | Cinema, piazze e pasta | Chiesa di Santa Barbara in Largo dei Librari, vicino al mercato di Campo de' Fiori a Roma, Italia (© Alexander Spatari/Getty Images) | [![Cinema, piazze e pasta](https://www.bing.com/th?id=OHR.CarbonaraRomeMarket_IT-IT4675824754_320x240.jpg)](https://www.bing.com/th?id=OHR.CarbonaraRomeMarket_IT-IT4675824754_UHD.jpg) |
-| 2026-10-02 | Oggi si festeggiano loro | L'acquedotto medievale di Perugia, Umbria, Italia (© Marco Saracco/Getty Images) | [![Oggi si festeggiano loro](https://www.bing.com/th?id=OHR.PerugiaAqueduct_IT-IT7918245077_320x240.jpg)](https://www.bing.com/th?id=OHR.PerugiaAqueduct_IT-IT7918245077_UHD.jpg) |
-| 2026-05-11 | Architettura subacquea | Grande Barriera Corallina, Queensland, Australia (© Francesco Riccardo Iacomino/Getty Images) | [![Architettura subacquea](https://www.bing.com/th?id=OHR.QueenslandReef_IT-IT3740031953_320x240.jpg)](https://www.bing.com/th?id=OHR.QueenslandReef_IT-IT3740031953_UHD.jpg) |
+| 2026-10-26 | Acqua, pietra e mistero | Cascate autunnali vicino a Sitovo, provincia di Plovdiv, Bulgaria (© Nadya85/Getty Images) | [![Acqua, pietra e mistero](https://www.bing.com/th?id=OHR.SitovoWaterfall_IT-IT4859902057_320x240.jpg)](https://www.bing.com/th?id=OHR.SitovoWaterfall_IT-IT4859902057_UHD.jpg) |
+| 2026-10-03 | Pesca, mangia, ripeti | Orso bruno a Silver Salmon Creek, Parco nazionale e riserva di Lake Clark, Alaska, Stati Uniti (© Danny Green/Nature Picture Library) | [![Pesca, mangia, ripeti](https://www.bing.com/th?id=OHR.GrizzlySwim_IT-IT0100605871_320x240.jpg)](https://www.bing.com/th?id=OHR.GrizzlySwim_IT-IT0100605871_UHD.jpg) |
+| 2026-05-12 | Volano sotto le onde | Pulcinelle di mare, Galles (© FLPA/Alamy) | [![Volano sotto le onde](https://www.bing.com/th?id=OHR.Fratercula_IT-IT3997548905_320x240.jpg)](https://www.bing.com/th?id=OHR.Fratercula_IT-IT3997548905_UHD.jpg) |
 
 ## 🌸 [日本語（日本）](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-09-19 | 今日はオクトーバーフェストの開幕日 | アルプホルン奏者たち, ドイツ (© U. J. Alexander/Shutterstock) | [![今日はオクトーバーフェストの開幕日](https://www.bing.com/th?id=OHR.AlphornBavaria_JA-JP7669654652_320x240.jpg)](https://www.bing.com/th?id=OHR.AlphornBavaria_JA-JP7669654652_UHD.jpg) |
-| 2026-01-29 | 高く伸びる歴史的建築のアトリウム | ミルウォーキー市庁舎, 米国 ウィスコンシン州 (© lavin photography/Getty Images) | [![高く伸びる歴史的建築のアトリウム](https://www.bing.com/th?id=OHR.MilwaukeeHall_JA-JP0738561179_320x240.jpg)](https://www.bing.com/th?id=OHR.MilwaukeeHall_JA-JP0738561179_UHD.jpg) |
-| 2026-05-05 | 今日はこどもの日 | 姫の沢公園, 静岡県 熱海市 (© SKY Stock/Shutterstock) | [![今日はこどもの日](https://www.bing.com/th?id=OHR.ChildrensDay2026_JA-JP4339103590_320x240.jpg)](https://www.bing.com/th?id=OHR.ChildrensDay2026_JA-JP4339103590_UHD.jpg) |
+| 2026-09-20 | 夕焼けに染まるエッフェル塔 | パリ, フランス (© Alexander Spatari/Getty Images) | [![夕焼けに染まるエッフェル塔](https://www.bing.com/th?id=OHR.ParisSunset_JA-JP6560235841_320x240.jpg)](https://www.bing.com/th?id=OHR.ParisSunset_JA-JP6560235841_UHD.jpg) |
+| 2026-01-30 | 歩いて渡れる神秘の島 | セント・マイケルズ・マウント, イングランド (© Baxter Bradford/robertharding/Getty Images) | [![歩いて渡れる神秘の島](https://www.bing.com/th?id=OHR.StMichaelsCornwall_JA-JP9057356830_320x240.jpg)](https://www.bing.com/th?id=OHR.StMichaelsCornwall_JA-JP9057356830_UHD.jpg) |
+| 2026-05-06 | 雷雨が迫るドラマチックな空 | 平原に現れた巨大積乱雲, ブルガリア (© Revolu7ion93/Getty Images) | [![雷雨が迫るドラマチックな空](https://www.bing.com/th?id=OHR.BulgariaPlains_JA-JP4515566359_320x240.jpg)](https://www.bing.com/th?id=OHR.BulgariaPlains_JA-JP4515566359_UHD.jpg) |
 
 ## 🐉 [簡体字中国語（中国）](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-05-13 | 银河系，摇滚吧！ | 拱门与银河, 阿拉巴马山, 内华达山脉, 加利福尼亚州, 美国 (© Tim Fitzharris/Minden Pictures) | [![银河系，摇滚吧！](https://www.bing.com/th?id=OHR.AlabamaHills_ZH-CN1387018045_320x240.jpg)](https://www.bing.com/th?id=OHR.AlabamaHills_ZH-CN1387018045_UHD.jpg) |
-| 2026-08-07 | 指引船只穿越历史 | 圣胡安岛石灰窑灯塔，华盛顿州，美国 (© Edmund Lowe Photography/Shutterstock) | [![指引船只穿越历史](https://www.bing.com/th?id=OHR.LimeKiln_ZH-CN5664152522_320x240.jpg)](https://www.bing.com/th?id=OHR.LimeKiln_ZH-CN5664152522_UHD.jpg) |
-| 2026-04-01 | 跃入四月 | 粉色牵牛花里的日本树蛙 (© Tetsuya Tanooka/Getty Images) | [![跃入四月](https://www.bing.com/th?id=OHR.JapaneseTreeFrog_ZH-CN6467379766_320x240.jpg)](https://www.bing.com/th?id=OHR.JapaneseTreeFrog_ZH-CN6467379766_UHD.jpg) |
+| 2026-05-14 | 一场穿越时空的旅程 | 中世纪古镇皮蒂利亚诺, 托斯卡纳, 意大利 (© bluejayphoto/Getty Images Plus) | [![一场穿越时空的旅程](https://www.bing.com/th?id=OHR.Pitigliano_ZH-CN1509921892_320x240.jpg)](https://www.bing.com/th?id=OHR.Pitigliano_ZH-CN1509921892_UHD.jpg) |
+| 2026-08-08 | 迈向无限 | 蒂斯河畔斯托克顿无限桥，英格兰 (© Bahadir Yeniceri/Shutterstock) | [![迈向无限](https://www.bing.com/th?id=OHR.StocktonInfinity_ZH-CN5941379745_320x240.jpg)](https://www.bing.com/th?id=OHR.StocktonInfinity_ZH-CN5941379745_UHD.jpg) |
+| 2026-04-02 | 春天的图案 | 野花绽放, 中央谷地, 加利福尼亚州, 美国 (© Jeff Lewis/Tandem Stills + Motion) | [![春天的图案](https://www.bing.com/th?id=OHR.WildflowerValley_ZH-CN7048300331_320x240.jpg)](https://www.bing.com/th?id=OHR.WildflowerValley_ZH-CN7048300331_UHD.jpg) |
 

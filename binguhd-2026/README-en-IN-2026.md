@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-12-29 08:27:38 UTC
+> Last updated：2026-12-30 04:57:57 UTC
 
 [de-DE](README-de-DE-2026.md) | [en-CA](README-en-CA-2026.md) | [en-GB](README-en-GB-2026.md) | [en-IN](README-en-IN-2026.md) | [en-US](README-en-US-2026.md) | [fr-FR](README-fr-FR-2026.md) | [it-IT](README-it-IT-2026.md) | [ja-JP](README-ja-JP-2026.md) | [zh-CN](README-zh-CN-2026.md)
 
@@ -8,9 +8,9 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2026-11-18 | Jäger der Nacht | Ein Schleiereulenpaar (© Zahoor Salmi/Getty Images) | [![Jäger der Nacht](https://www.bing.com/th?id=OHR.BarnOwlsUnite_DE-DE3292837255_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlsUnite_DE-DE3292837255_UHD.jpg) |
-| 2026-07-13 | Im Festspielglanz | München mit der Frauenkirche vor den Alpen, Bayern (© MarcelStrelow/Getty Images) | [![Im Festspielglanz](https://www.bing.com/th?id=OHR.MunichTwilight_DE-DE5540064188_320x240.jpg)](https://www.bing.com/th?id=OHR.MunichTwilight_DE-DE5540064188_UHD.jpg) |
-| 2026-08-25 | Wellen, Wind, Weltklasse | Kitesurfer bei Sonnenuntergang in Deutschland (© Jens Breuer/Getty Images) | [![Wellen, Wind, Weltklasse](https://www.bing.com/th?id=OHR.KitesurfersSunset_DE-DE3980635203_320x240.jpg)](https://www.bing.com/th?id=OHR.KitesurfersSunset_DE-DE3980635203_UHD.jpg) |
+| 2026-11-19 | Wo Ideen Gestalt annehmen | Die Skulptur „Body of Knowledge“ von Jaume Plensa an der Goethe-Universität in Frankfurt am Main (© Todamo/Shutterstock) | [![Wo Ideen Gestalt annehmen](https://www.bing.com/th?id=OHR.KnowledgeSculpture_DE-DE3802350761_320x240.jpg)](https://www.bing.com/th?id=OHR.KnowledgeSculpture_DE-DE3802350761_UHD.jpg) |
+| 2026-07-14 | Könige der Meere | Zitronenhai-Jungtier im Mangrovenwald, Eleuthera, Bahamas (© Shane Gross/Nature Picture Library) | [![Könige der Meere](https://www.bing.com/th?id=OHR.LemonShark_DE-DE6087754416_320x240.jpg)](https://www.bing.com/th?id=OHR.LemonShark_DE-DE6087754416_UHD.jpg) |
+| 2026-08-26 | Farbspiele am Himmel | Polarlichter über dem Kirkjufell, Island (© Cavan Images/Alamy) | [![Farbspiele am Himmel](https://www.bing.com/th?id=OHR.AurorasIceland_DE-DE5182720309_320x240.jpg)](https://www.bing.com/th?id=OHR.AurorasIceland_DE-DE5182720309_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2026.md)
 
@@ -24,55 +24,55 @@
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-11-02 | Mist among the trees | Black Forest, Baden-Württemberg, Germany (© Britus/Getty Images) | [![Mist among the trees](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-GB3893624438_320x240.jpg)](https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_EN-GB3893624438_UHD.jpg) |
-| 2026-07-25 | Into Galicia's hidden arches | Praia das Catedrais, Galicia, Spain (© Tui De Roy/Amazing Aerial Agency/Abobe Stock) | [![Into Galicia's hidden arches](https://www.bing.com/th?id=OHR.GaliciaBeach_EN-GB4804626985_320x240.jpg)](https://www.bing.com/th?id=OHR.GaliciaBeach_EN-GB4804626985_UHD.jpg) |
-| 2026-08-02 | Daughter of the Baltic | Helsinki's shoreline during blue hour, Uusimaa, Finland (© Miemo Penttinen/Getty Images) | [![Daughter of the Baltic](https://www.bing.com/th?id=OHR.HelsinkiBlue_EN-GB6980168660_320x240.jpg)](https://www.bing.com/th?id=OHR.HelsinkiBlue_EN-GB6980168660_UHD.jpg) |
+| 2026-11-03 | A future written in ice | Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock) | [![A future written in ice](https://www.bing.com/th?id=OHR.HudsonBear_EN-GB3657065728_320x240.jpg)](https://www.bing.com/th?id=OHR.HudsonBear_EN-GB3657065728_UHD.jpg) |
+| 2026-07-26 | Between land and sea, life begins | Red mangrove in the Pig Keys, Honduras (© Mac Stone/Tandem Stills + Motion) | [![Between land and sea, life begins](https://www.bing.com/th?id=OHR.RedMangroveSunrise_EN-GB5065847965_320x240.jpg)](https://www.bing.com/th?id=OHR.RedMangroveSunrise_EN-GB5065847965_UHD.jpg) |
+| 2026-08-03 | Bright boats, timeless traditions | Colourful boats in Marsaxlokk Harbour, Malta (© Klubovy/Getty Images) | [![Bright boats, timeless traditions](https://www.bing.com/th?id=OHR.BoatsMalta_EN-GB7267750671_320x240.jpg)](https://www.bing.com/th?id=OHR.BoatsMalta_EN-GB7267750671_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-02 | Patterns of spring | Wildflower bloom, Central Valley, California, United States (© Jeff Lewis/Tandem Stills + Motion) | [![Patterns of spring](https://www.bing.com/th?id=OHR.WildflowerValley_EN-IN5256127708_320x240.jpg)](https://www.bing.com/th?id=OHR.WildflowerValley_EN-IN5256127708_UHD.jpg) |
+| 2026-04-03 | Bridging the gap, one arm at a time | Armbrug bridge, Amsterdam, Netherlands (© Alexander Spatari/Getty Images) | [![Bridging the gap, one arm at a time](https://www.bing.com/th?id=OHR.ArmbrugBridge_EN-IN5224260925_320x240.jpg)](https://www.bing.com/th?id=OHR.ArmbrugBridge_EN-IN5224260925_UHD.jpg) |
+| 2026-05-14 | A journey through time | Medieval town of Pitigliano, Tuscany, Italy (© bluejayphoto/Getty Images Plus) | [![A journey through time](https://www.bing.com/th?id=OHR.Pitigliano_EN-IN6839021414_320x240.jpg)](https://www.bing.com/th?id=OHR.Pitigliano_EN-IN6839021414_UHD.jpg) |
 | 2026-05-13 | Rock on, Milky Way! | Arch and Milky Way, Alabama Hills, Sierra Nevada, California, United States (© Tim Fitzharris/Minden Pictures) | [![Rock on, Milky Way!](https://www.bing.com/th?id=OHR.AlabamaHills_EN-IN6543590373_320x240.jpg)](https://www.bing.com/th?id=OHR.AlabamaHills_EN-IN6543590373_UHD.jpg) |
-| 2026-05-12 | Flap, dive, survive | Atlantic puffins, Wales (© FLPA/Alamy) | [![Flap, dive, survive](https://www.bing.com/th?id=OHR.Fratercula_EN-IN6270767271_320x240.jpg)](https://www.bing.com/th?id=OHR.Fratercula_EN-IN6270767271_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2026.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2026-04-05 | The lek side story | Black grouse males facing off on a lekking site, Estonia (© Sven Zacek/Nature Picture Library) | [![The lek side story](https://www.bing.com/th?id=OHR.GrouseGuff_EN-US4212457538_320x240.jpg)](https://www.bing.com/th?id=OHR.GrouseGuff_EN-US4212457538_UHD.jpg) |
-| 2026-09-21 | The tower that won Paris over | Eiffel Tower at sunset, Paris, France (© Alexander Spatari/Getty Images) | [![The tower that won Paris over](https://www.bing.com/th?id=OHR.ParisSunset_EN-US6532307523_320x240.jpg)](https://www.bing.com/th?id=OHR.ParisSunset_EN-US6532307523_UHD.jpg) |
-| 2026-01-29 | Flow with it | Whanganui National Park, Retaruke, New Zealand (© Matthew Micah Wright/Getty Images) | [![Flow with it](https://www.bing.com/th?id=OHR.WhanganuiPark_EN-US9741312204_320x240.jpg)](https://www.bing.com/th?id=OHR.WhanganuiPark_EN-US9741312204_UHD.jpg) |
+| 2026-04-06 | Hello, Easter Sunday | Colorful handmade wooden Easter eggs, Vilnius, Lithuania (© maximkabb/Getty Images) | [![Hello, Easter Sunday](https://www.bing.com/th?id=OHR.LithuaniaEggs_EN-US5074250791_320x240.jpg)](https://www.bing.com/th?id=OHR.LithuaniaEggs_EN-US5074250791_UHD.jpg) |
+| 2026-09-22 | Life between fur and sea | Sea otter grooming fur, Monterey Bay, California (© Suzi Eszterhas/Minden Pictures) | [![Life between fur and sea](https://www.bing.com/th?id=OHR.GroomingOtter_EN-US6710084372_320x240.jpg)](https://www.bing.com/th?id=OHR.GroomingOtter_EN-US6710084372_UHD.jpg) |
+| 2026-01-30 | A tall story of Milwaukee | The eight-story open atrium of Milwaukee City Hall, Wisconsin (© lavin photography/Getty Images) | [![A tall story of Milwaukee](https://www.bing.com/th?id=OHR.MilwaukeeHall_EN-US9990591477_320x240.jpg)](https://www.bing.com/th?id=OHR.MilwaukeeHall_EN-US9990591477_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2026.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2026-01-18 | Le mirage d’un désert | Parc National des White Sands, Nouveau-Mexique, États-Unis (© Francesco Carucci/Getty Images) | [![Le mirage d’un désert](https://www.bing.com/th?id=OHR.WhiteSandsNM_FR-FR3833859459_320x240.jpg)](https://www.bing.com/th?id=OHR.WhiteSandsNM_FR-FR3833859459_UHD.jpg) |
-| 2026-09-22 | Au-delà de la dernière page | Maison Hobbit dans le décor de Hobbiton, Matamata, Nouvelle-Zélande (© djr-photography/Shutterstock) | [![Au-delà de la dernière page](https://www.bing.com/th?id=OHR.TolkienWeek_FR-FR8060088549_320x240.jpg)](https://www.bing.com/th?id=OHR.TolkienWeek_FR-FR8060088549_UHD.jpg) |
-| 2026-07-24 | Ça flame rose | Flamboyance de flamants des Caraïbes, île Isabela, îles Galápagos, Équateur (© Tui De Roy/Nature Picture Library) | [![Ça flame rose](https://www.bing.com/th?id=OHR.GalapagosFlamingos_FR-FR0682662624_320x240.jpg)](https://www.bing.com/th?id=OHR.GalapagosFlamingos_FR-FR0682662624_UHD.jpg) |
+| 2026-01-19 | Quand la nature fait son pop art | Le lac Abraham en hiver, Alberta, Canada (© Luis F Arevalo/Getty Images) | [![Quand la nature fait son pop art](https://www.bing.com/th?id=OHR.BubblesAbraham_FR-FR1152470154_320x240.jpg)](https://www.bing.com/th?id=OHR.BubblesAbraham_FR-FR1152470154_UHD.jpg) |
+| 2026-09-23 | La saison dorée | Peupliers faux-trembles près du col de Guardsman Pass, Utah, États-Unis (© Danita Delimont/Shutterstock) | [![La saison dorée](https://www.bing.com/th?id=OHR.FallAspens_FR-FR8326000854_320x240.jpg)](https://www.bing.com/th?id=OHR.FallAspens_FR-FR8326000854_UHD.jpg) |
+| 2026-07-25 | Les arches cachées de la Galice | Plage des Cathédrales, Galice, Espagne (© Tui De Roy/Amazing Aerial Agency/Abobe Stock) | [![Les arches cachées de la Galice](https://www.bing.com/th?id=OHR.GaliciaBeach_FR-FR6503602591_320x240.jpg)](https://www.bing.com/th?id=OHR.GaliciaBeach_FR-FR6503602591_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2026.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2026-03-28 | Spirito indomito | Bufalo africano, Cratere di Ngorongoro, Tanzania (© jesuss8/500px/Getty Images) | [![Spirito indomito](https://www.bing.com/th?id=OHR.CapeBuffalo_IT-IT4967996112_320x240.jpg)](https://www.bing.com/th?id=OHR.CapeBuffalo_IT-IT4967996112_UHD.jpg) |
-| 2026-11-18 | A caccia dal tramonto all’alba | Una coppia di barbagianni (© Zahoor Salmi/Getty Images) | [![A caccia dal tramonto all’alba](https://www.bing.com/th?id=OHR.BarnOwlsUnite_IT-IT5941580476_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlsUnite_IT-IT5941580476_UHD.jpg) |
-| 2026-11-04 | In kayak tra i colori d’autunno | Una persona che rema tra colorati cipressi calvi, Xuancheng, Anhui, Cina (© Jackal Pan/Getty Images) | [![In kayak tra i colori d’autunno](https://www.bing.com/th?id=OHR.AutumnChina_IT-IT6649354105_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnChina_IT-IT6649354105_UHD.jpg) |
+| 2026-03-29 | Faro e pace | Faro di Peggy's Point, costa atlantica, Nuova Scozia, Canada (© Prashanth Bala/Shutterstock) | [![Faro e pace](https://www.bing.com/th?id=OHR.PeggysLighthouse_IT-IT5137466865_320x240.jpg)](https://www.bing.com/th?id=OHR.PeggysLighthouse_IT-IT5137466865_UHD.jpg) |
+| 2026-11-19 | Dove le idee prendono forma | "Body of Knowledge", scultura di Jaume Plensa, Università Goethe, Francoforte, Germania (© Todamo/Shutterstock) | [![Dove le idee prendono forma](https://www.bing.com/th?id=OHR.KnowledgeSculpture_IT-IT1368212298_320x240.jpg)](https://www.bing.com/th?id=OHR.KnowledgeSculpture_IT-IT1368212298_UHD.jpg) |
+| 2026-11-05 | Un passo alla volta | Una scaletta appoggiata ad un muro di pietra, Black Crag, Lake District, Inghilterra (© Alex Treadway/Getty Images) | [![Un passo alla volta](https://www.bing.com/th?id=OHR.StileCrossing_IT-IT7249235484_320x240.jpg)](https://www.bing.com/th?id=OHR.StileCrossing_IT-IT7249235484_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2026.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2026-08-23 | 今日は処暑 | 夏の森を潤す清流, 静岡県 (© Keiji Komatsu/AFLO/Getty Images) | [![今日は処暑](https://www.bing.com/th?id=OHR.ShizuokaSummer2026_JA-JP8848642076_320x240.jpg)](https://www.bing.com/th?id=OHR.ShizuokaSummer2026_JA-JP8848642076_UHD.jpg) |
-| 2026-11-09 | 芸術がリズムを刻む街 | セビリアの歴史地区トリアナ、スペイン (© Andrzej Rostek/Getty Images) | [![芸術がリズムを刻む街](https://www.bing.com/th?id=OHR.TrianaSpain_JA-JP2076026093_320x240.jpg)](https://www.bing.com/th?id=OHR.TrianaSpain_JA-JP2076026093_UHD.jpg) |
-| 2026-11-19 | アイデアが形になる場所 | ジャウメ・プレンサの彫刻「ボディ・オブ・ノレッジ」、ゲーテ大学、フランクフルト、ドイツ (© Todamo/Shutterstock) | [![アイデアが形になる場所](https://www.bing.com/th?id=OHR.KnowledgeSculpture_JA-JP6514822082_320x240.jpg)](https://www.bing.com/th?id=OHR.KnowledgeSculpture_JA-JP6514822082_UHD.jpg) |
+| 2026-08-24 | イースト川を彩る歴史の架け橋 | ブルックリン橋, 米国 ニューヨーク州 (© shayes17/Getty Images) | [![イースト川を彩る歴史の架け橋](https://www.bing.com/th?id=OHR.BKBridge_JA-JP9540004516_320x240.jpg)](https://www.bing.com/th?id=OHR.BKBridge_JA-JP9540004516_UHD.jpg) |
+| 2026-11-10 | 楽園でひと休み | ローズ島の空撮、バハマ (© Abstract Aerial Art/Getty Images) | [![楽園でひと休み](https://www.bing.com/th?id=OHR.RoseIsland_JA-JP3257968381_320x240.jpg)](https://www.bing.com/th?id=OHR.RoseIsland_JA-JP3257968381_UHD.jpg) |
+| 2026-11-20 | フィヨルドを訪れる冬の使者 | 潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー (© Espen Bergersen/Minden Pictures) | [![フィヨルドを訪れる冬の使者](https://www.bing.com/th?id=OHR.Megaptera_JA-JP4163269980_320x240.jpg)](https://www.bing.com/th?id=OHR.Megaptera_JA-JP4163269980_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2026.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2026-08-17 | 珊瑚礁上的黄金地段 | 海葵中的三条眼斑双锯鱼，卡比劳岛，薄荷省，菲律宾 (© Franco Banfi/Nature Picture Library) | [![珊瑚礁上的黄金地段](https://www.bing.com/th?id=OHR.CabilaoClowns_ZH-CN0147033898_320x240.jpg)](https://www.bing.com/th?id=OHR.CabilaoClowns_ZH-CN0147033898_UHD.jpg) |
-| 2026-08-27 | 湖水、野生动物与奇景 | 日出时的小红鹳群，马加迪湖，肯尼亚 (© Denis-Huot/Nature Picture Library) | [![湖水、野生动物与奇景](https://www.bing.com/th?id=OHR.LakeMagadi_ZH-CN0601527009_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeMagadi_ZH-CN0601527009_UHD.jpg) |
-| 2026-09-16 | 北极的新晋探索者 | 斯瓦尔巴群岛玩耍的北极熊幼崽，挪威 (© Danny Green/Nature Picture Library) | [![北极的新晋探索者](https://www.bing.com/th?id=OHR.IcyCubs_ZH-CN5287408951_320x240.jpg)](https://www.bing.com/th?id=OHR.IcyCubs_ZH-CN5287408951_UHD.jpg) |
+| 2026-08-18 | 星形城市的几何之美 | 弗留利要塞城市帕尔马诺瓦航拍图，意大利 (© Riccardo Saponi/Getty Images) | [![星形城市的几何之美](https://www.bing.com/th?id=OHR.Palmanova_ZH-CN0378401592_320x240.jpg)](https://www.bing.com/th?id=OHR.Palmanova_ZH-CN0378401592_UHD.jpg) |
+| 2026-08-28 | 潮汐塑造的传奇 | 涨潮时的圣米歇尔山，芒什省，诺曼底，法国 (© Clement LEONARD/Getty Images) | [![潮汐塑造的传奇](https://www.bing.com/th?id=OHR.MichelSunset_ZH-CN0822968543_320x240.jpg)](https://www.bing.com/th?id=OHR.MichelSunset_ZH-CN0822968543_UHD.jpg) |
+| 2026-09-17 | 为丰收举杯 | 桑特奈葡萄酒产区葡萄园中的索林风车，伯恩丘，勃艮第，法国 (© Marco Bottigelli/Getty Images) | [![为丰收举杯](https://www.bing.com/th?id=OHR.Santenay_ZH-CN5676942384_320x240.jpg)](https://www.bing.com/th?id=OHR.Santenay_ZH-CN5676942384_UHD.jpg) |
 
