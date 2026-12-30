@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新: 2026-12-29 05:57:08 UTC
+> 最后更新: 2026-12-30 04:57:29 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-30 | 云端堡垒 | 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) | [![云端堡垒](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) |
 | 2026-12-29 | 初尝巧克力山 | 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) | [![初尝巧克力山](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg) |
 | 2026-12-28 | 砂岩上的雕刻 | 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) | [![砂岩上的雕刻](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) |
 | 2026-12-27 | 冰山诞生的地方 | 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images) | [![冰山诞生的地方](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg) |
