@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour: 2026-12-30 04:55:43 UTC
+> Dernière mise à jour: 2026-12-31 04:59:53 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | Au revoir 2026, bon réveillon ! | Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images) | [![Au revoir 2026, bon réveillon !](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_320x240.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg) |
 | 2026-12-30 | Château dans les airs | Rocca Calascio, les Abruzzes, Italie (© Robert Harding/Adobe Stock) | [![Château dans les airs](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg) |
 | 2026-12-29 | Un nom savoureux | Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![Un nom savoureux](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg) |
 | 2026-12-28 | Sculpté dans le grès | Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock) | [![Sculpté dans le grès](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg) |
