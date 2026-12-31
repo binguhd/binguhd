@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新: 2026-12-30 04:56:52 UTC
+> 最終更新: 2026-12-31 05:00:58 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | 2026年、ありがとう！ | 大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images) | [![2026年、ありがとう！](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_320x240.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_UHD.jpg) |
 | 2026-12-30 | 天空にそびえる城塞 | ロッカ・カラーショ城、アブルッツォ州、イタリア (© Robert Harding/Adobe Stock) | [![天空にそびえる城塞](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg) |
 | 2026-12-29 | 緑に包まれたチョコレートヒルズ | チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images) | [![緑に包まれたチョコレートヒルズ](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg) |
 | 2026-12-28 | 砂岩に刻まれた芸術 | サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock) | [![砂岩に刻まれた芸術](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg) |
