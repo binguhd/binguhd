@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert: 2026-12-30 04:52:45 UTC
+> Zuletzt aktualisiert: 2026-12-31 04:57:06 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | Lebe wohl 2026! | Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images) | [![Lebe wohl 2026!](https://www.bing.com/th?id=OHR.LondonNYE_DE-DE7304061780_320x240.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_DE-DE7304061780_UHD.jpg) |
 | 2026-12-30 | Eine Festung im Himmel | Burg Rocca Calascio, Abruzzen, Italien (© Robert Harding/Adobe Stock) | [![Eine Festung im Himmel](https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_UHD.jpg) |
 | 2026-12-29 | Hügel aus Schokolade | Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images) | [![Hügel aus Schokolade](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg) |
 | 2026-12-28 | In Sandstein geschnitzt | Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock) | [![In Sandstein geschnitzt](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg) |
