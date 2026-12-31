@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento: 2026-12-30 04:56:18 UTC
+> Ultimo aggiornamento: 2026-12-31 05:00:24 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | Arrivederci 2026! | Fuochi d’artificio a Capodanno, Torino (© MartiBstock/ShutterStock) | [![Arrivederci 2026!](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_320x240.jpg)](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg) |
 | 2026-12-30 | Una fortezza nel cielo | Castello di Rocca Calascio, Abruzzo, Italia (© Robert Harding/Adobe Stock) | [![Una fortezza nel cielo](https://www.bing.com/th?id=OHR.CastleCalascio_IT-IT3995748763_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_IT-IT3995748763_UHD.jpg) |
 | 2026-12-29 | Colline tutte da gustare | Colline di Cioccolato, isola di Bohol, Filippine (© Maciej Rutkowski/Getty Images) | [![Colline tutte da gustare](https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_UHD.jpg) |
 | 2026-12-28 | Scolpito nella storia | Tempio di Sas Bahu, Forte di Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Scolpito nella storia](https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_UHD.jpg) |
