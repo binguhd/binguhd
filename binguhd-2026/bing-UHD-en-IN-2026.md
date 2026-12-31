@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated: 2026-12-30 04:54:18 UTC
+> Last updated: 2026-12-31 04:58:49 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | Goodbye 2026! | Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images) | [![Goodbye 2026!](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_320x240.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg) |
 | 2026-12-30 | A fortress in the sky | Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock) | [![A fortress in the sky](https://www.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_UHD.jpg) |
 | 2026-12-29 | A taste of the Chocolate Hills | Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![A taste of the Chocolate Hills](https://www.bing.com/th?id=OHR.BoholHills_EN-IN1450519575_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_EN-IN1450519575_UHD.jpg) |
 | 2026-12-28 | Carved in sandstone | Sas Bahu Temple, Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock) | [![Carved in sandstone](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-IN4887273314_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-IN4887273314_UHD.jpg) |
