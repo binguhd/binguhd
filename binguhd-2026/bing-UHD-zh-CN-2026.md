@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新: 2026-12-30 04:57:29 UTC
+> 最后更新: 2026-12-31 05:01:32 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | 再见，2026！ | 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images) | [![再见，2026！](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_320x240.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg) |
 | 2026-12-30 | 云端堡垒 | 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) | [![云端堡垒](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_320x240.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) |
 | 2026-12-29 | 初尝巧克力山 | 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) | [![初尝巧克力山](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_320x240.jpg)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg) |
 | 2026-12-28 | 砂岩上的雕刻 | 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) | [![砂岩上的雕刻](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_320x240.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) |
