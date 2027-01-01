@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-US - 2025
 
-> Last updated：2027-01-01 08:34:21 UTC
+> Last updated：2027-01-01 16:47:27 UTC
 
 [de-DE](README-de-DE-2025.md) | [en-CA](README-en-CA-2025.md) | [en-GB](README-en-GB-2025.md) | [en-IN](README-en-IN-2025.md) | [en-US](README-en-US-2025.md) | [fr-FR](README-fr-FR-2025.md) | [it-IT](README-it-IT-2025.md) | [ja-JP](README-ja-JP-2025.md) | [zh-CN](README-zh-CN-2025.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2025-06-11 | Grazile und stolze Tänzer | Rosaflamingos, Lüderitz, Namibia (© Karine Aigner/TANDEM Stills + Motion) | [![Grazile und stolze Tänzer](https://www.bing.com/th?id=OHR.FlamingosNamibia_DE-DE9012146004_320x240.jpg)](https://www.bing.com/th?id=OHR.FlamingosNamibia_DE-DE9012146004_UHD.jpg) |
-| 2025-03-13 | Ein Meer aus Farben | Holi Fest in Jaipur, Indien (© powerofforever/Getty Images) | [![Ein Meer aus Farben](https://www.bing.com/th?id=OHR.HoliColors_DE-DE3912998647_320x240.jpg)](https://www.bing.com/th?id=OHR.HoliColors_DE-DE3912998647_UHD.jpg) |
-| 2025-09-14 | Zeugen der Vergangenheit | Orangerie Gera, Thüringen (© luchschenF/Shutterstock) | [![Zeugen der Vergangenheit](https://www.bing.com/th?id=OHR.GeraOrangerie_DE-DE0955611584_320x240.jpg)](https://www.bing.com/th?id=OHR.GeraOrangerie_DE-DE0955611584_UHD.jpg) |
+| 2025-12-19 | Hohe Berge, tiefe Geschichte | Verschneite Landschaft in Bormio, Lombardei, Italien (© Roberto Moiola/Getty Images) | [![Hohe Berge, tiefe Geschichte](https://www.bing.com/th?id=OHR.BormioItaly_DE-DE0438792611_320x240.jpg)](https://www.bing.com/th?id=OHR.BormioItaly_DE-DE0438792611_UHD.jpg) |
+| 2025-02-01 | Schnee und Stein | Festung Königstein, Sächsische Schweiz, Deutschland (© Bildagentur-online/Exss/Alamy) | [![Schnee und Stein](https://www.bing.com/th?id=OHR.FestungKonigsteinElbsandsteingebirge_DE-DE4868440436_320x240.jpg)](https://www.bing.com/th?id=OHR.FestungKonigsteinElbsandsteingebirge_DE-DE4868440436_UHD.jpg) |
+| 2025-10-08 | Tarnung in Bewegung | Großer Blauer Krake, Maui, Hawaii, USA (© Dave Fleetham/plainpicture) | [![Tarnung in Bewegung](https://www.bing.com/th?id=OHR.OctopusCyanea_DE-DE3244013803_320x240.jpg)](https://www.bing.com/th?id=OHR.OctopusCyanea_DE-DE3244013803_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-07-25 | Birds of a feather stick together | Family of ashy woodswallows perched on a branch (© Captain Skyhigh/Getty Images) | [![Birds of a feather stick together](https://www.bing.com/th?id=OHR.AshyWoodswallow_EN-CA5890367905_320x240.jpg)](https://www.bing.com/th?id=OHR.AshyWoodswallow_EN-CA5890367905_UHD.jpg) |
-| 2025-08-07 | Madagascar native | Ring-tailed lemur infant playing with its own tail, Madagascar (© Andy Rouse/Nature Picture Library) | [![Madagascar native](https://www.bing.com/th?id=OHR.BabyLemur_EN-CA5435344938_320x240.jpg)](https://www.bing.com/th?id=OHR.BabyLemur_EN-CA5435344938_UHD.jpg) |
-| 2025-12-06 | The city that mapped the stars | Maya site of Copán, Honduras (© diegograndi/Getty Images) | [![The city that mapped the stars](https://www.bing.com/th?id=OHR.CopanRuins_EN-CA2961889740_320x240.jpg)](https://www.bing.com/th?id=OHR.CopanRuins_EN-CA2961889740_UHD.jpg) |
+| 2025-05-10 | It's tulip season | Canadian Tulip Festival in Ottawa (© Danielle Donders/Getty Images) | [![It's tulip season](https://www.bing.com/th?id=OHR.Tulip25Fest_EN-CA8965169062_320x240.jpg)](https://www.bing.com/th?id=OHR.Tulip25Fest_EN-CA8965169062_UHD.jpg) |
+| 2025-08-17 | Bee the change | Colourful beehives, Italy (© Roberto Caucino/Shutterstock) | [![Bee the change](https://www.bing.com/th?id=OHR.ColorfulBeehives_EN-CA7943336590_320x240.jpg)](https://www.bing.com/th?id=OHR.ColorfulBeehives_EN-CA7943336590_UHD.jpg) |
+| 2025-02-12 | The watchful eyes of history | Yungang Grottoes, Datong, Shanxi province, China (© Eric Yang/Getty Images) | [![The watchful eyes of history](https://www.bing.com/th?id=OHR.YungangGrottoes_EN-CA9325528271_320x240.jpg)](https://www.bing.com/th?id=OHR.YungangGrottoes_EN-CA9325528271_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-09-13 | Ending on a high note | Royal Albert Hall, South Kensington, London (© Gonzalo Azumendi/Stone/Getty Images) | [![Ending on a high note](https://www.bing.com/th?id=OHR.PromsNight2025_EN-GB2154998430_320x240.jpg)](https://www.bing.com/th?id=OHR.PromsNight2025_EN-GB2154998430_UHD.jpg) |
-| 2025-11-26 | Love, luck and loose change | The Trevi Fountain in Rome, Italy (© Nico De Pasquale Photography/Getty Images) | [![Love, luck and loose change](https://www.bing.com/th?id=OHR.TreviFountain_EN-GB4495201299_320x240.jpg)](https://www.bing.com/th?id=OHR.TreviFountain_EN-GB4495201299_UHD.jpg) |
-| 2025-09-05 | A pier-fect evening | Pacific Park, Santa Monica State Beach, California, United States (© EXTREME-PHOTOGRAPHER/Getty Images) | [![A pier-fect evening](https://www.bing.com/th?id=OHR.SunsetPier_EN-GB2472786230_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetPier_EN-GB2472786230_UHD.jpg) |
+| 2025-06-13 | The ocean's hidden heartbeat | Vila Franca Islet, São Miguel Island, Azores, Portugal (© ARoxo/Getty Images) | [![The ocean's hidden heartbeat](https://www.bing.com/th?id=OHR.SanMiguelAzores_EN-GB5976110890_320x240.jpg)](https://www.bing.com/th?id=OHR.SanMiguelAzores_EN-GB5976110890_UHD.jpg) |
+| 2025-05-21 | Par-tea time | Tea garden at Yangjiatang Village, Songyang County, China (© feng xu/Getty Images) | [![Par-tea time](https://www.bing.com/th?id=OHR.SongyangTeaGarden_EN-GB1249285284_320x240.jpg)](https://www.bing.com/th?id=OHR.SongyangTeaGarden_EN-GB1249285284_UHD.jpg) |
+| 2025-09-23 | Beak-side story | Keel-billed toucan in Costa Rica (© Juan Carlos Vindas/Getty Images) | [![Beak-side story](https://www.bing.com/th?id=OHR.ToucanForest_EN-GB8333466039_320x240.jpg)](https://www.bing.com/th?id=OHR.ToucanForest_EN-GB8333466039_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-05-26 | Down we go! | Agrasen Ki Baoli, Connaught Place, New Delhi (© Neha Gupta/Getty Images) | [![Down we go!](https://www.bing.com/th?id=OHR.AgrasenKiBaoli_EN-IN6234444944_320x240.jpg)](https://www.bing.com/th?id=OHR.AgrasenKiBaoli_EN-IN6234444944_UHD.jpg) |
-| 2025-01-01 | Have an ice New Year's Day | Polar bears at play in the Arctic (© Ondrej Prosicky/Shutterstock) | [![Have an ice New Year's Day](https://www.bing.com/th?id=OHR.PolarBearSwim_EN-IN5843834952_320x240.jpg)](https://www.bing.com/th?id=OHR.PolarBearSwim_EN-IN5843834952_UHD.jpg) |
-| 2025-03-05 | A jungle adventure | Aerial view of Khao Sok National Park, Surat Thani, Thailand (© Peetatham Kongkapech/Getty Images) | [![A jungle adventure](https://www.bing.com/th?id=OHR.SuratThani_EN-IN8229875017_320x240.jpg)](https://www.bing.com/th?id=OHR.SuratThani_EN-IN8229875017_UHD.jpg) |
+| 2025-07-22 | Epic sunsets and ancient secrets | Sunset over Badlands National Park, South Dakota, United States (© Petr Bednarik/Danita Delimont/Alamy Stock Photo) | [![Epic sunsets and ancient secrets](https://www.bing.com/th?id=OHR.BadlandsSunset_EN-IN8164722915_320x240.jpg)](https://www.bing.com/th?id=OHR.BadlandsSunset_EN-IN8164722915_UHD.jpg) |
+| 2025-09-10 | 'Hay' there! | Hay bales, North Yorkshire, England (© Nick Brundle Photography/Getty Images) | [!['Hay' there!](https://www.bing.com/th?id=OHR.YorkshireHay_EN-IN0275886002_320x240.jpg)](https://www.bing.com/th?id=OHR.YorkshireHay_EN-IN0275886002_UHD.jpg) |
+| 2025-06-16 | Ancient swimmers, modern struggles | Sea turtle, Fernando de Noronha, Brazil (© João Vianna/Getty Images) | [![Ancient swimmers, modern struggles](https://www.bing.com/th?id=OHR.SeaTurtleBrazil_EN-IN8664549604_320x240.jpg)](https://www.bing.com/th?id=OHR.SeaTurtleBrazil_EN-IN8664549604_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2025.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2025-05-17 | Celebrate saving species | Great green macaw, Mexico (© Ondrej Prosicky/Shutterstock) | [![Celebrate saving species](https://www.bing.com/th?id=OHR.GreenMacaw_EN-US1646325635_320x240.jpg)](https://www.bing.com/th?id=OHR.GreenMacaw_EN-US1646325635_UHD.jpg) |
-| 2025-07-01 | Rock-solid defense | Wolfe Creek Crater, Australia (© Abstract Aerial Art/Getty Images) | [![Rock-solid defense](https://www.bing.com/th?id=OHR.WolfeCrater_EN-US2390330059_320x240.jpg)](https://www.bing.com/th?id=OHR.WolfeCrater_EN-US2390330059_UHD.jpg) |
-| 2025-07-19 | Gulf Islands glow | Beach at sunrise, Gulf Islands National Seashore, Florida (© Tim Fitzharris/Minden Pictures) | [![Gulf Islands glow](https://www.bing.com/th?id=OHR.FloridaSeashore_EN-US9038929616_320x240.jpg)](https://www.bing.com/th?id=OHR.FloridaSeashore_EN-US9038929616_UHD.jpg) |
+| 2025-10-12 | Nest stop, Mexico! | Wood duck hen (© ps50ace/iStock/Getty Images) | [![Nest stop, Mexico!](https://www.bing.com/th?id=OHR.WoodDuckHen_EN-US0382439406_320x240.jpg)](https://www.bing.com/th?id=OHR.WoodDuckHen_EN-US0382439406_UHD.jpg) |
+| 2025-11-15 | A slow reminder for a fast world | Mother manatee and calf, Crystal River, Florida (© Gregory Sweeney/Getty Images) | [![A slow reminder for a fast world](https://www.bing.com/th?id=OHR.ManateeBaby_EN-US5594953777_320x240.jpg)](https://www.bing.com/th?id=OHR.ManateeBaby_EN-US5594953777_UHD.jpg) |
+| 2025-06-23 | Jungle all the way | Amazon rainforest, Ecuador (© Mark Fox/Getty Images) | [![Jungle all the way](https://www.bing.com/th?id=OHR.AmazonEcuador_EN-US2195278379_320x240.jpg)](https://www.bing.com/th?id=OHR.AmazonEcuador_EN-US2195278379_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2025.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2025-03-03 | Envol vers la vie sauvage | Calaos à bec jaune du sud dans le parc national Kruger, Afrique du Sud (© Richard Du Toit/Minden Pictures) | [![Envol vers la vie sauvage](https://www.bing.com/th?id=OHR.HornbillPair_FR-FR3828518426_320x240.jpg)](https://www.bing.com/th?id=OHR.HornbillPair_FR-FR3828518426_UHD.jpg) |
-| 2025-11-08 | L’Oregon sauvage | Pitons rocheux de la plage de Bandon, Oregon, États-Unis (© Grant Ordelheide/TANDEM Stills + Motion) | [![L’Oregon sauvage](https://www.bing.com/th?id=OHR.BandonBeach_FR-FR5359077798_320x240.jpg)](https://www.bing.com/th?id=OHR.BandonBeach_FR-FR5359077798_UHD.jpg) |
-| 2025-11-11 | Un symbole plus que jamais d’actualité | Tombe du soldat inconnu sous l’Arc de Triomphe à Paris lors des commémorations du 11 novembre (© Ludovic Marin/Getty Images) | [![Un symbole plus que jamais d’actualité](https://www.bing.com/th?id=OHR.Armistice_FR-FR5922039911_320x240.jpg)](https://www.bing.com/th?id=OHR.Armistice_FR-FR5922039911_UHD.jpg) |
+| 2025-08-19 | Voyage au cœur des âges | Couches de flysch à Zumaia, Pays basque, Espagne (© Eloi_Omella/Getty Images) | [![Voyage au cœur des âges](https://www.bing.com/th?id=OHR.GipuzcoaSummer_FR-FR5838334376_320x240.jpg)](https://www.bing.com/th?id=OHR.GipuzcoaSummer_FR-FR5838334376_UHD.jpg) |
+| 2025-05-11 | Parc national Torres del Paine, Patagonie, Chili | Parc national Torres del Paine, Patagonie, Chili (© Marco Bottigelli/Getty Images) | [![Parc national Torres del Paine, Patagonie, Chili](https://www.bing.com/th?id=OHR.TorresChile_FR-FR7071695988_320x240.jpg)](https://www.bing.com/th?id=OHR.TorresChile_FR-FR7071695988_UHD.jpg) |
+| 2025-08-06 | Naître, jouer, survivre | Un jeune Lemur catta qui joue avec sa queue, Madagascar (© Andy Rouse/Nature Picture Library) | [![Naître, jouer, survivre](https://www.bing.com/th?id=OHR.BabyLemur_FR-FR2344999545_320x240.jpg)](https://www.bing.com/th?id=OHR.BabyLemur_FR-FR2344999545_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2025.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2025-12-21 | Nasce un nuovo Sole | Luce dell'alba tra gli alberi gelati, Svezia (© Schon/Getty Images) | [![Nasce un nuovo Sole](https://www.bing.com/th?id=OHR.SwedenSolstice_IT-IT0210098439_320x240.jpg)](https://www.bing.com/th?id=OHR.SwedenSolstice_IT-IT0210098439_UHD.jpg) |
-| 2025-09-13 | Respiro Pacifico | Chimney Rock, Point Reyes National Seashore, California, USA (© Enrique Aguirre Aves/Getty Images) | [![Respiro Pacifico](https://www.bing.com/th?id=OHR.PointReyesSeashore_IT-IT5474043109_320x240.jpg)](https://www.bing.com/th?id=OHR.PointReyesSeashore_IT-IT5474043109_UHD.jpg) |
-| 2025-11-02 | Bambù e Haiku | Foglie di acero colorate e foresta di bambù ad Arashiyama, Kyoto, Giappone (© DoctorEgg/Getty Images) | [![Bambù e Haiku](https://www.bing.com/th?id=OHR.KyotoMaple_IT-IT4372784609_320x240.jpg)](https://www.bing.com/th?id=OHR.KyotoMaple_IT-IT4372784609_UHD.jpg) |
+| 2025-09-04 | Giganti dal cuore selvaggio | Orsi grizzly, Parco Nazionale e Riserva di Katmai, Alaska, USA (© Cavan Images/Adobe Stock) | [![Giganti dal cuore selvaggio](https://www.bing.com/th?id=OHR.WrestlingBears_IT-IT9855887848_320x240.jpg)](https://www.bing.com/th?id=OHR.WrestlingBears_IT-IT9855887848_UHD.jpg) |
+| 2025-12-09 | Re Andino? | Guanaco, Punta Norte, Penisola di Valdés, Argentina (© Sylvain Cordier/naturepl.com) | [![Re Andino?](https://www.bing.com/th?id=OHR.LlamaDay_IT-IT0450906187_320x240.jpg)](https://www.bing.com/th?id=OHR.LlamaDay_IT-IT0450906187_UHD.jpg) |
+| 2025-07-13 | Tracce vulcaniche | Colonne di basalto nell'insenatura di Kálfshamarsvík, penisola di Skagi, Islanda (© Arterra Picture Library/Alamy Stock Photo) | [![Tracce vulcaniche](https://www.bing.com/th?id=OHR.BasaltColumns_IT-IT0459542026_320x240.jpg)](https://www.bing.com/th?id=OHR.BasaltColumns_IT-IT0459542026_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2025.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2025-10-12 | 湖に映る紅葉の風景 | サラナック・レイク村, 米国 ニューヨーク州 (© DenisTangneyJr/Getty Images) | [![湖に映る紅葉の風景](https://www.bing.com/th?id=OHR.SaranacLake_JA-JP8002477019_320x240.jpg)](https://www.bing.com/th?id=OHR.SaranacLake_JA-JP8002477019_UHD.jpg) |
-| 2025-10-19 | たわわに実るリンゴ | 収穫時期を迎えたリンゴ, 米国 ミネソタ州 (© Tammi Mild/Getty Images) | [![たわわに実るリンゴ](https://www.bing.com/th?id=OHR.AppleHarvest_JA-JP0862857490_320x240.jpg)](https://www.bing.com/th?id=OHR.AppleHarvest_JA-JP0862857490_UHD.jpg) |
-| 2025-06-02 | 今日は横浜開港記念日 | みなとみらい 21 地区, 神奈川県 横浜市 (© Shingo Tamura/Getty Images) | [![今日は横浜開港記念日](https://www.bing.com/th?id=OHR.YokohamaPort2025_JA-JP6222425156_320x240.jpg)](https://www.bing.com/th?id=OHR.YokohamaPort2025_JA-JP6222425156_UHD.jpg) |
+| 2025-09-12 | 今日は宇宙の日 | 種子島宇宙センター, 鹿児島県 (© norinori303/Adobe Stock) | [![今日は宇宙の日](https://www.bing.com/th?id=OHR.SpaceDay2025_JA-JP8112086826_320x240.jpg)](https://www.bing.com/th?id=OHR.SpaceDay2025_JA-JP8112086826_UHD.jpg) |
+| 2025-05-11 | 今日は母の日 | ヒョウの母子, ボツワナ (© Suzi Eszterhas/Minden Pictures) | [![今日は母の日](https://www.bing.com/th?id=OHR.LeopardMother_JA-JP1562347472_320x240.jpg)](https://www.bing.com/th?id=OHR.LeopardMother_JA-JP1562347472_UHD.jpg) |
+| 2025-01-11 | 巨大な穀物倉庫 | 古都メクネス, モロッコ (© Calin Stan/Shutterstock) | [![巨大な穀物倉庫](https://www.bing.com/th?id=OHR.MeknesMorocco_JA-JP3587132795_320x240.jpg)](https://www.bing.com/th?id=OHR.MeknesMorocco_JA-JP3587132795_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2025.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2025-02-01 | 雪与石 | 国王岩堡垒 , 瑞士撒克逊, 德国 (© Bildagentur-online/Exss/Alamy) | [![雪与石](https://www.bing.com/th?id=OHR.FestungKonigsteinElbsandsteingebirge_ZH-CN2192655745_320x240.jpg)](https://www.bing.com/th?id=OHR.FestungKonigsteinElbsandsteingebirge_ZH-CN2192655745_UHD.jpg) |
-| 2025-06-29 | 哪里让历史变得“辛辣” | Pulau Ay蓝色泻湖, 班达群岛, 印度尼西亚 (© fabio lamanna/Alamy Stock Photo) | [![哪里让历史变得“辛辣”](https://www.bing.com/th?id=OHR.BandaIsland_ZH-CN1145779264_320x240.jpg)](https://www.bing.com/th?id=OHR.BandaIsland_ZH-CN1145779264_UHD.jpg) |
-| 2025-04-01 | 蹦跳迎接国家青蛙月 | 树蛙, 哥斯达黎加 (© Ondrej Prosicky/Shutterstock) | [![蹦跳迎接国家青蛙月](https://www.bing.com/th?id=OHR.TicanFrog_ZH-CN8949758487_320x240.jpg)](https://www.bing.com/th?id=OHR.TicanFrog_ZH-CN8949758487_UHD.jpg) |
+| 2025-09-26 | 速度与毛茸茸 | 最小花栗鼠, 库特奈国家公园, 蒙大拿州, 美国 (© Donald M. Jones/Minden Pictures) | [![速度与毛茸茸](https://www.bing.com/th?id=OHR.AutumnChipmunk_ZH-CN6224482683_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnChipmunk_ZH-CN6224482683_UHD.jpg) |
+| 2025-09-02 | 死谷的幽灵 | 骆驼刺树, 死亡谷, 纳米布-诺克卢福国家公园, 纳米比亚 (© Inge Johnsson/Alamy Stock Photo) | [![死谷的幽灵](https://www.bing.com/th?id=OHR.DeadvleiTrees_ZH-CN0967414858_320x240.jpg)](https://www.bing.com/th?id=OHR.DeadvleiTrees_ZH-CN0967414858_UHD.jpg) |
+| 2025-12-20 | 闪烁的纸星星 | 圣诞星形灯笼，德国 (© artas/Getty Images) | [![闪烁的纸星星](https://www.bing.com/th?id=OHR.StarLanterns_ZH-CN5598071900_320x240.jpg)](https://www.bing.com/th?id=OHR.StarLanterns_ZH-CN5598071900_UHD.jpg) |
 

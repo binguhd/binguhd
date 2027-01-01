@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2023
 
-> Last updated：2027-01-01 08:34:21 UTC
+> Last updated：2027-01-01 16:47:27 UTC
 
 [de-DE](README-de-DE-2023.md) | [en-CA](README-en-CA-2023.md) | [en-GB](README-en-GB-2023.md) | [en-IN](README-en-IN-2023.md) | [en-US](README-en-US-2023.md) | [fr-FR](README-fr-FR-2023.md) | [it-IT](README-it-IT-2023.md) | [ja-JP](README-ja-JP-2023.md) | [zh-CN](README-zh-CN-2023.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2023-08-22 | Eine Standing-Ovation für die römische Architektur | Amphitheater von El Djem, Tunesien (© Westend61/Getty Images) | [![Eine Standing-Ovation für die römische Architektur](https://www.bing.com/th?id=OHR.TunisiaAmphitheatre_DE-DE3554422435_320x240.jpg)](https://www.bing.com/th?id=OHR.TunisiaAmphitheatre_DE-DE3554422435_UHD.jpg) |
-| 2023-10-13 | Das Leben am Rande | Vieste auf der Halbinsel Gargano, Apulien, Italien (© Pilat666/Getty Images) | [![Das Leben am Rande](https://www.bing.com/th?id=OHR.ViesteItaly_DE-DE3430719040_320x240.jpg)](https://www.bing.com/th?id=OHR.ViesteItaly_DE-DE3430719040_UHD.jpg) |
-| 2023-03-21 | Welche ist Ihre Lieblingsfarbe? | Bunte Pastellkreide (© Stephen Shepherd/plainpicture) | [![Welche ist Ihre Lieblingsfarbe?](https://www.bing.com/th?id=OHR.ColourDay_DE-DE4014967633_320x240.jpg)](https://www.bing.com/th?id=OHR.ColourDay_DE-DE4014967633_UHD.jpg) |
+| 2023-08-17 | Majestätischer Vogel | Doppelhornvogel, Nationalpark Khao Yai, Thailand (© kajornyot wildlife photography/Shutterstock) | [![Majestätischer Vogel](https://www.bing.com/th?id=OHR.BucerosBicornis_DE-DE7282207548_320x240.jpg)](https://www.bing.com/th?id=OHR.BucerosBicornis_DE-DE7282207548_UHD.jpg) |
+| 2023-08-16 | Auf dem Weg zu Hemingways Haus | Der Overseas Highway, Florida, USA (© Evgeny Vasenev/Cavan Images) | [![Auf dem Weg zu Hemingways Haus](https://www.bing.com/th?id=OHR.KeyWestBridge_DE-DE0913922445_320x240.jpg)](https://www.bing.com/th?id=OHR.KeyWestBridge_DE-DE0913922445_UHD.jpg) |
+| 2023-08-12 | Schützen wir die sanften Riesen | Elefantenfamilie im Amboseli-Nationalpark, Kenia (© Ibrahim Suha Derbent/Getty Images) | [![Schützen wir die sanften Riesen](https://www.bing.com/th?id=OHR.ThreeElephants_DE-DE4887796804_320x240.jpg)](https://www.bing.com/th?id=OHR.ThreeElephants_DE-DE4887796804_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-10-15 | And it burns, burns, burns | 'Ring of fire' annular solar eclipse, Doha, Qatar (© Sorin Furcoi/Getty Images) | [![And it burns, burns, burns](https://www.bing.com/th?id=OHR.RingEclipse_EN-CA9562501556_320x240.jpg)](https://www.bing.com/th?id=OHR.RingEclipse_EN-CA9562501556_UHD.jpg) |
-| 2023-03-20 | Straight out of a fairytale | Aurora Borealis at Two Jack Lake, Alberta, Canada (© Jesús M. García/Getty Images) | [![Straight out of a fairytale](https://www.bing.com/th?id=OHR.MilkyWayTwoJackLake_EN-CA7760484341_320x240.jpg)](https://www.bing.com/th?id=OHR.MilkyWayTwoJackLake_EN-CA7760484341_UHD.jpg) |
-| 2023-11-23 | Big on beauty, short on people | Grand Teton National Park, Wyoming (© Westend61/Getty Images) | [![Big on beauty, short on people](https://www.bing.com/th?id=OHR.SnakeRiverTeton_EN-CA6269707771_320x240.jpg)](https://www.bing.com/th?id=OHR.SnakeRiverTeton_EN-CA6269707771_UHD.jpg) |
+| 2023-11-05 | Built for the cold | American bison, Yellowstone National Park, Wyoming (© Gary Gray/Getty Images) | [![Built for the cold](https://www.bing.com/th?id=OHR.BisonSnow_EN-CA4676004863_320x240.jpg)](https://www.bing.com/th?id=OHR.BisonSnow_EN-CA4676004863_UHD.jpg) |
+| 2023-05-15 | Happy Mother's Day! | White-tailed deer doe and newborn fawn, Montana (© Donald M. Jones/Minden Pictures) | [![Happy Mother's Day!](https://www.bing.com/th?id=OHR.OdocoileusVirginianus_EN-CA9957930230_320x240.jpg)](https://www.bing.com/th?id=OHR.OdocoileusVirginianus_EN-CA9957930230_UHD.jpg) |
+| 2023-09-19 | A rainbow's nocturnal cousin | Milky Way over Southwest Alentejo and Vicentine Coast Natural Park, Portugal (© Daniel Garrido/Getty Images) | [![A rainbow's nocturnal cousin](https://www.bing.com/th?id=OHR.MilkyWayPortugal_EN-CA8363323553_320x240.jpg)](https://www.bing.com/th?id=OHR.MilkyWayPortugal_EN-CA8363323553_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-04-07 | Two hungry baby beavers | Baby Eurasian beavers, Finland (© Danny Green/Minden Pictures) | [![Two hungry baby beavers](https://www.bing.com/th?id=OHR.KitsAspen_EN-GB5526308393_320x240.jpg)](https://www.bing.com/th?id=OHR.KitsAspen_EN-GB5526308393_UHD.jpg) |
-| 2023-04-29 | An ocean of stars above the desert | Milky Way over Joshua Tree National Park, California (© Schroptschop/Getty Images) | [![An ocean of stars above the desert](https://www.bing.com/th?id=OHR.JTNPMilkyWay_EN-GB5660603519_320x240.jpg)](https://www.bing.com/th?id=OHR.JTNPMilkyWay_EN-GB5660603519_UHD.jpg) |
-| 2023-09-03 | So high they touch the sky | Aerial view of Manhattan, New York City (© Wojtek Zagorski/Getty Images) | [![So high they touch the sky](https://www.bing.com/th?id=OHR.ManhattanAerial_EN-GB2295175560_320x240.jpg)](https://www.bing.com/th?id=OHR.ManhattanAerial_EN-GB2295175560_UHD.jpg) |
+| 2023-12-16 | Santa's playground | SantaPark in Rovaniemi, Lapland, Finland (© lukutin77/Getty Images) | [![Santa's playground](https://www.bing.com/th?id=OHR.SantaPark_EN-GB3095028483_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaPark_EN-GB3095028483_UHD.jpg) |
+| 2023-07-06 | A peck between penguins | Southern rockhopper penguins, Falkland Islands (© Tony Beck/Getty Images) | [![A peck between penguins](https://www.bing.com/th?id=OHR.KissingPenguins_EN-GB3095500691_320x240.jpg)](https://www.bing.com/th?id=OHR.KissingPenguins_EN-GB3095500691_UHD.jpg) |
+| 2023-05-21 | A bridge that holds up history | River Seine, Paris, France (© StockByM/Getty Images) | [![A bridge that holds up history](https://www.bing.com/th?id=OHR.PontdArcole_EN-GB6835023826_320x240.jpg)](https://www.bing.com/th?id=OHR.PontdArcole_EN-GB6835023826_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-09-01 | This backwater boat beckons | Boat at backwaters of Kerala, India (© Goran Bogicevic/Alamy Stock Photo) | [![This backwater boat beckons](https://www.bing.com/th?id=OHR.KeralaBackwaters_EN-IN5839367689_320x240.jpg)](https://www.bing.com/th?id=OHR.KeralaBackwaters_EN-IN5839367689_UHD.jpg) |
-| 2023-04-19 | A cuddling pair of Taiwan yuhina | Taiwan yuhina pair, Alishan National Scenic Area, Taiwan (© Staffan Widstrand/Minden Pictures) | [![A cuddling pair of Taiwan yuhina](https://www.bing.com/th?id=OHR.TaiwanYuhina_EN-IN6244299700_320x240.jpg)](https://www.bing.com/th?id=OHR.TaiwanYuhina_EN-IN6244299700_UHD.jpg) |
-| 2023-08-28 | Watch out for dragons! | Fort Lovrijenac, West Harbour, Dubrovnik, Croatia (© Benny Marty/Shutterstock) | [![Watch out for dragons!](https://www.bing.com/th?id=OHR.DubrovnikHarbor_EN-IN9410469914_320x240.jpg)](https://www.bing.com/th?id=OHR.DubrovnikHarbor_EN-IN9410469914_UHD.jpg) |
+| 2023-08-24 | What a fin-tastic view! | Shark Fin Cove, Davenport, California (© Jeff Lewis/Tandem Stills + Motion) | [![What a fin-tastic view!](https://www.bing.com/th?id=OHR.SharkFinCove_EN-IN4396943567_320x240.jpg)](https://www.bing.com/th?id=OHR.SharkFinCove_EN-IN4396943567_UHD.jpg) |
+| 2023-09-03 | So high they touch the sky | Aerial view of Manhattan, New York City (© Wojtek Zagorski/Getty Images) | [![So high they touch the sky](https://www.bing.com/th?id=OHR.ManhattanAerial_EN-IN3273018831_320x240.jpg)](https://www.bing.com/th?id=OHR.ManhattanAerial_EN-IN3273018831_UHD.jpg) |
+| 2023-09-27 | Slow and steady climbs the cliff | The Via Krupp footpath on Capri island, Italy (© Mikolaj Niemczewski/Shutterstock) | [![Slow and steady climbs the cliff](https://www.bing.com/th?id=OHR.CapriKrupp_EN-IN0312535183_320x240.jpg)](https://www.bing.com/th?id=OHR.CapriKrupp_EN-IN0312535183_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-01-02 | Napping near the North Pole | Polar bear in Svalbard, Norway (© Dennis Stogsdill/Getty Images) | [![Napping near the North Pole](https://www.bing.com/th?id=OHR.NorwayNYD_EN-US3880728634_320x240.jpg)](https://www.bing.com/th?id=OHR.NorwayNYD_EN-US3880728634_UHD.jpg) |
-| 2023-02-26 | A huddle of hoodoos | Hoodoos at Bryce Canyon National Park, Utah (© Piriya Photography/Getty Images) | [![A huddle of hoodoos](https://www.bing.com/th?id=OHR.BryceAnniv_EN-US9498074213_320x240.jpg)](https://www.bing.com/th?id=OHR.BryceAnniv_EN-US9498074213_UHD.jpg) |
-| 2023-01-11 | When ice imitates art | Hummock ice on Lake Peipus in Estonia (© Sven Zacek/Minden Pictures) | [![When ice imitates art](https://www.bing.com/th?id=OHR.HummockIce_EN-US4606231645_320x240.jpg)](https://www.bing.com/th?id=OHR.HummockIce_EN-US4606231645_UHD.jpg) |
+| 2023-04-30 | Gazing into infinity | Milky Way over Joshua Tree National Park, California (© Schroptschop/Getty Images) | [![Gazing into infinity](https://www.bing.com/th?id=OHR.JTNPMilkyWay_EN-US8982229546_320x240.jpg)](https://www.bing.com/th?id=OHR.JTNPMilkyWay_EN-US8982229546_UHD.jpg) |
+| 2023-05-22 | Spanning the Seine | Pont d’Arcole on the Seine river, Paris, France (© StockByM/Getty Images) | [![Spanning the Seine](https://www.bing.com/th?id=OHR.PontdArcole_EN-US2477179777_320x240.jpg)](https://www.bing.com/th?id=OHR.PontdArcole_EN-US2477179777_UHD.jpg) |
+| 2023-09-15 | Just two pals horsin' around | Przewalski's horses, Hustai National Park, Mongolia (© Ondrej Prosicky/Shutterstock) | [![Just two pals horsin' around](https://www.bing.com/th?id=OHR.MongoliaHorses_EN-US2400199558_320x240.jpg)](https://www.bing.com/th?id=OHR.MongoliaHorses_EN-US2400199558_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2023.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2023-07-17 | Une merveille médiévale hors du temps | Château de Cloughoughter à Lough Oughter, Irlande (© 4H4 PH/Shutterstock) | [![Une merveille médiévale hors du temps](https://www.bing.com/th?id=OHR.CavanCastle_FR-FR1987421651_320x240.jpg)](https://www.bing.com/th?id=OHR.CavanCastle_FR-FR1987421651_UHD.jpg) |
-| 2023-07-30 | La région bucolique de la Palouse | Terres agricoles dans la région de Palouse, Washington, États-Unis (© EJ-J/Getty Images) | [![La région bucolique de la Palouse](https://www.bing.com/th?id=OHR.PalouseHills_FR-FR4301002543_320x240.jpg)](https://www.bing.com/th?id=OHR.PalouseHills_FR-FR4301002543_UHD.jpg) |
-| 2023-02-16 | L’eau en feu ? | Cascade de feu au chute de Horsetail, Yosemite, Califonie, USA (© Jeff Lewis/Tandem Stills + Motion) | [![L’eau en feu ?](https://www.bing.com/th?id=OHR.FireFallYosemite_FR-FR0670292909_320x240.jpg)](https://www.bing.com/th?id=OHR.FireFallYosemite_FR-FR0670292909_UHD.jpg) |
+| 2023-09-06 | Prêt à jeter l'ancre ? | Ancien port vénitien, Rethymno, île de Crète, Grèce (© Gatsi/Getty Images) | [![Prêt à jeter l'ancre ?](https://www.bing.com/th?id=OHR.CreteHarbor_FR-FR9327699633_320x240.jpg)](https://www.bing.com/th?id=OHR.CreteHarbor_FR-FR9327699633_UHD.jpg) |
+| 2023-08-23 | Plonger en eaux troubles | Chute d'eau de Skógafoss, Islande (© Maridav/Shutterstock) | [![Plonger en eaux troubles](https://www.bing.com/th?id=OHR.SkogafossWaterfall_FR-FR9583984450_320x240.jpg)](https://www.bing.com/th?id=OHR.SkogafossWaterfall_FR-FR9583984450_UHD.jpg) |
+| 2023-03-04 | En route vers le ciel | Route sinueuse vers le Mont Pico, Portugal (© Marco Bottigelli/Getty Images) | [![En route vers le ciel](https://www.bing.com/th?id=OHR.PicoVolcano_FR-FR6657975611_320x240.jpg)](https://www.bing.com/th?id=OHR.PicoVolcano_FR-FR6657975611_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2023.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2023-12-05 | A tutta birra! | Passo Pordoi, Sellaronda, vista dal Belvedere verso la Marmolada, Italia (© Johanna Huber/Sime/eStock Photo) | [![A tutta birra!](https://www.bing.com/th?id=OHR.ValdiFassa_IT-IT6575730533_320x240.jpg)](https://www.bing.com/th?id=OHR.ValdiFassa_IT-IT6575730533_UHD.jpg) |
-| 2023-11-26 | Cos’è questo fruscio? | Daini nel Parco di Bradgate, Leicestershire, Inghilterra  (© Chris Bainbridge/Alamy) | [![Cos’è questo fruscio?](https://www.bing.com/th?id=OHR.BradgateFallow_IT-IT7620518692_320x240.jpg)](https://www.bing.com/th?id=OHR.BradgateFallow_IT-IT7620518692_UHD.jpg) |
-| 2023-04-04 | Dove si trova questo storico ponte? | Ponte romano a Cordoba, Spagna (© Jeremy Woodhouse/Getty Images) | [![Dove si trova questo storico ponte?](https://www.bing.com/th?id=OHR.RomanBridge_IT-IT4591008383_320x240.jpg)](https://www.bing.com/th?id=OHR.RomanBridge_IT-IT4591008383_UHD.jpg) |
+| 2023-07-11 | 8 miliardi e più | Hong Kong (© leungchopan/Getty Images) | [![8 miliardi e più](https://www.bing.com/th?id=OHR.WorldPopDay_IT-IT9604532087_320x240.jpg)](https://www.bing.com/th?id=OHR.WorldPopDay_IT-IT9604532087_UHD.jpg) |
+| 2023-08-17 | Così alti da toccare il cielo | Vista aerea di Manhattan, New York City (© Wojtek Zagorski/Getty Images) | [![Così alti da toccare il cielo](https://www.bing.com/th?id=OHR.ManhattanAerial_IT-IT8257270083_320x240.jpg)](https://www.bing.com/th?id=OHR.ManhattanAerial_IT-IT8257270083_UHD.jpg) |
+| 2023-04-24 | Un nascondiglio nel bosco | Cantina nella Foresta Bavarese, Germania (© Andreas Zerndl/Getty Images) | [![Un nascondiglio nel bosco](https://www.bing.com/th?id=OHR.FranconianWineCellar_IT-IT2051034569_320x240.jpg)](https://www.bing.com/th?id=OHR.FranconianWineCellar_IT-IT2051034569_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2023.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2023-03-08 | 今日は国際女性デー | シベーレスの噴水とマドリード市庁舎, スペイン マドリード (© dpa picture alliance/Alamy) | [![今日は国際女性デー](https://www.bing.com/th?id=OHR.IntlWomensDayChange_JA-JP4020682883_320x240.jpg)](https://www.bing.com/th?id=OHR.IntlWomensDayChange_JA-JP4020682883_UHD.jpg) |
-| 2023-09-16 | アルプスを越えた古来の道 | シュプリューゲン峠, スイス (© Roberto Moiola/Getty Images) | [![アルプスを越えた古来の道](https://www.bing.com/th?id=OHR.SplugenPass_JA-JP0320283828_320x240.jpg)](https://www.bing.com/th?id=OHR.SplugenPass_JA-JP0320283828_UHD.jpg) |
-| 2023-03-25 | 見事な螺旋階段 | セシル・ブリュワー階段, イギリス ロンドン (© Yiran An/Getty Images) | [![見事な螺旋階段](https://www.bing.com/th?id=OHR.CecilBrewerStaircase_JA-JP5436692403_320x240.jpg)](https://www.bing.com/th?id=OHR.CecilBrewerStaircase_JA-JP5436692403_UHD.jpg) |
+| 2023-03-19 | ハート形の顔を持つ白いフクロウ | メンフクロウ, イギリス (© Ondrej Prosicky/Getty Images) | [![ハート形の顔を持つ白いフクロウ](https://www.bing.com/th?id=OHR.BarnOwlWinter_JA-JP4202222314_320x240.jpg)](https://www.bing.com/th?id=OHR.BarnOwlWinter_JA-JP4202222314_UHD.jpg) |
+| 2023-01-04 | 今日は地球の近日点 | 国際宇宙ステーションから見た地球 (© JSC/NASA) | [![今日は地球の近日点](https://www.bing.com/th?id=OHR.Perihelion_JA-JP8953731752_320x240.jpg)](https://www.bing.com/th?id=OHR.Perihelion_JA-JP8953731752_UHD.jpg) |
+| 2023-01-24 | ポストカードとスノーボールのような冬景色 | ドロミテ山地のコッレ・サンタ・ルチーア, イタリア (© mauritius images GmbH/Alamy) | [![ポストカードとスノーボールのような冬景色](https://www.bing.com/th?id=OHR.ColleSantaLucia_JA-JP6561397295_320x240.jpg)](https://www.bing.com/th?id=OHR.ColleSantaLucia_JA-JP6561397295_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2023.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2023-03-14 | 美丽的曲径迷宫 | 阿伊纳帕植物园灌木丛迷宫，塞浦路斯 (© Tpopova/Getty Images) | [![美丽的曲径迷宫](https://www.bing.com/th?id=OHR.CyprusMaze_ZH-CN9448060895_320x240.jpg)](https://www.bing.com/th?id=OHR.CyprusMaze_ZH-CN9448060895_UHD.jpg) |
-| 2023-02-04 | 早春的气息 | 永福樱花园，福建省龙岩市, 中国 (© SEN LI/Getty Images) | [![早春的气息](https://www.bing.com/th?id=OHR.Lichun2023_ZH-CN7842399047_320x240.jpg)](https://www.bing.com/th?id=OHR.Lichun2023_ZH-CN7842399047_UHD.jpg) |
-| 2023-03-04 | 人迹罕至的一条路 | 通往皮库山的道路，葡萄牙 (© Marco Bottigelli/Getty Images) | [![人迹罕至的一条路](https://www.bing.com/th?id=OHR.PicoVolcano_ZH-CN6865997792_320x240.jpg)](https://www.bing.com/th?id=OHR.PicoVolcano_ZH-CN6865997792_UHD.jpg) |
+| 2023-09-17 | 杂色短尾鴗 | 杂色短尾鴗，阿里杰罗德胡波尔德国家公园，古巴 (© Bruno D'Amicis/Minden Pictures) | [![杂色短尾鴗](https://www.bing.com/th?id=OHR.CubanTody_ZH-CN8656368705_320x240.jpg)](https://www.bing.com/th?id=OHR.CubanTody_ZH-CN8656368705_UHD.jpg) |
+| 2023-05-20 | 一片蜂群 | 谢菲尔德的欧洲蜜蜂, 英格兰 (© Deborah Vernon/Alamy) | [![一片蜂群](https://www.bing.com/th?id=OHR.EuropeanHoneybee_ZH-CN5191293837_320x240.jpg)](https://www.bing.com/th?id=OHR.EuropeanHoneybee_ZH-CN5191293837_UHD.jpg) |
+| 2023-02-28 | 一张来自意大利的明信片 | 阿特拉尼，阿马尔菲海岸，意大利 (© Amazing Aerial/Shutterstock) | [![一张来自意大利的明信片](https://www.bing.com/th?id=OHR.AtraniAmalfi_ZH-CN6391731688_320x240.jpg)](https://www.bing.com/th?id=OHR.AtraniAmalfi_ZH-CN6391731688_UHD.jpg) |
 

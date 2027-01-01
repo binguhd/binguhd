@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2024
 
-> Last updated：2027-01-01 08:34:21 UTC
+> Last updated：2027-01-01 16:47:27 UTC
 
 [de-DE](README-de-DE-2024.md) | [en-CA](README-en-CA-2024.md) | [en-GB](README-en-GB-2024.md) | [en-IN](README-en-IN-2024.md) | [en-US](README-en-US-2024.md) | [fr-FR](README-fr-FR-2024.md) | [it-IT](README-it-IT-2024.md) | [ja-JP](README-ja-JP-2024.md) | [zh-CN](README-zh-CN-2024.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2024-05-15 | Deutsches Postkartenidyll | Blick über den Fluss Neckar auf das Stadtbild von Heidelberg, Baden-Württemberg (© Juergen Sack/Getty Images) | [![Deutsches Postkartenidyll](https://www.bing.com/th?id=OHR.RiverNekarHeidelberg_DE-DE0017451449_320x240.jpg)](https://www.bing.com/th?id=OHR.RiverNekarHeidelberg_DE-DE0017451449_UHD.jpg) |
-| 2024-11-22 | Echo der Mauern | Burg Zafra, Provinz Guadalajara, Spanien (© Eduard Gene/Getty Images) | [![Echo der Mauern](https://www.bing.com/th?id=OHR.ZafraCastle_DE-DE3961546434_320x240.jpg)](https://www.bing.com/th?id=OHR.ZafraCastle_DE-DE3961546434_UHD.jpg) |
-| 2024-11-19 | Hören Sie den Wald flüstern? | Weißbirkenwald (Betula pendula) im Herbstnebel, Deutschland (© Duncan Usher/Minden Pictures) | [![Hören Sie den Wald flüstern?](https://www.bing.com/th?id=OHR.GermanyEuropeanWhiteBirchAutumn_DE-DE4170358667_320x240.jpg)](https://www.bing.com/th?id=OHR.GermanyEuropeanWhiteBirchAutumn_DE-DE4170358667_UHD.jpg) |
+| 2024-09-20 | Strahlender Wegweiser | Ocracoke-Leuchtturm auf Ocracoke Island, North Carolina, USA (© Chansak Joe/Getty Images) | [![Strahlender Wegweiser](https://www.bing.com/th?id=OHR.OcracokeLight_DE-DE4329523097_320x240.jpg)](https://www.bing.com/th?id=OHR.OcracokeLight_DE-DE4329523097_UHD.jpg) |
+| 2024-02-12 | Sanfte Riesen | Riesenschildkröten am Vulkan Alcedo, Insel Isabela, Galápagos, Ecuador (© Tui De Roy/Minden Pictures) | [![Sanfte Riesen](https://www.bing.com/th?id=OHR.GiantTortoise_DE-DE4591798432_320x240.jpg)](https://www.bing.com/th?id=OHR.GiantTortoise_DE-DE4591798432_UHD.jpg) |
+| 2024-12-16 | Musik liegt in der Luft | Salzburg, Österreich (© bluejayphoto/Getty Images) | [![Musik liegt in der Luft](https://www.bing.com/th?id=OHR.SalzburgSnow_DE-DE5352398270_320x240.jpg)](https://www.bing.com/th?id=OHR.SalzburgSnow_DE-DE5352398270_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-12-29 | Shell-abrating a life | A green sea turtle swims in the Pacific Ocean near the French overseas territory of New Caledonia (© Damsea/Shutterstock) | [![Shell-abrating a life](https://www.bing.com/th?id=OHR.CoralTurtle_EN-CA4867100726_320x240.jpg)](https://www.bing.com/th?id=OHR.CoralTurtle_EN-CA4867100726_UHD.jpg) |
-| 2024-10-31 | A haunting history | View of Edinburgh Castle from a churchyard in Scotland, United Kingdom (© Chris Dorney/Alamy Stock Photo) | [![A haunting history](https://www.bing.com/th?id=OHR.HauntedEdinburgh_EN-CA6524249488_320x240.jpg)](https://www.bing.com/th?id=OHR.HauntedEdinburgh_EN-CA6524249488_UHD.jpg) |
-| 2024-12-21 | He's coming to town... | Santa Claus Village in Rovaniemi, Lapland, Finland (© Smelov/Shutterstock) | [![He's coming to town...](https://www.bing.com/th?id=OHR.SantaClausVillage_EN-CA0049104166_320x240.jpg)](https://www.bing.com/th?id=OHR.SantaClausVillage_EN-CA0049104166_UHD.jpg) |
+| 2024-06-18 | Spread the pollen | Green-crowned brilliant hummingbird with giant thistle, Cerro de la Muerte, Costa Rica (© adrian hepworth/Alamy) | [![Spread the pollen](https://www.bing.com/th?id=OHR.HummingThistle_EN-CA5661404552_320x240.jpg)](https://www.bing.com/th?id=OHR.HummingThistle_EN-CA5661404552_UHD.jpg) |
+| 2024-01-06 | Chisels and chills | International Ice and Snow Festival, Harbin, China (© WANG ZHAO/AFP/Getty Images) | [![Chisels and chills](https://www.bing.com/th?id=OHR.HarbinFestival_EN-CA4930649632_320x240.jpg)](https://www.bing.com/th?id=OHR.HarbinFestival_EN-CA4930649632_UHD.jpg) |
+| 2024-09-14 | A haven for nature and humans | Point Reyes National Seashore Lighthouse, California, USA (© RMB Images/Photography by Robert Bowman/Getty Images) | [![A haven for nature and humans](https://www.bing.com/th?id=OHR.PointReyes_EN-CA0207843307_320x240.jpg)](https://www.bing.com/th?id=OHR.PointReyes_EN-CA0207843307_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-12-12 | The triumphant trio | Tre Cime di Lavaredo, Italy (© Daniel Maran/Getty Images) | [![The triumphant trio](https://www.bing.com/th?id=OHR.DolomitesSky_EN-GB4868872493_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesSky_EN-GB4868872493_UHD.jpg) |
-| 2024-09-18 | Castle in the clouds | Gujō Hachiman Castle, Gifu prefecture, Japan (© ta2funk ito/500px/Getty Images) | [![Castle in the clouds](https://www.bing.com/th?id=OHR.GujoHachiman_EN-GB4635188314_320x240.jpg)](https://www.bing.com/th?id=OHR.GujoHachiman_EN-GB4635188314_UHD.jpg) |
-| 2024-05-23 | Looking for a shell-ter | Indian star tortoise, Sri Lanka (© Robin Chittenden/Minden Pictures) | [![Looking for a shell-ter](https://www.bing.com/th?id=OHR.IndianStarTortoise_EN-GB7128491716_320x240.jpg)](https://www.bing.com/th?id=OHR.IndianStarTortoise_EN-GB7128491716_UHD.jpg) |
+| 2024-03-12 | Sweet dreams are made of leaves | A sleeping koala, Australia (© Anton Rogozin/Getty Images) | [![Sweet dreams are made of leaves](https://www.bing.com/th?id=OHR.SleepyKoala_EN-GB8056580586_320x240.jpg)](https://www.bing.com/th?id=OHR.SleepyKoala_EN-GB8056580586_UHD.jpg) |
+| 2024-05-12 | Quiet reflection | Skiddaw, Lake District National Park, England (© James Whitesmith/Alamy Stock Photo) | [![Quiet reflection](https://www.bing.com/th?id=OHR.SkiddawMassifUK_EN-GB5449719093_320x240.jpg)](https://www.bing.com/th?id=OHR.SkiddawMassifUK_EN-GB5449719093_UHD.jpg) |
+| 2024-07-25 | Into the thick of it | Forest path in Great Smoky Mountains National Park, Tennessee, USA (© putmanphoto/Getty Images) | [![Into the thick of it](https://www.bing.com/th?id=OHR.SmokyMountainTrail_EN-GB9959939764_320x240.jpg)](https://www.bing.com/th?id=OHR.SmokyMountainTrail_EN-GB9959939764_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-11-03 | Where nature meets sustainability | Caribbean flamingo egg in nest, Ría Lagartos Biosphere Reserve, Yucatán, Mexico (© Claudio Contreras/Minden Pictures) | [![Where nature meets sustainability](https://www.bing.com/th?id=OHR.YucatanBiosphere_EN-IN2120875248_320x240.jpg)](https://www.bing.com/th?id=OHR.YucatanBiosphere_EN-IN2120875248_UHD.jpg) |
-| 2024-08-18 | A peerless pier | Huntington Beach Pier, California, at sunset (© Stan Moniz Photography/Tandem Stills + Motion) | [![A peerless pier](https://www.bing.com/th?id=OHR.HuntingtonBeach_EN-IN9332234048_320x240.jpg)](https://www.bing.com/th?id=OHR.HuntingtonBeach_EN-IN9332234048_UHD.jpg) |
-| 2024-09-27 | Above the floating city | Aerial view of the Grand Canal and the Basilica di Santa Maria della Salute, Venice, Italy (© Bachir Moukarzel/Amazing Aerial Agency) | [![Above the floating city](https://www.bing.com/th?id=OHR.VeniceAerial_EN-IN2638261499_320x240.jpg)](https://www.bing.com/th?id=OHR.VeniceAerial_EN-IN2638261499_UHD.jpg) |
+| 2024-06-30 | You won't forget 'Ubud' it! | Stone carving at a temple in Ubud, Bali, Indonesia (© R. Schönebaum/plainpicture) | [![You won't forget 'Ubud' it!](https://www.bing.com/th?id=OHR.UbudBali_EN-IN5820803064_320x240.jpg)](https://www.bing.com/th?id=OHR.UbudBali_EN-IN5820803064_UHD.jpg) |
+| 2024-10-09 | Colorado in full colour | Aspens near Marble, Colorado, USA (© Jason Hatfield/TANDEM Stills + Motion) | [![Colorado in full colour](https://www.bing.com/th?id=OHR.AspensColorado_EN-IN9587734366_320x240.jpg)](https://www.bing.com/th?id=OHR.AspensColorado_EN-IN9587734366_UHD.jpg) |
+| 2024-04-14 | Rock 'n' bowl | Sunset on Bowling Ball Beach, Mendocino County, California (© Melo Qiao/Getty Images) | [![Rock 'n' bowl](https://www.bing.com/th?id=OHR.BowlingBallCali_EN-IN9555671935_320x240.jpg)](https://www.bing.com/th?id=OHR.BowlingBallCali_EN-IN9555671935_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2024.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2024-12-28 | Icy reflections and snow-dusted peaks | Lake Bled, Slovenia (© Kesu01/Getty Images) | [![Icy reflections and snow-dusted peaks](https://www.bing.com/th?id=OHR.LakeBledSnow_EN-US5836531079_320x240.jpg)](https://www.bing.com/th?id=OHR.LakeBledSnow_EN-US5836531079_UHD.jpg) |
-| 2024-09-19 | Castle in the clouds | Gujō Hachiman Castle, Gifu prefecture, Japan (© ta2funk ito/500px/Getty Images) | [![Castle in the clouds](https://www.bing.com/th?id=OHR.GujoHachiman_EN-US5502837623_320x240.jpg)](https://www.bing.com/th?id=OHR.GujoHachiman_EN-US5502837623_UHD.jpg) |
-| 2024-04-01 | Egg-cellent craftmanship | Easter eggs painted by Tünde Csuhaj, Szekszárd, Hungary (© ATTILA KISBENEDEK/AFP/Getty Images) | [![Egg-cellent craftmanship](https://www.bing.com/th?id=OHR.HungarianEggs_EN-US3026213374_320x240.jpg)](https://www.bing.com/th?id=OHR.HungarianEggs_EN-US3026213374_UHD.jpg) |
+| 2024-11-08 | Wolves in the wild | Vancouver Coastal Sea wolves in Great Bear Rainforest, British Columbia, Canada (© Nick Garbutt/Alamy) | [![Wolves in the wild](https://www.bing.com/th?id=OHR.CanadaWolves_EN-US4285635290_320x240.jpg)](https://www.bing.com/th?id=OHR.CanadaWolves_EN-US4285635290_UHD.jpg) |
+| 2024-04-19 | Wall of fame | Medieval city walls, Ávila, Spain (© Alberto Loyo/Getty Images) | [![Wall of fame](https://www.bing.com/th?id=OHR.AvilaSpain_EN-US3559491003_320x240.jpg)](https://www.bing.com/th?id=OHR.AvilaSpain_EN-US3559491003_UHD.jpg) |
+| 2024-05-24 | Looking for a shell-ter | Indian star tortoise, Sri Lanka (© Robin Chittenden/Minden Pictures) | [![Looking for a shell-ter](https://www.bing.com/th?id=OHR.IndianStarTortoise_EN-US4160827746_320x240.jpg)](https://www.bing.com/th?id=OHR.IndianStarTortoise_EN-US4160827746_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2024.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2024-06-08 | La rencontre de deux mondes | Confluence de Easter Creek et de la rivière Killik, Parc National des Gates of the Arctic, Alaska, États-Unis (© Patrick J. Endres/Getty Images) | [![La rencontre de deux mondes](https://www.bing.com/th?id=OHR.KillikRiverAlaska_FR-FR3251837973_320x240.jpg)](https://www.bing.com/th?id=OHR.KillikRiverAlaska_FR-FR3251837973_UHD.jpg) |
-| 2024-04-09 | Tulipe ou pas tulipe ? | Champs de tulipes au printemps, Skagit Valley, Washington, États-Unis (© Claudia Cooper/Getty Images) | [![Tulipe ou pas tulipe ?](https://www.bing.com/th?id=OHR.SkagitValleyTulips_FR-FR5605427883_320x240.jpg)](https://www.bing.com/th?id=OHR.SkagitValleyTulips_FR-FR5605427883_UHD.jpg) |
-| 2024-09-20 | L'ultime refuge des flibustiers | Phare de l’île d'Ocracoke, Caroline du Nord, États-Unis (© Chansak Joe/Getty Images) | [![L'ultime refuge des flibustiers](https://www.bing.com/th?id=OHR.OcracokeLight_FR-FR4610560475_320x240.jpg)](https://www.bing.com/th?id=OHR.OcracokeLight_FR-FR4610560475_UHD.jpg) |
+| 2024-10-04 | La lune bleue veille | Europe, la lune glacée de Jupiter (© NASA/JPL-Caltech/SETI Institute) | [![La lune bleue veille](https://www.bing.com/th?id=OHR.EuropaMoon_FR-FR8860978550_320x240.jpg)](https://www.bing.com/th?id=OHR.EuropaMoon_FR-FR8860978550_UHD.jpg) |
+| 2024-09-04 | Les seigneurs de la nuit | Grand-duc de Coromandel, Pakistan (© zahoor salmi/Getty Images) | [![Les seigneurs de la nuit](https://www.bing.com/th?id=OHR.DuskyOwls_FR-FR0673543438_320x240.jpg)](https://www.bing.com/th?id=OHR.DuskyOwls_FR-FR0673543438_UHD.jpg) |
+| 2024-04-02 | Petit rayon de soleil printanier | Hêtres et anémones sauvages, Jutland, Danemark (© Nick Brundle Photography/Getty Images) | [![Petit rayon de soleil printanier](https://www.bing.com/th?id=OHR.JutlandSpring_FR-FR9511410007_320x240.jpg)](https://www.bing.com/th?id=OHR.JutlandSpring_FR-FR9511410007_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2024.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2024-12-07 | Sogno di mezzo inverno? | Arraial do Cabo, Stato di Rio de Janeiro, Brasile (© Derson Santana/Shutterstock) | [![Sogno di mezzo inverno?](https://www.bing.com/th?id=OHR.ArraialdoCabo_IT-IT6186077330_320x240.jpg)](https://www.bing.com/th?id=OHR.ArraialdoCabo_IT-IT6186077330_UHD.jpg) |
-| 2024-07-28 | Costa cromatica | Capanne da bagno sulla spiaggia della contea di Scania, Svezia (© Martin Wahlborg/Getty Images) | [![Costa cromatica](https://www.bing.com/th?id=OHR.BeachHutsSweden_IT-IT4512974268_320x240.jpg)](https://www.bing.com/th?id=OHR.BeachHutsSweden_IT-IT4512974268_UHD.jpg) |
-| 2024-07-21 | Onde di gratitudine | Festa del Redentore, Isola di San Giorgio, Venezia, Veneto, Italia (© Buena Vista Images/Getty Images) | [![Onde di gratitudine](https://www.bing.com/th?id=OHR.RedentorVenezia_IT-IT2428174506_320x240.jpg)](https://www.bing.com/th?id=OHR.RedentorVenezia_IT-IT2428174506_UHD.jpg) |
+| 2024-02-27 | Giovinezza e spensieratezza! | Cuccioli di orso polare che giocano, Kaktovik, Alaska, Stati Uniti (© Piriya Photography/Getty Images) | [![Giovinezza e spensieratezza!](https://www.bing.com/th?id=OHR.PolarBearCubs_IT-IT9998741209_320x240.jpg)](https://www.bing.com/th?id=OHR.PolarBearCubs_IT-IT9998741209_UHD.jpg) |
+| 2024-05-17 | Che vista e che magnifica torre! | Vista di Bergamo Alta durante il tramonto, Lombardia, Italia (© Deimagine/Getty Images) | [![Che vista e che magnifica torre!](https://www.bing.com/th?id=OHR.BergamoAlta_IT-IT3472701981_320x240.jpg)](https://www.bing.com/th?id=OHR.BergamoAlta_IT-IT3472701981_UHD.jpg) |
+| 2024-11-02 | Da quasi estinzione a icona nazionale | Bisonte americano nel Parco Nazionale di Yellowstone, Wyoming, Stati Uniti (© Ian Shive/TANDEM Stills + Motion) | [![Da quasi estinzione a icona nazionale](https://www.bing.com/th?id=OHR.BisonYellowstone_IT-IT5583560788_320x240.jpg)](https://www.bing.com/th?id=OHR.BisonYellowstone_IT-IT5583560788_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2024.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2024-12-22 | 今日は夫婦の日 | 釧路湿原のタンチョウ, 北海道 (© Wirestock, Inc./Alamy) | [![今日は夫婦の日](https://www.bing.com/th?id=OHR.FestivusCranes_JA-JP9750730538_320x240.jpg)](https://www.bing.com/th?id=OHR.FestivusCranes_JA-JP9750730538_UHD.jpg) |
-| 2024-02-08 | 雪に覆われた「オレゴン富士」 | フッド山, 米国 オレゴン州 (© Inigo Cia/Getty Images) | [![雪に覆われた「オレゴン富士」](https://www.bing.com/th?id=OHR.MtHoodOregon_JA-JP1952709545_320x240.jpg)](https://www.bing.com/th?id=OHR.MtHoodOregon_JA-JP1952709545_UHD.jpg) |
-| 2024-03-27 | 今日は世界演劇の日 | テアトロ・コロン, アルゼンチン (© Wei Hao Ho/Alamy) | [![今日は世界演劇の日](https://www.bing.com/th?id=OHR.TeatroColon_JA-JP5032198346_320x240.jpg)](https://www.bing.com/th?id=OHR.TeatroColon_JA-JP5032198346_UHD.jpg) |
+| 2024-09-20 | 白亜のオクラコーク灯台 | オクラコーク島,  米国 ノースカロライナ州 (© Chansak Joe/Getty Images) | [![白亜のオクラコーク灯台](https://www.bing.com/th?id=OHR.OcracokeLight_JA-JP0600038027_320x240.jpg)](https://www.bing.com/th?id=OHR.OcracokeLight_JA-JP0600038027_UHD.jpg) |
+| 2024-03-24 | 湿原を横切るリーチュエの群れ | オカバンゴ・デルタ, ボツワナ (© Ibrahim Suha Derbent/Getty Images) | [![湿原を横切るリーチュエの群れ](https://www.bing.com/th?id=OHR.AntelopeBotswana_JA-JP4419409957_320x240.jpg)](https://www.bing.com/th?id=OHR.AntelopeBotswana_JA-JP4419409957_UHD.jpg) |
+| 2024-12-11 | 今日は国際山岳デー | トレ・チーメ・ディ・ラヴァレード, イタリア (© Daniel Maran/Getty Images) | [![今日は国際山岳デー](https://www.bing.com/th?id=OHR.DolomitesSky_JA-JP9035342357_320x240.jpg)](https://www.bing.com/th?id=OHR.DolomitesSky_JA-JP9035342357_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2024.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2024-04-11 | 把梦想变成现实！ | 丘伦梅鲁瀑布鸟瞰图，委内瑞拉 (© AirPano LLC/Amazing Aerial Agency) | [![把梦想变成现实！](https://www.bing.com/th?id=OHR.DragonWaterfall_ZH-CN9580105565_320x240.jpg)](https://www.bing.com/th?id=OHR.DragonWaterfall_ZH-CN9580105565_UHD.jpg) |
-| 2024-11-23 | 大自然的密码 | 多叶芦荟，袋鼠岛，澳大利亚 (© Michael Melford/Alamy) | [![大自然的密码](https://www.bing.com/th?id=OHR.FibonacciAloe_ZH-CN8974137481_320x240.jpg)](https://www.bing.com/th?id=OHR.FibonacciAloe_ZH-CN8974137481_UHD.jpg) |
-| 2024-10-17 | 随风摆动，进入秋天 | 地肤草，茨城县，日本 (© DigiPub/Getty Images) | [![随风摆动，进入秋天](https://www.bing.com/th?id=OHR.KochiaJapan_ZH-CN9896157139_320x240.jpg)](https://www.bing.com/th?id=OHR.KochiaJapan_ZH-CN9896157139_UHD.jpg) |
+| 2024-12-06 | 一路通往童话之路 | 鸟瞰冰封的大海和悬崖上的灯塔，大连泊霞湾公园，辽宁省，中国 (© zhengshun tang/Getty Images) | [![一路通往童话之路](https://www.bing.com/th?id=OHR.GreaterSnow2024_ZH-CN5929129591_320x240.jpg)](https://www.bing.com/th?id=OHR.GreaterSnow2024_ZH-CN5929129591_UHD.jpg) |
+| 2024-06-18 | 鲁冰花盛放的夏季 | 日出时的羽扇豆田和教堂，斯奈山半岛，冰岛 (© Matteo Colombo/Getty Images) | [![鲁冰花盛放的夏季](https://www.bing.com/th?id=OHR.LupinIceland_ZH-CN5329147708_320x240.jpg)](https://www.bing.com/th?id=OHR.LupinIceland_ZH-CN5329147708_UHD.jpg) |
+| 2024-05-15 | 迷失在蓝色的美丽国度 | 焦特布尔蓝色之城，印度 (© cinoby/Getty Images) | [![迷失在蓝色的美丽国度](https://www.bing.com/th?id=OHR.BlueCityIndia_ZH-CN4275229255_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueCityIndia_ZH-CN4275229255_UHD.jpg) |
 

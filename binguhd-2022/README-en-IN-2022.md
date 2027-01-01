@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2022
 
-> Last updated：2027-01-01 08:34:21 UTC
+> Last updated：2027-01-01 16:47:27 UTC
 
 [de-DE](README-de-DE-2022.md) | [en-CA](README-en-CA-2022.md) | [en-GB](README-en-GB-2022.md) | [en-IN](README-en-IN-2022.md) | [en-US](README-en-US-2022.md) | [fr-FR](README-fr-FR-2022.md) | [it-IT](README-it-IT-2022.md) | [ja-JP](README-ja-JP-2022.md) | [zh-CN](README-zh-CN-2022.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2022-09-10 | Heute wird der Mond gefeiert! | Mond-Installation während der Feierlichkeiten zum Mondfest in Kuala Lumpur, Malaysia (© Lim Huey Teng/Reuters) | [![Heute wird der Mond gefeiert!](https://www.bing.com/th?id=OHR.KLMidAutumn_DE-DE5576779079_320x240.jpg)](https://www.bing.com/th?id=OHR.KLMidAutumn_DE-DE5576779079_UHD.jpg) |
-| 2022-12-24 | Frohes Fest! | Weihnachtsbaum bei Berchtesgaden mit dem Watzmann im Hintergrund, Bayern (© Günter Gräfenhain/eStock Photo) | [![Frohes Fest!](https://www.bing.com/th?id=OHR.WeihnachtenWatzmann_DE-DE6323542164_320x240.jpg)](https://www.bing.com/th?id=OHR.WeihnachtenWatzmann_DE-DE6323542164_UHD.jpg) |
-| 2022-07-24 | Ihr legendärer Ruf hat bis heute Bestand | Amelia Earhart unterrichtet Studenten in Newark, New Jersey, USA (© Bettmann/Getty Images) | [![Ihr legendärer Ruf hat bis heute Bestand](https://www.bing.com/th?id=OHR.AmeliaEarhart_DE-DE6764072881_320x240.jpg)](https://www.bing.com/th?id=OHR.AmeliaEarhart_DE-DE6764072881_UHD.jpg) |
+| 2022-07-05 | Seepanorama auf 1.900 Metern Höhe | Fannette Island in der Emerald Bay, Lake Tahoe, Kalifornien, USA (© Rachid Dahnoun/Tandem Stills + Motion) | [![Seepanorama auf 1.900 Metern Höhe](https://www.bing.com/th?id=OHR.FannetteIsland_DE-DE6884034914_320x240.jpg)](https://www.bing.com/th?id=OHR.FannetteIsland_DE-DE6884034914_UHD.jpg) |
+| 2022-06-10 | Mährische Toskana | Blühender Mohn, Mähren, Tschechische Republik (© rusm/Getty Images) | [![Mährische Toskana](https://www.bing.com/th?id=OHR.CRPoppies_DE-DE0447763489_320x240.jpg)](https://www.bing.com/th?id=OHR.CRPoppies_DE-DE0447763489_UHD.jpg) |
+| 2022-09-18 | Japans „singender“ Wald | Fußweg im Bambuswald von Arashiyama, Kyoto, Japan (© Razvan Ciuca/Getty Images) | [![Japans „singender“ Wald](https://www.bing.com/th?id=OHR.ArashiyamaBamboo_DE-DE7168854170_320x240.jpg)](https://www.bing.com/th?id=OHR.ArashiyamaBamboo_DE-DE7168854170_UHD.jpg) |
 
 ## 🍁 [English (Canada)](bing-UHD-en-CA-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-05-03 | Heavenly hot springs | Travertine terraces of Pamukkale, Turkey (© bybostanci/Getty Images) | [![Heavenly hot springs](https://www.bing.com/th?id=OHR.TravertineTurkey_EN-CA9783593718_320x240.jpg)](https://www.bing.com/th?id=OHR.TravertineTurkey_EN-CA9783593718_UHD.jpg) |
-| 2022-05-09 | For Mother’s Day, we salute these marsupial moms | Koala mother and 8-month-old joey, Queensland, Australia (© Suzi Eszterhas/Minden Pictures) | [![For Mother’s Day, we salute these marsupial moms](https://www.bing.com/th?id=OHR.MomJoey_EN-CA0820075527_320x240.jpg)](https://www.bing.com/th?id=OHR.MomJoey_EN-CA0820075527_UHD.jpg) |
-| 2022-07-30 | One rare streak | Tigresses of Telia Lake in Tadoba Andhari Tiger Reserve, India (© Ashish Parmar/Alamy) | [![One rare streak](https://www.bing.com/th?id=OHR.FourTigresses_EN-CA0727642933_320x240.jpg)](https://www.bing.com/th?id=OHR.FourTigresses_EN-CA0727642933_UHD.jpg) |
+| 2022-07-23 | An island made from a vow | Saint George Island and Our Lady of the Rocks in the Bay of Kotor, Perast, Montenegro (© Dmitrii Sakharov/Shutterstock) | [![An island made from a vow](https://www.bing.com/th?id=OHR.SGIMontenegro_EN-CA4644076669_320x240.jpg)](https://www.bing.com/th?id=OHR.SGIMontenegro_EN-CA4644076669_UHD.jpg) |
+| 2022-06-07 | Singing the blues | An indigo bunting at the John James Audubon Center at Mill Grove in Audubon, Pennsylvania (© Vicki Jauron/Getty Images) | [![Singing the blues](https://www.bing.com/th?id=OHR.IndigoBunting_EN-CA1918469124_320x240.jpg)](https://www.bing.com/th?id=OHR.IndigoBunting_EN-CA1918469124_UHD.jpg) |
+| 2022-11-08 | Blood moon | Lunar eclipse above Mount Crested Butte, Colorado (© Mengzhonghua Photography/Getty Images) | [![Blood moon](https://www.bing.com/th?id=OHR.CrestedButteEclispe_EN-CA6488901491_320x240.jpg)](https://www.bing.com/th?id=OHR.CrestedButteEclispe_EN-CA6488901491_UHD.jpg) |
 
 ## 🌹 [English (United Kingdom)](bing-UHD-en-GB-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-11-29 | Happy 70th to the North York Moors | The Milky Way over Skelton Tower on the North York Moors (© Martin Williams/Alamy) | [![Happy 70th to the North York Moors](https://www.bing.com/th?id=OHR.SkeltonTower_EN-GB3304434806_320x240.jpg)](https://www.bing.com/th?id=OHR.SkeltonTower_EN-GB3304434806_UHD.jpg) |
-| 2022-10-31 | The sun sets on British Summer Time | The sun sets over the Eastgate Clock in Chester. (© ZinCat/Getty Images) | [![The sun sets on British Summer Time](https://www.bing.com/th?id=OHR.EastgateClock_EN-GB8506882527_320x240.jpg)](https://www.bing.com/th?id=OHR.EastgateClock_EN-GB8506882527_UHD.jpg) |
-| 2022-08-19 | Panoramic Penzance | Penzance in Cornwall (© Murray Bosley Photography/Getty Images) | [![Panoramic Penzance](https://www.bing.com/th?id=OHR.PenzancePool_EN-GB9755616869_320x240.jpg)](https://www.bing.com/th?id=OHR.PenzancePool_EN-GB9755616869_UHD.jpg) |
+| 2022-10-13 | Autumn on Windermere | View over Windermere, Lake District, Cumbria (© Chris Warren/eStock Photo) | [![Autumn on Windermere](https://www.bing.com/th?id=OHR.WindermereHills_EN-GB0204694524_320x240.jpg)](https://www.bing.com/th?id=OHR.WindermereHills_EN-GB0204694524_UHD.jpg) |
+| 2022-08-04 | Pastel perfection | Farmers collecting the water lilies in the Satla marshland near Bagdha, Barishal, Bangladesh (© Mustasinur Rahman Alvi/Future Publishing via Getty Images) | [![Pastel perfection](https://www.bing.com/th?id=OHR.BangladeshWaterLilies_EN-GB2958486417_320x240.jpg)](https://www.bing.com/th?id=OHR.BangladeshWaterLilies_EN-GB2958486417_UHD.jpg) |
+| 2022-12-18 | Sociable climbers | Mountain goats at Glacier National Park in Montana, USA (© Sumio Harada/Minden Pictures) | [![Sociable climbers](https://www.bing.com/th?id=OHR.GlacierGoats_EN-GB4902288546_320x240.jpg)](https://www.bing.com/th?id=OHR.GlacierGoats_EN-GB4902288546_UHD.jpg) |
 
 ## 🦁 [English (India)](bing-UHD-en-IN-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-10-26 | A ghost on the mountain | Brocken specter in Central Balkan National Park, Bulgaria (© Maya Karkalicheva/Getty Images) | [![A ghost on the mountain](https://www.bing.com/th?id=OHR.BrockenSpecter_EN-IN4945372418_320x240.jpg)](https://www.bing.com/th?id=OHR.BrockenSpecter_EN-IN4945372418_UHD.jpg) |
-| 2022-08-06 | A salty situation | Salt flats in San Francisco Bay (© Jeffrey Lewis/Tandem Stills + Motion) | [![A salty situation](https://www.bing.com/th?id=OHR.SFSaltFlats_EN-IN4158938095_320x240.jpg)](https://www.bing.com/th?id=OHR.SFSaltFlats_EN-IN4158938095_UHD.jpg) |
 | 2022-10-18 | Night outside the museum | Guggenheim Museum Bilbao, Bilbao, Spain (© Jeremy Horner/Getty Images) | [![Night outside the museum](https://www.bing.com/th?id=OHR.GB25Anni_EN-IN9809281562_320x240.jpg)](https://www.bing.com/th?id=OHR.GB25Anni_EN-IN9809281562_UHD.jpg) |
+| 2022-10-22 | Misty mountain hop | Karst mountains in Guilin and Lijiang River National Park, China (© Sean Pavone/Alamy) | [![Misty mountain hop](https://www.bing.com/th?id=OHR.KarstMountains_EN-IN4213912109_320x240.jpg)](https://www.bing.com/th?id=OHR.KarstMountains_EN-IN4213912109_UHD.jpg) |
+| 2022-05-05 | This blue succulent is as good as gold here | Tree in blue agave field in the tequila producing region near Atotonilco, Jalisco, Mexico (© Brian Overcast/Alamy) | [![This blue succulent is as good as gold here](https://www.bing.com/th?id=OHR.JaliscoAgave_EN-IN1869173257_320x240.jpg)](https://www.bing.com/th?id=OHR.JaliscoAgave_EN-IN1869173257_UHD.jpg) |
 
 ## 🗽 [English (United States)](bing-UHD-en-US-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-08-23 | Rebels of the owl world | A burrowing owl chick and adult in South Florida (© Carlos Carreno/Getty Images) | [![Rebels of the owl world](https://www.bing.com/th?id=OHR.TenderMoment_EN-US3269942524_320x240.jpg)](https://www.bing.com/th?id=OHR.TenderMoment_EN-US3269942524_UHD.jpg) |
-| 2022-12-29 | A life-size snow globe | Maloja, Switzerland (© Roberto Moiola/Getty) | [![A life-size snow globe](https://www.bing.com/th?id=OHR.ChiesaBianca_EN-US6649530996_320x240.jpg)](https://www.bing.com/th?id=OHR.ChiesaBianca_EN-US6649530996_UHD.jpg) |
-| 2022-07-14 | Rocks rock! | Basalt columns of Giant's Causeway, Northern Ireland (© Olimpio Fantuz/eStock Photo) | [![Rocks rock!](https://www.bing.com/th?id=OHR.BasaltGiants_EN-US8165410401_320x240.jpg)](https://www.bing.com/th?id=OHR.BasaltGiants_EN-US8165410401_UHD.jpg) |
+| 2022-12-28 | The healing powers of wastewater | Blue Lagoon, Grindavík, Iceland (© Westend61/Getty Images) | [![The healing powers of wastewater](https://www.bing.com/th?id=OHR.BlueLagoon_EN-US6577382520_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueLagoon_EN-US6577382520_UHD.jpg) |
+| 2022-10-22 | Leaf-peeping, Southern style | Cypress trees in autumn, Georgia (© Chris Moore/Tandem Stills + Motion) | [![Leaf-peeping, Southern style](https://www.bing.com/th?id=OHR.GeorgiaCypress_EN-US2966839861_320x240.jpg)](https://www.bing.com/th?id=OHR.GeorgiaCypress_EN-US2966839861_UHD.jpg) |
+| 2022-12-19 | Gateway to Latin America | South Beach in Miami Beach, Florida (© Claudia Uripos/eStock Photo) | [![Gateway to Latin America](https://www.bing.com/th?id=OHR.SouthBeach_EN-US5638482869_320x240.jpg)](https://www.bing.com/th?id=OHR.SouthBeach_EN-US5638482869_UHD.jpg) |
 
 ## 🐓 [French (France)](bing-UHD-fr-FR-2022.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2022-09-15 | Magie tombée du ciel | La voie lactée derrière la brèche de Roland, Cirque de Gavarnie, Hautes-Pyrénées, France (© SPANI Arnaud/hemis.fr/Alamy Stock Photo) | [![Magie tombée du ciel](https://www.bing.com/th?id=OHR.PyreneesPark_FR-FR1682590544_320x240.jpg)](https://www.bing.com/th?id=OHR.PyreneesPark_FR-FR1682590544_UHD.jpg) |
-| 2022-08-20 | Bien gardées ! | Ruches dans la Réserve de biosphère de Muniellos, Asturies, Espagne  (© ABB Photo/Shutterstock) | [![Bien gardées !](https://www.bing.com/th?id=OHR.BearProof_FR-FR5220052732_320x240.jpg)](https://www.bing.com/th?id=OHR.BearProof_FR-FR5220052732_UHD.jpg) |
-| 2022-05-18 | Étonnant musée | Musée de Prairiefire à Overland Park, Kansas, États-Unis (© Bernard P. Friel/Universal Images Group via Getty Images) | [![Étonnant musée](https://www.bing.com/th?id=OHR.KansasPrairiefire_FR-FR3805746774_320x240.jpg)](https://www.bing.com/th?id=OHR.KansasPrairiefire_FR-FR3805746774_UHD.jpg) |
+| 2022-08-01 | La capitale corsaire | Le fort national de Saint-Malo à marée haute (© stevanzz/Adobe Photostock) | [![La capitale corsaire](https://www.bing.com/th?id=OHR.Malo_FR-FR8904718960_320x240.jpg)](https://www.bing.com/th?id=OHR.Malo_FR-FR8904718960_UHD.jpg) |
+| 2022-10-30 | C’est l’heure de la chasse | Ours polaire dans la baie d’Hudson, Manitoba, Canada (© Sean Crane/Minden Pictures) | [![C’est l’heure de la chasse](https://www.bing.com/th?id=OHR.SealRiver_FR-FR1987672591_320x240.jpg)](https://www.bing.com/th?id=OHR.SealRiver_FR-FR1987672591_UHD.jpg) |
+| 2022-09-12 | Comme un toucan | Araçari à oreillons roux dans la région du Pantanal au Brésil (© Ana Gram/Shutterstock) | [![Comme un toucan](https://www.bing.com/th?id=OHR.Aracari_FR-FR1154426746_320x240.jpg)](https://www.bing.com/th?id=OHR.Aracari_FR-FR1154426746_UHD.jpg) |
 
 ## ⭐ [Italian (Italy)](bing-UHD-it-IT-2022.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2022-11-01 | Cosa festeggiano questi scheletri? | Scheletri (calacas) travestiti per le celebrazioni del Día de los Muertos in Messico (© Amelia Fuentes Marin/Getty Images) | [![Cosa festeggiano questi scheletri?](https://www.bing.com/th?id=OHR.Calacas_IT-IT0389753487_320x240.jpg)](https://www.bing.com/th?id=OHR.Calacas_IT-IT0389753487_UHD.jpg) |
-| 2022-05-24 | Le Isole Incoronate | Parco Nazionale di Kornati, Croazia (© Anton Petrus/Getty Images) | [![Le Isole Incoronate](https://www.bing.com/th?id=OHR.KornatiNP_IT-IT5661369705_320x240.jpg)](https://www.bing.com/th?id=OHR.KornatiNP_IT-IT5661369705_UHD.jpg) |
-| 2022-11-09 | Guardare, ma non toccare | Riccio comune nel Sussex, in Inghilterra (© Jules Cox/Minden Pictures) | [![Guardare, ma non toccare](https://www.bing.com/th?id=OHR.HedgehogNest_IT-IT8372509232_320x240.jpg)](https://www.bing.com/th?id=OHR.HedgehogNest_IT-IT8372509232_UHD.jpg) |
+| 2022-10-13 | Il più grande cervide esistente | Alce maschio e alce femmina nel Parco Nazionale di Denali, Alaska, USA (© Yva Momatiuk and John Eastcott/Minden Pictures) | [![Il più grande cervide esistente](https://www.bing.com/th?id=OHR.AlaskaMoose_IT-IT1238572311_320x240.jpg)](https://www.bing.com/th?id=OHR.AlaskaMoose_IT-IT1238572311_UHD.jpg) |
+| 2022-12-22 | Luci di Natale nella Città delle Luci | Albero di Natale nelle Galeries Lafayette a Parigi, Francia (© Geoffroy Van der Hasselt/AFP via Getty Images) | [![Luci di Natale nella Città delle Luci](https://www.bing.com/th?id=OHR.TreeGaleriesLafayette_IT-IT0929395790_320x240.jpg)](https://www.bing.com/th?id=OHR.TreeGaleriesLafayette_IT-IT0929395790_UHD.jpg) |
+| 2022-06-14 | Un luogo ricco di arte | Il Met, Metropolitan Museum of Art di New York (© Susanne Pommer/Shutterstock) | [![Un luogo ricco di arte](https://www.bing.com/th?id=OHR.MuseumMile_IT-IT2194407473_320x240.jpg)](https://www.bing.com/th?id=OHR.MuseumMile_IT-IT2194407473_UHD.jpg) |
 
 ## 🌸 [Japanese (Japan)](bing-UHD-ja-JP-2022.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2022-05-31 | トルコの世界遺産 | パムッカレのトラバーチン, トルコ (© bybostanci/Getty Images) | [![トルコの世界遺産](https://www.bing.com/th?id=OHR.TravertineTurkey_JA-JP3795774010_320x240.jpg)](https://www.bing.com/th?id=OHR.TravertineTurkey_JA-JP3795774010_UHD.jpg) |
-| 2022-05-05 | 今日は「こどもの日」 | 大正浪漫夢通りの鯉のぼり, 埼玉 川越市 (© Toa55/iStock/Getty Images Plusc) | [![今日は「こどもの日」](https://www.bing.com/th?id=OHR.ChildrenDay2022_JA-JP1806280876_320x240.jpg)](https://www.bing.com/th?id=OHR.ChildrenDay2022_JA-JP1806280876_UHD.jpg) |
-| 2022-07-18 | 今日は海の日 | 青海島, 山口県 長門市  (© Sean Pavone Photo/Adobe Stock) | [![今日は海の日](https://www.bing.com/th?id=OHR.OmijimaIsland_JA-JP6290388173_320x240.jpg)](https://www.bing.com/th?id=OHR.OmijimaIsland_JA-JP6290388173_UHD.jpg) |
+| 2022-09-13 | 生物の楽園パンタナル | パンタナル自然保護区域の栗耳アラカリ, ブラジル (© Ana Gram/Shutterstock) | [![生物の楽園パンタナル](https://www.bing.com/th?id=OHR.Aracari_JA-JP1883476870_320x240.jpg)](https://www.bing.com/th?id=OHR.Aracari_JA-JP1883476870_UHD.jpg) |
+| 2022-07-28 | ロッキー山脈の夕暮れ | ロングスピーク山, 米国 コロラド州 (© Andrew R. Slaton/Tandem Stills + Motion) | [![ロッキー山脈の夕暮れ](https://www.bing.com/th?id=OHR.LongsPeak_JA-JP5769935793_320x240.jpg)](https://www.bing.com/th?id=OHR.LongsPeak_JA-JP5769935793_UHD.jpg) |
+| 2022-12-26 | 今日は「ボクシング・デー」 | ビバリー・ウェストウッドのブラックミル, 英国 (© Les Gibbon/Alamy) | [![今日は「ボクシング・デー」](https://www.bing.com/th?id=OHR.BeverleyWestwood_JA-JP4358160111_320x240.jpg)](https://www.bing.com/th?id=OHR.BeverleyWestwood_JA-JP4358160111_UHD.jpg) |
 
 ## 🐉 [Simplified Chinese (China)](bing-UHD-zh-CN-2022.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2022-12-05 | 绿意盎然 | 古瓦哈提的竹子，印度阿萨姆邦 (© Page Bazar/500px/Getty Images) | [![绿意盎然](https://www.bing.com/th?id=OHR.BambooTreesIndia_ZH-CN3943852151_320x240.jpg)](https://www.bing.com/th?id=OHR.BambooTreesIndia_ZH-CN3943852151_UHD.jpg) |
-| 2022-05-22 | 我们可以和谐共处 | 伯切尔氏斑马和一只牛白鹭，南非利特弗雷自然保护区 (© Richard Du Toit/Minden Pictures) | [![我们可以和谐共处](https://www.bing.com/th?id=OHR.ZebraEgret_ZH-CN8497454146_320x240.jpg)](https://www.bing.com/th?id=OHR.ZebraEgret_ZH-CN8497454146_UHD.jpg) |
-| 2022-08-31 | 漂在海里的蓝色星星 | 新爱尔兰岛上的蓝指海星，巴布亚新几内亚 (© Jurgen Freund/Minden Pictures) | [![漂在海里的蓝色星星](https://www.bing.com/th?id=OHR.BlueLinckia_ZH-CN1103817183_320x240.jpg)](https://www.bing.com/th?id=OHR.BlueLinckia_ZH-CN1103817183_UHD.jpg) |
+| 2022-09-20 | 海上泰迪熊 | 阿拉斯加州锡特卡海峡的海獭，美国 (© Robert Harding/Offset/Shutterstock) | [![海上泰迪熊](https://www.bing.com/th?id=OHR.SitkaOtters_ZH-CN4715326633_320x240.jpg)](https://www.bing.com/th?id=OHR.SitkaOtters_ZH-CN4715326633_UHD.jpg) |
+| 2022-12-03 | 在艺术天堂追逐夏天 | 迈阿密海滩海洋大道，美国佛罗里达州 (© Matteo Colombo/Getty Images) | [![在艺术天堂追逐夏天](https://www.bing.com/th?id=OHR.MiamiDT_ZH-CN3528760113_320x240.jpg)](https://www.bing.com/th?id=OHR.MiamiDT_ZH-CN3528760113_UHD.jpg) |
+| 2022-11-06 | 跑过纽约五个行政区 | 1990年纽约市马拉松比赛，参赛者穿过韦拉扎诺海峡大桥 (© David Madison/Getty Images) | [![跑过纽约五个行政区](https://www.bing.com/th?id=OHR.MarathonSunday_ZH-CN9833453732_320x240.jpg)](https://www.bing.com/th?id=OHR.MarathonSunday_ZH-CN9833453732_UHD.jpg) |
 

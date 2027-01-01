@@ -1,6 +1,6 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2023
 
-> 最終更新：2027-01-01 08:34:21 UTC
+> 最終更新：2027-01-01 16:47:27 UTC
 
 [de-DE](README-de-DE-2023.md) | [en-CA](README-en-CA-2023.md) | [en-GB](README-en-GB-2023.md) | [en-IN](README-en-IN-2023.md) | [en-US](README-en-US-2023.md) | [fr-FR](README-fr-FR-2023.md) | [it-IT](README-it-IT-2023.md) | [ja-JP](README-ja-JP-2023.md) | [zh-CN](README-zh-CN-2023.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2023-10-02 | Kunst und Architektur, lang lebe die Kultur! | Fondation Louis Vuitton in Bois de Boulogne, Paris, Frankreich (© Atlantide Phototravel/Getty Images) | [![Kunst und Architektur, lang lebe die Kultur!](https://www.bing.com/th?id=OHR.VuittonFoundation_DE-DE1392865865_320x240.jpg)](https://www.bing.com/th?id=OHR.VuittonFoundation_DE-DE1392865865_UHD.jpg) |
-| 2023-10-18 | Sewards Juwel | Kodiak National Wildlife Refuge, Kodiak Island, Alaska, USA (© Ian Shive/Tandem Stills + Motion) | [![Sewards Juwel](https://www.bing.com/th?id=OHR.KodiakAlaska_DE-DE5300220997_320x240.jpg)](https://www.bing.com/th?id=OHR.KodiakAlaska_DE-DE5300220997_UHD.jpg) |
-| 2023-11-09 | Warme, melancholische Herbsttöne | Birken im Herbst, Drammen, Norwegen (© Baac3nes/Getty Images) | [![Warme, melancholische Herbsttöne](https://www.bing.com/th?id=OHR.NorwayBirch_DE-DE9947810365_320x240.jpg)](https://www.bing.com/th?id=OHR.NorwayBirch_DE-DE9947810365_UHD.jpg) |
+| 2023-09-24 | Laufen zur Siegessäule, welch goldene Freude! | Berlin Marathon Skyline mit Sonnenlicht, Berlin (© Matthias Makarinus/Getty Images) | [![Laufen zur Siegessäule, welch goldene Freude!](https://www.bing.com/th?id=OHR.BerlinMarathon_DE-DE4277844553_320x240.jpg)](https://www.bing.com/th?id=OHR.BerlinMarathon_DE-DE4277844553_UHD.jpg) |
+| 2023-09-20 | Wasser, sowohl über als auch unter der Brücke | Römisch inspiriertes Aquädukt, Arkadia Park, Polen (© PATSTOCK/Getty Images) | [![Wasser, sowohl über als auch unter der Brücke](https://www.bing.com/th?id=OHR.ArkadiaPark_DE-DE5332465806_320x240.jpg)](https://www.bing.com/th?id=OHR.ArkadiaPark_DE-DE5332465806_UHD.jpg) |
+| 2023-09-12 | Nächster Halt: der Horizont | Nordsee bei Sonnenuntergang, Norddorf, Insel Amrum, Deutschland (© Frederick Doerschem/Getty Images) | [![Nächster Halt: der Horizont](https://www.bing.com/th?id=OHR.NorthSeaStairs_DE-DE3382163703_320x240.jpg)](https://www.bing.com/th?id=OHR.NorthSeaStairs_DE-DE3382163703_UHD.jpg) |
 
 ## 🍁 [英語（カナダ）](bing-UHD-en-CA-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-10-19 | The untamed North | Kodiak National Wildlife Refuge, Kodiak Island, Alaska (© Ian Shive/Tandem Stills + Motion) | [![The untamed North](https://www.bing.com/th?id=OHR.KodiakAlaska_EN-CA4966075486_320x240.jpg)](https://www.bing.com/th?id=OHR.KodiakAlaska_EN-CA4966075486_UHD.jpg) |
-| 2023-05-19 | Sunlight turning silver to gold | Museo Soumaya, Plaza Carso building, Mexico City, Mexico (© Juan Romero/Alamy) | [![Sunlight turning silver to gold](https://www.bing.com/th?id=OHR.MuseoSoumaya_EN-CA3964967339_320x240.jpg)](https://www.bing.com/th?id=OHR.MuseoSoumaya_EN-CA3964967339_UHD.jpg) |
-| 2023-12-24 | They've got some things to say | Chinstrap penguins, South Sandwich Islands, South Atlantic Ocean (© Jan Vermeer/Minden Pictures) | [![They've got some things to say](https://www.bing.com/th?id=OHR.FestivusPenguins_EN-CA2075026889_320x240.jpg)](https://www.bing.com/th?id=OHR.FestivusPenguins_EN-CA2075026889_UHD.jpg) |
+| 2023-07-29 | A blue-tiful island | San Blas Islands, Panama (© bgremler/Shutterstock) | [![A blue-tiful island](https://www.bing.com/th?id=OHR.SanBlasIslands_EN-CA7027911933_320x240.jpg)](https://www.bing.com/th?id=OHR.SanBlasIslands_EN-CA7027911933_UHD.jpg) |
+| 2023-11-29 | A day to lend a hand | Giant land art fresco by artist Saype in Istanbul, Türkiye (© Chris McGrath/Getty Images) | [![A day to lend a hand](https://www.bing.com/th?id=OHR.HumanKindness_EN-CA5067686988_320x240.jpg)](https://www.bing.com/th?id=OHR.HumanKindness_EN-CA5067686988_UHD.jpg) |
+| 2023-02-02 | The old castle at sunrise | The Château de Pierrefonds in the Oise department of Picardy, France (© Hemis/Alamy) | [![The old castle at sunrise](https://www.bing.com/th?id=OHR.SunriseCastle_EN-CA5828523606_320x240.jpg)](https://www.bing.com/th?id=OHR.SunriseCastle_EN-CA5828523606_UHD.jpg) |
 
 ## 🌹 [英語（イギリス）](bing-UHD-en-GB-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-12-24 | They've got some things to say | Chinstrap penguins, South Sandwich Islands, South Atlantic Ocean (© Jan Vermeer/Minden Pictures) | [![They've got some things to say](https://www.bing.com/th?id=OHR.FestivusPenguins_EN-GB7349626614_320x240.jpg)](https://www.bing.com/th?id=OHR.FestivusPenguins_EN-GB7349626614_UHD.jpg) |
-| 2023-08-29 | Say hello to these halophytes! | Jubail Mangrove Park in Abu Dhabi, United Arab Emirates (© Amazing Aerial Premium/Shutterstock) | [![Say hello to these halophytes!](https://www.bing.com/th?id=OHR.MangrovePark_EN-GB9980790677_320x240.jpg)](https://www.bing.com/th?id=OHR.MangrovePark_EN-GB9980790677_UHD.jpg) |
-| 2023-07-09 | Staying in the loop | Moselle River loop near Kröv, Germany (© Jorg Greuel/Getty Images) | [![Staying in the loop](https://www.bing.com/th?id=OHR.MoselleRiver_EN-GB3282583215_320x240.jpg)](https://www.bing.com/th?id=OHR.MoselleRiver_EN-GB3282583215_UHD.jpg) |
+| 2023-02-10 | What are these beautiful sandy waves? | Lower Antelope Canyon near Page, Arizona (© AZCat/Getty Images) | [![What are these beautiful sandy waves?](https://www.bing.com/th?id=OHR.LowerAntelopeAZ_EN-GB1338080420_320x240.jpg)](https://www.bing.com/th?id=OHR.LowerAntelopeAZ_EN-GB1338080420_UHD.jpg) |
+| 2023-10-13 | Life on the edge | Vieste on the Gargano peninsula, Apulia, Italy (© Pilat666/Getty Images) | [![Life on the edge](https://www.bing.com/th?id=OHR.ViesteItaly_EN-GB3219865518_320x240.jpg)](https://www.bing.com/th?id=OHR.ViesteItaly_EN-GB3219865518_UHD.jpg) |
+| 2023-10-31 | Here's to ravens, evermore | Common raven sitting on a branch (© WildMedia/Shutterstock) | [![Here's to ravens, evermore](https://www.bing.com/th?id=OHR.AutumnRaven_EN-GB8492098807_320x240.jpg)](https://www.bing.com/th?id=OHR.AutumnRaven_EN-GB8492098807_UHD.jpg) |
 
 ## 🦁 [英語（インド）](bing-UHD-en-IN-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-06-18 | Dad on duty | Common tern father with chick, Nickerson Beach, Long Island, New York (© Vicki Jauron, Babylon and Beyond Photography/Getty Images) | [![Dad on duty](https://www.bing.com/th?id=OHR.TernFather_EN-IN9272382806_320x240.jpg)](https://www.bing.com/th?id=OHR.TernFather_EN-IN9272382806_UHD.jpg) |
-| 2023-01-15 | Frosty Finland | Aura River in Turku, Finland (© Jarmo Piironen/Alamy) | [![Frosty Finland](https://www.bing.com/th?id=OHR.Turku_EN-IN9478951244_320x240.jpg)](https://www.bing.com/th?id=OHR.Turku_EN-IN9478951244_UHD.jpg) |
-| 2023-08-29 | Wanna hang with a fungi? | Turkey tail mushroom, Brevard, North Carolina (© Bill Gozansky/Alamy) | [![Wanna hang with a fungi?](https://www.bing.com/th?id=OHR.TurkeyTailMush_EN-IN7925034915_320x240.jpg)](https://www.bing.com/th?id=OHR.TurkeyTailMush_EN-IN7925034915_UHD.jpg) |
+| 2023-08-15 | 76 glorious years of independence | Indian flags selling on Independence Day (© yogesh more/Alamy Stock Photo) | [![76 glorious years of independence](https://www.bing.com/th?id=OHR.IndependenceDay_EN-IN6025298765_320x240.jpg)](https://www.bing.com/th?id=OHR.IndependenceDay_EN-IN6025298765_UHD.jpg) |
+| 2023-07-26 | Say hello to these halophytes! | Jubail Mangrove Park in Abu Dhabi, United Arab Emirates (© Amazing Aerial Premium/Shutterstock) | [![Say hello to these halophytes!](https://www.bing.com/th?id=OHR.MangrovePark_EN-IN3215461598_320x240.jpg)](https://www.bing.com/th?id=OHR.MangrovePark_EN-IN3215461598_UHD.jpg) |
+| 2023-04-09 | Purple bliss as far as the eye can see | Sunrise over misty lavender fields (© Amith Nag Photography/Getty Images Plus) | [![Purple bliss as far as the eye can see](https://www.bing.com/th?id=OHR.Honnavaralavenderfields_EN-IN5301295864_320x240.jpg)](https://www.bing.com/th?id=OHR.Honnavaralavenderfields_EN-IN5301295864_UHD.jpg) |
 
 ## 🗽 [英語（アメリカ合衆国）](bing-UHD-en-US-2023.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2023-06-23 | A world within a world | Amazon rainforest, Peru (© Rhett Ayers Butler/Getty Images) | [![A world within a world](https://www.bing.com/th?id=OHR.PeruAmazon_EN-US1428483038_320x240.jpg)](https://www.bing.com/th?id=OHR.PeruAmazon_EN-US1428483038_UHD.jpg) |
-| 2023-02-20 | Migrating giants | Humpback whales, Maui, Hawaii (© Flip Nicklin/Minden Pictures) | [![Migrating giants](https://www.bing.com/th?id=OHR.MauiWhale_EN-US1928366389_320x240.jpg)](https://www.bing.com/th?id=OHR.MauiWhale_EN-US1928366389_UHD.jpg) |
-| 2023-01-20 | Clouds dance above Sundance | Park City, Utah (© Kruck20/Getty Images) | [![Clouds dance above Sundance](https://www.bing.com/th?id=OHR.SFFParkCity_EN-US1872185938_320x240.jpg)](https://www.bing.com/th?id=OHR.SFFParkCity_EN-US1872185938_UHD.jpg) |
+| 2023-10-18 | Happy Spreadsheet Day! | Ancient carved texts from Persepolis, Iran (© George Hall/Alamy) | [![Happy Spreadsheet Day!](https://www.bing.com/th?id=OHR.SpreadsheetDay_EN-US1385391820_320x240.jpg)](https://www.bing.com/th?id=OHR.SpreadsheetDay_EN-US1385391820_UHD.jpg) |
+| 2023-04-02 | Hoppy National Frog Month! | Javan tree frog (© kuritafsheen/Getty Images) | [![Hoppy National Frog Month!](https://www.bing.com/th?id=OHR.FrogMonth_EN-US6861485456_320x240.jpg)](https://www.bing.com/th?id=OHR.FrogMonth_EN-US6861485456_UHD.jpg) |
+| 2023-11-10 | Shades of autumn | Birch trees in autumn, Drammen, Norway (© Baac3nes/Getty Images) | [![Shades of autumn](https://www.bing.com/th?id=OHR.NorwayBirch_EN-US7497125692_320x240.jpg)](https://www.bing.com/th?id=OHR.NorwayBirch_EN-US7497125692_UHD.jpg) |
 
 ## 🐓 [フランス語（フランス）](bing-UHD-fr-FR-2023.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2023-08-17 | Un drôle de lézard ! | Petit gecko sur une feuille (© Darren Greenwood/Alamy) | [![Un drôle de lézard !](https://www.bing.com/th?id=OHR.GeckoLeaf_FR-FR6760407712_320x240.jpg)](https://www.bing.com/th?id=OHR.GeckoLeaf_FR-FR6760407712_UHD.jpg) |
-| 2023-08-16 | La clé des îles Keys | Pont Seven Mile à Key West, Floride, États-Unis (© Evgeny Vasenev/Cavan Images) | [![La clé des îles Keys](https://www.bing.com/th?id=OHR.KeyWestBridge_FR-FR4621663062_320x240.jpg)](https://www.bing.com/th?id=OHR.KeyWestBridge_FR-FR4621663062_UHD.jpg) |
-| 2023-08-12 | Si grands et pourtant si gentils ! | Famille d'éléphants dans le parc national d'Amboseli, Kenya (© Ibrahim Suha Derbent/Getty Images) | [![Si grands et pourtant si gentils !](https://www.bing.com/th?id=OHR.ThreeElephants_FR-FR3390909950_320x240.jpg)](https://www.bing.com/th?id=OHR.ThreeElephants_FR-FR3390909950_UHD.jpg) |
+| 2023-09-12 | Le ciel, le soleil et la mer… | Mer du Nord au coucher du soleil, Norddorf, île d'Amrum, Allemagne (© Frederick Doerschem/Getty Images) | [![Le ciel, le soleil et la mer…](https://www.bing.com/th?id=OHR.NorthSeaStairs_FR-FR5596287434_320x240.jpg)](https://www.bing.com/th?id=OHR.NorthSeaStairs_FR-FR5596287434_UHD.jpg) |
+| 2023-02-12 | Prêt pour l’atterrissage ! | Fou à pieds bleus, îles Galapagos, Équateur  (© Tui De Roy/Minden Pictures) | [![Prêt pour l’atterrissage !](https://www.bing.com/th?id=OHR.BoobyDarwinDay_FR-FR4290662221_320x240.jpg)](https://www.bing.com/th?id=OHR.BoobyDarwinDay_FR-FR4290662221_UHD.jpg) |
+| 2023-02-03 | Le Carnaval au grand froid ! | Chateau de Frontenac, Ville de Québec, Canada (© Romiana Lee/Shutterstock) | [![Le Carnaval au grand froid !](https://www.bing.com/th?id=OHR.QuebecFrontenac_FR-FR6676029003_320x240.jpg)](https://www.bing.com/th?id=OHR.QuebecFrontenac_FR-FR6676029003_UHD.jpg) |
 
 ## ⭐ [イタリア語（イタリア）](bing-UHD-it-IT-2023.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2023-11-05 | Un posto davvero tranquillo | Formazione di quarzite, Playa del Silencio, Spagna (© Jean-Philippe Delobelle/Minden Pictures) | [![Un posto davvero tranquillo](https://www.bing.com/th?id=OHR.SilencioSpain_IT-IT5372993928_320x240.jpg)](https://www.bing.com/th?id=OHR.SilencioSpain_IT-IT5372993928_UHD.jpg) |
-| 2023-05-15 | Un'isola crocevia di culture | Morro Jable e Playa del Matorral, Fuerteventura, Isole Canarie (© Gavin Hellier/Getty Images) | [![Un'isola crocevia di culture](https://www.bing.com/th?id=OHR.MorroJable_IT-IT8361270560_320x240.jpg)](https://www.bing.com/th?id=OHR.MorroJable_IT-IT8361270560_UHD.jpg) |
-| 2023-09-19 | Vediamo chi mangia più cannoli! | Festa di San Gennaro a Mulberry Street, Little Italy, New York (© Philip Scalia/Alamy Stock Photo) | [![Vediamo chi mangia più cannoli!](https://www.bing.com/th?id=OHR.SanGennaroMulberry_IT-IT4580164437_320x240.jpg)](https://www.bing.com/th?id=OHR.SanGennaroMulberry_IT-IT4580164437_UHD.jpg) |
+| 2023-05-22 | Dove si trova questa foresta? | Vulcano Arenal, Monteverde, Costa Rica  (© Kevin Wells/Getty Images) | [![Dove si trova questa foresta?](https://www.bing.com/th?id=OHR.BiodiverseCostaRica_IT-IT0869035242_320x240.jpg)](https://www.bing.com/th?id=OHR.BiodiverseCostaRica_IT-IT0869035242_UHD.jpg) |
+| 2023-10-20 | Con calma e per piacere! | Piccolo di bradipo pigmeo a tre dita, Isola Escudo de Veraguas, Panama (© Suzi Eszterhas/Minden Pictures) | [![Con calma e per piacere!](https://www.bing.com/th?id=OHR.PygmySloth_IT-IT6815817585_320x240.jpg)](https://www.bing.com/th?id=OHR.PygmySloth_IT-IT6815817585_UHD.jpg) |
+| 2023-05-27 | Che tipo di piante sono queste? | La vita delle piante in Namibia (© Fotofeeling/DEEPOL by plainpicture) | [![Che tipo di piante sono queste?](https://www.bing.com/th?id=OHR.AloeDichotomum_IT-IT2593431941_320x240.jpg)](https://www.bing.com/th?id=OHR.AloeDichotomum_IT-IT2593431941_UHD.jpg) |
 
 ## 🌸 [日本語（日本）](bing-UHD-ja-JP-2023.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2023-12-16 | ライトアップされたギルドハウス | グラン・プラス, ベルギー ブリュッセル (© Richard Taylor/Sime/eStock Photo) | [![ライトアップされたギルドハウス](https://www.bing.com/th?id=OHR.GrandPlaceXmas_JA-JP8582950407_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandPlaceXmas_JA-JP8582950407_UHD.jpg) |
-| 2023-07-07 | 今日は七夕 | 燕岳の星空, 長野県 (© Nuttapoom Amornpashara/Getty Images) | [![今日は七夕](https://www.bing.com/th?id=OHR.Tanabata2023_JA-JP8370002660_320x240.jpg)](https://www.bing.com/th?id=OHR.Tanabata2023_JA-JP8370002660_UHD.jpg) |
-| 2023-05-22 | 今日は国際生物多様性の日 | アレナル火山, コスタリカ (© Kevin Wells/Getty Images) | [![今日は国際生物多様性の日](https://www.bing.com/th?id=OHR.BiodiverseCostaRica_JA-JP1077467676_320x240.jpg)](https://www.bing.com/th?id=OHR.BiodiverseCostaRica_JA-JP1077467676_UHD.jpg) |
+| 2023-06-07 | 砂漠にある神秘的な遺跡 | チャコ文化国立歴史公園, 米国 ニューメキシコ州 (© Ian Shive/Tandem Stills + Motion) | [![砂漠にある神秘的な遺跡](https://www.bing.com/th?id=OHR.ChacoCulture_JA-JP9246689243_320x240.jpg)](https://www.bing.com/th?id=OHR.ChacoCulture_JA-JP9246689243_UHD.jpg) |
+| 2023-11-15 | 今日は七五三 | 七五三の絵馬 (© 222studio/Shutterstock) | [![今日は七五三](https://www.bing.com/th?id=OHR.ShichiGoSan2023_JA-JP6423389600_320x240.jpg)](https://www.bing.com/th?id=OHR.ShichiGoSan2023_JA-JP6423389600_UHD.jpg) |
+| 2023-06-29 | 今日は国際熱帯デー | バニャック諸島, インドネシア (© fbxx/Getty Images) | [![今日は国際熱帯デー](https://www.bing.com/th?id=OHR.BanyakIslands_JA-JP5494773758_320x240.jpg)](https://www.bing.com/th?id=OHR.BanyakIslands_JA-JP5494773758_UHD.jpg) |
 
 ## 🐉 [簡体字中国語（中国）](bing-UHD-zh-CN-2023.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2023-08-24 | 自然“鳍”观 | 鲨鱼鳍湾，达文波特，加利福尼亚州，美国 (© Jeff Lewis/Tandem Stills + Motion) | [![自然“鳍”观](https://www.bing.com/th?id=OHR.SharkFinCove_ZH-CN4952934195_320x240.jpg)](https://www.bing.com/th?id=OHR.SharkFinCove_ZH-CN4952934195_UHD.jpg) |
-| 2023-09-03 | 高耸入云 | 曼哈顿鸟瞰图，纽约市，美国 (© Wojtek Zagorski/Getty Images) | [![高耸入云](https://www.bing.com/th?id=OHR.ManhattanAerial_ZH-CN0036686873_320x240.jpg)](https://www.bing.com/th?id=OHR.ManhattanAerial_ZH-CN0036686873_UHD.jpg) |
-| 2023-09-27 | 缓慢平稳地攀登悬崖 | 克虏伯路，卡普里岛，意大利 (© Mikolaj Niemczewski/Shutterstock) | [![缓慢平稳地攀登悬崖](https://www.bing.com/th?id=OHR.CapriKrupp_ZH-CN6893334288_320x240.jpg)](https://www.bing.com/th?id=OHR.CapriKrupp_ZH-CN6893334288_UHD.jpg) |
+| 2023-11-29 | 童话中的城堡 | 什未林湖上的什未林城堡，梅克伦堡-前波美拉尼亚州，德国 (© Hannes Wendt/Shutterstock) | [![童话中的城堡](https://www.bing.com/th?id=OHR.SchwerinerSchloss_ZH-CN2390476345_320x240.jpg)](https://www.bing.com/th?id=OHR.SchwerinerSchloss_ZH-CN2390476345_UHD.jpg) |
+| 2023-12-24 | 多么可爱的树枝啊！ | 市政厅广场，塔尔图，爱沙尼亚 (© Westend61/Getty Images) | [![多么可爱的树枝啊！](https://www.bing.com/th?id=OHR.EstoniaXmasEve_ZH-CN5870799404_320x240.jpg)](https://www.bing.com/th?id=OHR.EstoniaXmasEve_ZH-CN5870799404_UHD.jpg) |
+| 2023-10-12 | 趁热打铁，勿失良机！ | 帕卢斯地区的老谷仓和油菜田，爱达荷州，美国 (© Terry Eggers/Getty Images) | [![趁热打铁，勿失良机！](https://www.bing.com/th?id=OHR.IdahoBarn_ZH-CN6472682534_320x240.jpg)](https://www.bing.com/th?id=OHR.IdahoBarn_ZH-CN6472682534_UHD.jpg) |
 
