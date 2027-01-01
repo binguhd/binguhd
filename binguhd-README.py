@@ -1,6 +1,6 @@
-# binguhd-README-0.1.0.py
+# binguhd-README-0.1.1.py
 # github.com/shenjuexiao
-# 20261116
+# 20270102
 
 # binguhd-README.py
 #!/usr/bin/env python3
@@ -29,7 +29,7 @@ from pathlib import Path
 # ---------------------------------------------------------------- 常量配置
 
 MKTS = ["de-DE", "en-CA", "en-GB", "en-IN", "en-US", "fr-FR", "it-IT", "ja-JP", "zh-CN"]
-YEARS = [2026, 2025, 2024, 2023, 2022]
+YEARS = [2027, 2026, 2025, 2024, 2023, 2022]
 
 H1 = {
     "de-DE": "Bing-Tägliches Hintergrundbild",
