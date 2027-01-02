@@ -1,6 +1,6 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2022
 
-> 最后更新：2027-01-01 16:47:28 UTC
+> 最后更新：2027-01-02 04:51:11 UTC
 
 [de-DE](README-de-DE-2022.md) | [en-CA](README-en-CA-2022.md) | [en-GB](README-en-GB-2022.md) | [en-IN](README-en-IN-2022.md) | [en-US](README-en-US-2022.md) | [fr-FR](README-fr-FR-2022.md) | [it-IT](README-it-IT-2022.md) | [ja-JP](README-ja-JP-2022.md) | [zh-CN](README-zh-CN-2022.md)
 
@@ -8,71 +8,71 @@
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
-| 2022-08-03 | Grüne Perle an der Ostsee | Boote im Fischereihafen, Boltenhagen, Mecklenburg-Vorpommern (© iStock/Getty Images) | [![Grüne Perle an der Ostsee](https://www.bing.com/th?id=OHR.BoltenhagenBoote_DE-DE0219277516_320x240.jpg)](https://www.bing.com/th?id=OHR.BoltenhagenBoote_DE-DE0219277516_UHD.jpg) |
-| 2022-06-28 | Eine Oase in einem Meer aus Sand | Eine alte Kasbah in der Region Tafilalet, Marokko (© José Antonio Moreno/age fotostock) | [![Eine Oase in einem Meer aus Sand](https://www.bing.com/th?id=OHR.TafilaletOasis_DE-DE0997469504_320x240.jpg)](https://www.bing.com/th?id=OHR.TafilaletOasis_DE-DE0997469504_UHD.jpg) |
-| 2022-11-05 | Spiegelbild einer stilvollen Vergangenheit | Tigh Mor Trossachs am Loch Achray, Schottland, Vereinigtes Königreich (© Fortunato Gatto/eStock Photo) | [![Spiegelbild einer stilvollen Vergangenheit](https://www.bing.com/th?id=OHR.Trossachs_DE-DE4865527631_320x240.jpg)](https://www.bing.com/th?id=OHR.Trossachs_DE-DE4865527631_UHD.jpg) |
+| 2022-08-20 | Retten und feiern Sie die Honigbienen | Bienenstöcke im Biosphärenreservat Muniellos, Provinz Asturien, Spanien (© ABB Photo/Shutterstock) | [![Retten und feiern Sie die Honigbienen](https://www.bing.com/th?id=OHR.BearProof_DE-DE4987066662_320x240.jpg)](https://www.bing.com/th?id=OHR.BearProof_DE-DE4987066662_UHD.jpg) |
+| 2022-10-20 | Gemeinsam abhängen | Hoffmann-Zweifingerfaultier-Weibchen mit seinem Jungen, Puerto Viejo de Talamanca, Provinz Limon, Costa Rica (© Suzi Eszterhas/Minden Pictures) | [![Gemeinsam abhängen](https://www.bing.com/th?id=OHR.SlothDay_DE-DE7576250530_320x240.jpg)](https://www.bing.com/th?id=OHR.SlothDay_DE-DE7576250530_UHD.jpg) |
+| 2022-05-23 | Ein schöner Tag zum Schwimmen | Florida-Rotbauch-Schmuckschildkröte, Rainbow Springs State Park, Florida, USA (© Michel Roggo/Minden Pictures) | [![Ein schöner Tag zum Schwimmen](https://www.bing.com/th?id=OHR.RedBellied_DE-DE1213803488_320x240.jpg)](https://www.bing.com/th?id=OHR.RedBellied_DE-DE1213803488_UHD.jpg) |
 
 ## 🍁 [英语（加拿大）](bing-UHD-en-CA-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-12-17 | Let there be lights! | Holiday lights in the Atlanta Botanical Garden in Georgia (© Natalia Kuzmina/Alamy) | [![Let there be lights!](https://www.bing.com/th?id=OHR.AtlantaLights_EN-CA7409224831_320x240.jpg)](https://www.bing.com/th?id=OHR.AtlantaLights_EN-CA7409224831_UHD.jpg) |
-| 2022-05-23 | We can all just get along | A Burchell's zebra and a cattle egret at the Rietvlei Nature Reserve in South Africa (© Richard Du Toit/Minden Pictures) | [![We can all just get along](https://www.bing.com/th?id=OHR.ZebraEgret_EN-CA1583825916_320x240.jpg)](https://www.bing.com/th?id=OHR.ZebraEgret_EN-CA1583825916_UHD.jpg) |
-| 2022-07-05 | An engineering marvel | A train crossing the Sharavati Bridge in Karnataka, India (© Amith Nag Photography/Getty Images) | [![An engineering marvel](https://www.bing.com/th?id=OHR.SharavatiBridge_EN-CA1959630456_320x240.jpg)](https://www.bing.com/th?id=OHR.SharavatiBridge_EN-CA1959630456_UHD.jpg) |
+| 2022-06-17 | Bridging past and present | Seungseon Bridge at Seonam Temple in Jogyesan Provincial Park, South Korea (© Aaron Choi/Getty Images) | [![Bridging past and present](https://www.bing.com/th?id=OHR.SeonamTemple_EN-CA3734883778_320x240.jpg)](https://www.bing.com/th?id=OHR.SeonamTemple_EN-CA3734883778_UHD.jpg) |
+| 2022-08-04 | You might be a red-necked grebe if… | Red-necked grebes in Germany (© Edo van Uchelen/Minden Pictures) | [![You might be a red-necked grebe if…](https://www.bing.com/th?id=OHR.RedneckedGrebe_EN-CA4181460213_320x240.jpg)](https://www.bing.com/th?id=OHR.RedneckedGrebe_EN-CA4181460213_UHD.jpg) |
+| 2022-12-26 | Have a merry little Christmas | Miniature holiday scene in Strasbourg, France (© Kavalenkava Volha/Alamy) | [![Have a merry little Christmas](https://www.bing.com/th?id=OHR.ChristmasSouvenir_EN-CA9634295717_320x240.jpg)](https://www.bing.com/th?id=OHR.ChristmasSouvenir_EN-CA9634295717_UHD.jpg) |
 
 ## 🌹 [英语（英国）](bing-UHD-en-GB-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-07-19 | Guarding the pass | Dolbadarn Castle at the base of the Llanberis Pass, Snowdonia (© Viktoria Rodriguez/Getty Images) | [![Guarding the pass](https://www.bing.com/th?id=OHR.DolbadarnCastle_EN-GB9477094252_320x240.jpg)](https://www.bing.com/th?id=OHR.DolbadarnCastle_EN-GB9477094252_UHD.jpg) |
-| 2022-11-09 | Launching hopes and prayers | Sky lanterns take flight during the Yi Peng Festival in Chiang Mai, Thailand (© Suttipong Sutiratanachai/Getty Images) | [![Launching hopes and prayers](https://www.bing.com/th?id=OHR.YiPeng_EN-GB1679352084_320x240.jpg)](https://www.bing.com/th?id=OHR.YiPeng_EN-GB1679352084_UHD.jpg) |
-| 2022-11-11 | Lighting up the Badlands | Rock formations in Badlands National Park during a lightning storm, South Dakota, USA (© DEEPOL by plainpicture) | [![Lighting up the Badlands](https://www.bing.com/th?id=OHR.BadLightning_EN-GB7102993068_320x240.jpg)](https://www.bing.com/th?id=OHR.BadLightning_EN-GB7102993068_UHD.jpg) |
+| 2022-12-20 | A berry merry Christmas | A northern cardinal perched in a common winterberry bush in Marion County, Illinois, USA (© Richard and Susan Day/Danita Delimont) | [![A berry merry Christmas](https://www.bing.com/th?id=OHR.WinterberryBush_EN-GB5414181356_320x240.jpg)](https://www.bing.com/th?id=OHR.WinterberryBush_EN-GB5414181356_UHD.jpg) |
+| 2022-09-08 | What returned to this city 500 years ago? | View of the city from the Setas de Sevilla (Metropol Parasol) in Seville, Spain (© LucVi/Shutterstock) | [![What returned to this city 500 years ago?](https://www.bing.com/th?id=OHR.CircumnavigationAnni_EN-GB9292179863_320x240.jpg)](https://www.bing.com/th?id=OHR.CircumnavigationAnni_EN-GB9292179863_UHD.jpg) |
+| 2022-10-05 | Single file, please! | Caribbean flamingos, Ría Lagartos Biosphere Reserve, Yucatán Peninsula, Mexico (© Claudio Contreras/Minden Pictures) | [![Single file, please!](https://www.bing.com/th?id=OHR.FlamingoTeacher_EN-GB3707259710_320x240.jpg)](https://www.bing.com/th?id=OHR.FlamingoTeacher_EN-GB3707259710_UHD.jpg) |
 
 ## 🦁 [英语（印度）](bing-UHD-en-IN-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-07-12 | An engineering marvel | A train crossing the Sharavati Bridge in Karnataka, India (© Amith Nag Photography/Getty Images) | [![An engineering marvel](https://www.bing.com/th?id=OHR.SharavatiBridge_EN-IN9940079868_320x240.jpg)](https://www.bing.com/th?id=OHR.SharavatiBridge_EN-IN9940079868_UHD.jpg) |
-| 2022-07-02 | We’ve made it to Halfway Day! | Aerial of a road separating two lakes in the Scottish Highlands (© Abstract Aerial Art/Getty Images) | [![We’ve made it to Halfway Day!](https://www.bing.com/th?id=OHR.HalfwayDay_EN-IN0793874970_320x240.jpg)](https://www.bing.com/th?id=OHR.HalfwayDay_EN-IN0793874970_UHD.jpg) |
-| 2022-12-04 | Honouring the valiant heroes | Indian Navy sailors doing rehearsal for Navy Day celebrations in Mumbai, India (© Punit Paranjpe/AFP via Getty Images) | [![Honouring the valiant heroes](https://www.bing.com/th?id=OHR.IndianNavyDay_EN-IN3784147092_320x240.jpg)](https://www.bing.com/th?id=OHR.IndianNavyDay_EN-IN3784147092_UHD.jpg) |
+| 2022-08-16 | Ready for a thrill ride | The Great White Roller Coaster at Wildwood, New Jersey (© John Van Decker/Alamy) | [![Ready for a thrill ride](https://www.bing.com/th?id=OHR.GreatWhiteRoller_EN-IN6888877480_320x240.jpg)](https://www.bing.com/th?id=OHR.GreatWhiteRoller_EN-IN6888877480_UHD.jpg) |
+| 2022-09-09 | The other great barrier reef | Forested reef, Blue Hole National Monument, Belize (© Tom Till/Alamy) | [![The other great barrier reef](https://www.bing.com/th?id=OHR.BHNMBelize_EN-IN2914788416_320x240.jpg)](https://www.bing.com/th?id=OHR.BHNMBelize_EN-IN2914788416_UHD.jpg) |
+| 2022-09-04 | The Riviera of India | Arambol Beach in Goa, India (© Ben Pipe/Alamy) | [![The Riviera of India](https://www.bing.com/th?id=OHR.ArambolBeach_EN-IN5435187663_320x240.jpg)](https://www.bing.com/th?id=OHR.ArambolBeach_EN-IN5435187663_UHD.jpg) |
 
 ## 🗽 [英语（美国）](bing-UHD-en-US-2022.md)
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
-| 2022-12-29 | A life-size snow globe | Maloja, Switzerland (© Roberto Moiola/Getty) | [![A life-size snow globe](https://www.bing.com/th?id=OHR.ChiesaBianca_EN-US6649530996_320x240.jpg)](https://www.bing.com/th?id=OHR.ChiesaBianca_EN-US6649530996_UHD.jpg) |
-| 2022-06-25 | Underwater underground | Scuba diver exploring the underwater cenotes near Puerto Aventuras, Mexico (© Extreme Photographer/Getty Images) | [![Underwater underground](https://www.bing.com/th?id=OHR.CenoteDiver_EN-US7458460864_320x240.jpg)](https://www.bing.com/th?id=OHR.CenoteDiver_EN-US7458460864_UHD.jpg) |
-| 2022-08-30 | The sea that acts like a lake | Baltic Sea in Estonia (© fotoman-kharkov/Getty Images) | [![The sea that acts like a lake](https://www.bing.com/th?id=OHR.EstoniaBaltic_EN-US6923966670_320x240.jpg)](https://www.bing.com/th?id=OHR.EstoniaBaltic_EN-US6923966670_UHD.jpg) |
+| 2022-05-27 | How's the air up there? | Hanging bridge in the Monteverde Cloud Forest Reserve, Costa Rica (© Dmitriy Burlakov/Getty Images) | [![How's the air up there?](https://www.bing.com/th?id=OHR.Monteverde_EN-US9503031199_320x240.jpg)](https://www.bing.com/th?id=OHR.Monteverde_EN-US9503031199_UHD.jpg) |
+| 2022-12-03 | Preserving Alaska's natural beauty | Tlikakila River Delta in Lake Clark National Park, Alaska (© Dawn Wilson Photography/Getty Images) | [![Preserving Alaska's natural beauty](https://www.bing.com/th?id=OHR.BraidedRiverDelta_EN-US0693594934_320x240.jpg)](https://www.bing.com/th?id=OHR.BraidedRiverDelta_EN-US0693594934_UHD.jpg) |
+| 2022-08-03 | Take the trail more traveled by | The Hickman Bridge at Capitol Reef National Park, Utah (© Tim Fitzharris/Minden Pictures) | [![Take the trail more traveled by](https://www.bing.com/th?id=OHR.HickmanBridge_EN-US1087333208_320x240.jpg)](https://www.bing.com/th?id=OHR.HickmanBridge_EN-US1087333208_UHD.jpg) |
 
 ## 🐓 [法语（法国）](bing-UHD-fr-FR-2022.md)
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
-| 2022-06-11 | Vroum, Vroum ! | Action au lever du soleil sur le Circuit des 24h en septembre 2020 au Mans (© Photo by James Moy Photography/Getty Images) | [![Vroum, Vroum !](https://www.bing.com/th?id=OHR.LeMans_FR-FR2807860617_320x240.jpg)](https://www.bing.com/th?id=OHR.LeMans_FR-FR2807860617_UHD.jpg) |
-| 2022-09-02 | Action ! | Les planches de Deauville et les cabines aux noms de personnalités du cinéma américain, Calvados (© Rene Mattes/mauritius images GmbH/Alamy Stock Photo) | [![Action !](https://www.bing.com/th?id=OHR.USFilmFestival_FR-FR9093073298_320x240.jpg)](https://www.bing.com/th?id=OHR.USFilmFestival_FR-FR9093073298_UHD.jpg) |
-| 2022-09-07 | Le musée de Demain | Le musée de Demain à Rio de Janeiro, Brésil (© Nido Huebl/Shutterstock) | [![Le musée de Demain](https://www.bing.com/th?id=OHR.MuseudoAmanha_FR-FR1189585672_320x240.jpg)](https://www.bing.com/th?id=OHR.MuseudoAmanha_FR-FR1189585672_UHD.jpg) |
+| 2022-05-30 | Château sur l’Ardèche | L’Ardèche et le village de Vogüé au coucher du soleil (© JeanLucIchard/Shutterstock) | [![Château sur l’Ardèche](https://www.bing.com/th?id=OHR.SunsetVillage_FR-FR6099215834_320x240.jpg)](https://www.bing.com/th?id=OHR.SunsetVillage_FR-FR6099215834_UHD.jpg) |
+| 2022-06-24 | Réserve d’eau pure | Plongeur explorant un cénote près de Puerto Aventuras au Mexique (© Extreme Photographer/Getty Images) | [![Réserve d’eau pure](https://www.bing.com/th?id=OHR.CenoteDiver_FR-FR2421200815_320x240.jpg)](https://www.bing.com/th?id=OHR.CenoteDiver_FR-FR2421200815_UHD.jpg) |
+| 2022-07-07 | Un phare aux mille facettes | Phare Heceta Head, Florence, Oregon, USA (© Tom Schwabel/Tandem Stills + Motion) | [![Un phare aux mille facettes](https://www.bing.com/th?id=OHR.HecetaHead_FR-FR1420463940_320x240.jpg)](https://www.bing.com/th?id=OHR.HecetaHead_FR-FR1420463940_UHD.jpg) |
 
 ## ⭐ [意大利语（意大利）](bing-UHD-it-IT-2022.md)
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
-| 2022-07-05 | Una passeggiata sul lungotevere vaticano | Ponte Sant'Angelo, Roma (© Tom Nagy/Gallery Stock) | [![Una passeggiata sul lungotevere vaticano](https://www.bing.com/th?id=OHR.PontesantangeloRome_IT-IT1719155933_320x240.jpg)](https://www.bing.com/th?id=OHR.PontesantangeloRome_IT-IT1719155933_UHD.jpg) |
-| 2022-08-31 | Qui si è fermato Carlo Magno | Castello di Sammezzano, Reggello in provincia di Firenze (© Reflex Life/Shutterstock) | [![Qui si è fermato Carlo Magno](https://www.bing.com/th?id=OHR.SammezzanoCastle_IT-IT8448002045_320x240.jpg)](https://www.bing.com/th?id=OHR.SammezzanoCastle_IT-IT8448002045_UHD.jpg) |
-| 2022-08-18 | Surströmming Day | Isola di Källö-Knippla nell'arcipelago di Göteborg, Svezia (© Martin Wahlborg/Getty Images) | [![Surströmming Day](https://www.bing.com/th?id=OHR.SourHerring_IT-IT5358376764_320x240.jpg)](https://www.bing.com/th?id=OHR.SourHerring_IT-IT5358376764_UHD.jpg) |
+| 2022-09-30 | Giganti dell'Oceano Antartico | Una balena franca australe che si immerge nel Golfo Nuevo vicino alla penisola di Valdes, in Argentina (© Gabriel Rojo/Minden Pictures) | [![Giganti dell'Oceano Antartico](https://www.bing.com/th?id=OHR.EubalaenaAustralis_IT-IT6732904295_320x240.jpg)](https://www.bing.com/th?id=OHR.EubalaenaAustralis_IT-IT6732904295_UHD.jpg) |
+| 2022-10-14 | La porta d'ingresso della penisola iberica | Cascata sul Rio Arazas nel Parco Nazionale di Ordesa e Monte Perdido, Pirenei, Spagna (© David Santiago Garcia/Cavan Images) | [![La porta d'ingresso della penisola iberica](https://www.bing.com/th?id=OHR.RioArazas_IT-IT1511444344_320x240.jpg)](https://www.bing.com/th?id=OHR.RioArazas_IT-IT1511444344_UHD.jpg) |
+| 2022-12-16 | Bambi, il capriolo più famoso del mondo | Roe deer nestled in the snowy forest, Sesto, Pusteria valley, dolomites, Trentino Alto Adige (© Federica Cattaruzzi/Sime/eStock Photo) | [![Bambi, il capriolo più famoso del mondo](https://www.bing.com/th?id=OHR.RoeTrentino_IT-IT7379688058_320x240.jpg)](https://www.bing.com/th?id=OHR.RoeTrentino_IT-IT7379688058_UHD.jpg) |
 
 ## 🌸 [日语（日本）](bing-UHD-ja-JP-2022.md)
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
-| 2022-07-09 | 今日はジェットコースターの日 | シャンバラ・ジェットコースター, スペイン, コスタ・ドラダ (© Joaquim F. P./Getty Images) | [![今日はジェットコースターの日](https://www.bing.com/th?id=OHR.PortAventura_JA-JP0720127309_320x240.jpg)](https://www.bing.com/th?id=OHR.PortAventura_JA-JP0720127309_UHD.jpg) |
-| 2022-07-16 | 米国の野鳥とヒマワリ | オウゴンヒワとヒマワリ, 米国 サウスカロライナ州 (© Teresa Kopec/Getty Images) | [![米国の野鳥とヒマワリ](https://www.bing.com/th?id=OHR.AmericanGoldfinch_JA-JP6087714657_320x240.jpg)](https://www.bing.com/th?id=OHR.AmericanGoldfinch_JA-JP6087714657_UHD.jpg) |
-| 2022-05-17 | 聖なる谷の、インカ帝国の塩田 | マラス塩田, ペルー ウルバンバの谷 (© Fotofeeling/Westend61 on Offset/Shutterstock) | [![聖なる谷の、インカ帝国の塩田](https://www.bing.com/th?id=OHR.SaltPondsMaras_JA-JP9424623100_320x240.jpg)](https://www.bing.com/th?id=OHR.SaltPondsMaras_JA-JP9424623100_UHD.jpg) |
+| 2022-08-12 | 今日は世界ゾウの日 | アフリカゾウの群れ, ケニア  (© Shutterstock) | [![今日は世界ゾウの日](https://www.bing.com/th?id=OHR.AmboseliElephants_JA-JP6192441570_320x240.jpg)](https://www.bing.com/th?id=OHR.AmboseliElephants_JA-JP6192441570_UHD.jpg) |
+| 2022-08-03 | ドイツの水鳥 | アカエリカイツブリ, ドイツ (© Edo van Uchelen/Minden Pictures) | [![ドイツの水鳥](https://www.bing.com/th?id=OHR.RedneckedGrebe_JA-JP7582341985_320x240.jpg)](https://www.bing.com/th?id=OHR.RedneckedGrebe_JA-JP7582341985_UHD.jpg) |
+| 2022-05-23 | 今日は「世界カメの日」 | レインボースプリングスのフロリダアカハラガメ, 米国 (© Michel Roggo/Minden Pictures) | [![今日は「世界カメの日」](https://www.bing.com/th?id=OHR.RedBellied_JA-JP2317036610_320x240.jpg)](https://www.bing.com/th?id=OHR.RedBellied_JA-JP2317036610_UHD.jpg) |
 
 ## 🐉 [简体中文（中国）](bing-UHD-zh-CN-2022.md)
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
-| 2022-12-09 | 这些古老的动物是什么？ | 多弗勒山-松达尔国家公园的麝牛与她的宝宝，挪威 (© Robert Haasmann/Minden Pictures) | [![这些古老的动物是什么？](https://www.bing.com/th?id=OHR.NorwayMuskox_ZH-CN6137934745_320x240.jpg)](https://www.bing.com/th?id=OHR.NorwayMuskox_ZH-CN6137934745_UHD.jpg) |
-| 2022-06-29 | 在热带，陆地与海洋热情相拥 | 攀牙湾安达曼海的红树林，泰国 (© Ratnakorn Piyasirisorost/Getty Images) | [![在热带，陆地与海洋热情相拥](https://www.bing.com/th?id=OHR.PhangNgaBay_ZH-CN9408705933_320x240.jpg)](https://www.bing.com/th?id=OHR.PhangNgaBay_ZH-CN9408705933_UHD.jpg) |
-| 2022-07-20 | 人类迈出的一大步 | 一组月相照片 (© Delpixart/Getty Images) | [![人类迈出的一大步](https://www.bing.com/th?id=OHR.MoonPhases_ZH-CN3779272016_320x240.jpg)](https://www.bing.com/th?id=OHR.MoonPhases_ZH-CN3779272016_UHD.jpg) |
+| 2022-11-19 | 历经百年的锡安国家公园 | 犹他州锡安国家公园的维尔京河，美国 (© Jonathan Ross/Getty) | [![历经百年的锡安国家公园](https://www.bing.com/th?id=OHR.ZNPVR_ZH-CN0123954914_320x240.jpg)](https://www.bing.com/th?id=OHR.ZNPVR_ZH-CN0123954914_UHD.jpg) |
+| 2022-10-21 | 美国南部的别样秋景 | 秋季的落羽杉，美国佐治亚州 (© Chris Moore/Tandem Stills + Motion) | [![美国南部的别样秋景](https://www.bing.com/th?id=OHR.GeorgiaCypress_ZH-CN3705257154_320x240.jpg)](https://www.bing.com/th?id=OHR.GeorgiaCypress_ZH-CN3705257154_UHD.jpg) |
+| 2022-04-28 | 庆祝漫游权 | 大脊山，英格兰峰区国家公园 (© John Finney Photography/Moment/Getty Images) | [![庆祝漫游权](https://www.bing.com/th?id=OHR.GreatRidge_ZH-CN6165605288_320x240.jpg)](https://www.bing.com/th?id=OHR.GreatRidge_ZH-CN6165605288_UHD.jpg) |
 
