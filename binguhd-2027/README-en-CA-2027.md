@@ -1,6 +1,6 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2027
 
-> Last updated：2027-01-02 04:51:10 UTC
+> Last updated：2027-01-02 07:52:48 UTC
 
 [de-DE](README-de-DE-2027.md) | [en-CA](README-en-CA-2027.md) | [en-GB](README-en-GB-2027.md) | [en-IN](README-en-IN-2027.md) | [en-US](README-en-US-2027.md) | [fr-FR](README-fr-FR-2027.md) | [it-IT](README-it-IT-2027.md) | [ja-JP](README-ja-JP-2027.md) | [zh-CN](README-zh-CN-2027.md)
 
